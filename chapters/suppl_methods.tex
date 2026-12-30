@@ -1,0 +1,243 @@
+\newpage
+\pagestyle{fancy}
+\fancyhead{}
+\fancyhead[RO, LE]{\small Supplementary Methods}
+\fancyfoot[RO,LE]{\small \thepage}
+
+\begin{refsection}
+\fancyfoot[RO,LE]{\small \thepage}
+\small
+
+\section{\small Telomere length measurement}\label{suppl_meth:TLmeasurement}
+
+In ENVIR\textit{ON}AGE, cord blood and child blood samples were matched per individual and arranged on the same qPCR plate and measured in 1 batch. In HELIX, all telomeres were measured in the same laboratory (Center for Environmental Sciences, Hasselt University in Belgium). DNA was stored at -80°C upon shipment to the telomere lab in Hasselt, Belgium. 
+
+Before telomere measurements, the purity and quantity of the DNA were assessed using a NanoDrop™ 1000 UVVis Spectrophotometer (ThermoScientific), and DNA integrity was assessed by agarose gel electrophoresis. DNA samples were normalized to ensure a uniform DNA input of 5 ng for each qPCR, and this was checked using the Quant-iT\texttrademark  PicoGreen\textregistered  dsDNA Assay Kit (Life Technologies, Europe).  All samples were measured in triplicate on a 7900HT Fast RealTime PCR System (Applied Biosystems) in a 384-well format. 
+
+The telomere-specific qPCR reaction mixture contained 1x QuantiTect SYBR Green PCR master mix (Qiagen, Inc., Venlo, the Netherlands), 2 mM dithiothreitol (DTT), 300 nM telg primer (ACACTAAGGTTTGGGTTTGGGTTTGGGTTTGGGTTAGTGT) and 900 nM telc primer (TGTTAGGTATCCCTATCCCTATCCCTATCCCTATCCCTAACA). The cycling conditions were: 1 cycle at \SI{95}{\degreeCelsius} for 10 min, 2 cycles at \SI{94}{\degreeCelsius} for 15 sec and \SI{49}{\degreeCelsius} for 2 min, and 30 cycles at \SI{94}{\degreeCelsius} for 15 sec, \SI{62}{\degreeCelsius} for 20 sec, and \SI{74}{\degreeCelsius} for 1 min and 40 sec. 
+
+The single-copy gene (human beta-globin) qPCR mixture contained 1x QuantiTect SYBR Green PCR master mix, 400 nM HBG1 primer (GCTTCTGACACAACTGTGTTCACTAGC) and 400 nM HBG2 primer (CACCAACTTCATCCACGTTCACC). The cycling conditions were: 1 cycle at \SI{95}{\degreeCelsius} for 10 min, 40 cycles at \SI{95}{\degreeCelsius} for 15 sec, and \SI{58}{\degreeCelsius} for 1 min and 20 sec. 
+
+After each qPCR, a melting curve analysis was performed. In each run, a 6-point serial dilution of pooled DNA was run to assess PCR efficiency. PCR efficiencies ranged from 100-105\% for telomere runs and 95-100\% for single-copy gene runs. Furthermore, 10 inter-run calibrators (IRCs) were run to account for inter-run variability over 16 qPCR plates. qPCR curves for each sample were visually inspected, and when technical problems were detected or triplicates showed too high variability, samples were removed for further analysis. Telomeres were normalized using qBase (Biogazelle, Zwijnaarde, Belgium). The reliability of our assay was assessed by calculating the intra-class correlation coefficient (ICC) with a 95\% CI of triplicate measures (T/S ratios) \citep{TRNrecommendations}. Both the inter-assay (based on 10 IRCs over 16 qPCR plates) and intra-assay ICC (based on all measures) were calculated using the available online R script on the Telomere Research Network website \citep{eisenberg2020calculate}. 
+
+In HELIX, the time duration between blood sampling and DNA extraction was on average (standard deviation, SD) 314 (118) days. In addition, the mean (SD) time duration was 95 (22) days between DNA extraction and telomere length assessment, and was 410 (123) days between blood sampling and telomere length assessment. We did not observe a correlation between any of the time durations and the measured telomere length.
+
+\section{\small The regression to the mean (RTM) effect in estimating telomere attrition and its correction}\label{suppl_meth:RTMcorrection}
+
+
+Regression to the mean (RTM) refers to the phenomenon where extreme values observed in an initial measurement tend to become closer to the population mean upon a subsequent measurement. RTM occurs when the correlation between the two measurements is not perfect due to biological or measurement variability. In this situation, the average difference of the two repeated measurements comprises both the RTM and the true difference (the effect). To prevent erroneous conclusions based on the effect estimation (the calculated difference), it is essential to consider corrections for the RTM effect. 
+
+In the calculation of telomere attrition from birth to childhood follow-up, we estimated the RTM effect based on the derivation by Berry et al.  \citep{berry1984assessing} as follows. 
+
+Let $X_1$ denote the baseline telomere lengths and $X_2$ denote the telomere lengths measured at a later time point. A bivariate normal distribution is assumed:
+\begin{align*}
+    \begin{bmatrix}
+X_1 \\
+X_2 
+\end{bmatrix} \sim \mathcal{N} \left(\begin{bmatrix}
+\mu \\
+\mu + \Delta
+\end{bmatrix},
+\begin{bmatrix}
+\sigma_1^2 & \rho\sigma_1\sigma_2 \\
+ & \sigma_2^2
+\end{bmatrix}\right)
+\end{align*}
+with $\mu$ the mean of baseline telomere length, $\Delta \leq 0$ the expectation of the difference between $X_2$ and $X_1$, and $\rho >0$ the correlation between the two telomere length measurements. $\sigma_1^2$ and $\sigma_2^2$ are the variances of $X_1$ and $X_2$, respectively.
+
+\begin{itemize}
+    \item If there is no true telomere attrition, then $\Delta=0$ and $\sigma_1=\sigma_2$.
+    \item If there is a true telomere attrition that is equal for all observations, then $\Delta<0$ and $\sigma_1=\sigma_2=\sigma$.
+    The joint distribution of $X_1$ and $X_2-X_1$ is
+\begin{align*}
+    \begin{bmatrix}
+X_1 \\
+X_2-X_1 
+\end{bmatrix} \sim \mathcal{N} \left(\begin{bmatrix}
+\mu \\
+\Delta
+\end{bmatrix},
+\begin{bmatrix}
+\sigma^2 & \rho\sigma^2-\sigma^2 \\
+ & \sigma^2-2\rho\sigma^2+\sigma^2
+\end{bmatrix}\right)
+\end{align*}
+The regression of $X_2-X_1$ on $X_1$ is formulated as
+\begin{align*}
+    E(X_2-X_1|X_1)=\beta_0 + \beta_1 X_1
+\end{align*}
+where
+\begin{align*}
+    \beta_1&=corr(X_1, X_2-X_1)\frac{s_{X_2-X_1}}{s_{X_1}}\\
+           &=\frac{Cov(X_1, X_2-X_1)}{\sqrt{Var(X_1)Var(X_2-X_1)}}\frac{\sqrt{Var(X_2-X_1)}}{\sqrt{Var(X_1)}}\\
+           &=\frac{\rho\sigma^2-\sigma^2}{\sqrt{\sigma^2(\sigma^2-2\rho\sigma^2+\sigma^2)}}\frac{\sqrt{\sigma^2-2\rho\sigma^2+\sigma^2}}{\sqrt{\sigma^2}}\\
+           &=\rho-1\\
+    \beta_0&=\Delta-{\beta_1}\mu\\
+           &=\Delta - (\rho-1)\mu
+\end{align*}
+Therefore,
+\begin{align*}
+    E(X_2-X_1|X_1)&=\Delta - (\rho-1)\mu + (\rho-1) X_1\\
+    &=\Delta + (\rho-1)(X_1-\mu)
+\end{align*}
+The telomere attrition with the regression-to-the-mean effect removed is
+\begin{align}
+    \Delta &= X_2-X_1 - (\rho-1)(X_1-\mu)=X_2-\mu-\rho(X_1-\mu)\label{homo}
+\end{align}
+    
+    
+    \item In a more general mode, $\sigma_1\neq\sigma_2$, the joint distribution of $X_1$ and $X_2-X_1$ is
+\begin{align*}
+    \begin{bmatrix}
+X_1 \\
+X_2-X_1 
+\end{bmatrix} \sim \mathcal{N} \left(\begin{bmatrix}
+\mu \\
+\Delta
+\end{bmatrix},
+\begin{bmatrix}
+\sigma_1^2 & \rho\sigma_1\sigma_2-\sigma_1^2 \\
+ & \sigma_1^2-2\rho\sigma_1\sigma_2+\sigma_2^2
+\end{bmatrix}\right)
+\end{align*}
+The coefficients of the regression function of $X_2-X_1$ on $X_1$ are
+\begin{align*}
+    \beta_1&=\rho\frac{\sigma_2}{\sigma_1}-1\\
+    \beta_0&=\Delta - (\rho\frac{\sigma_2}{\sigma_1}-1)\mu
+\end{align*}
+Let $\theta=\frac{\sigma_2}{\sigma_1}$, then
+\begin{align*}
+    E(X_2-X_1|X_1)&=\Delta - (\rho\theta-1)\mu + (\theta-1) X_1\\
+    &=\Delta + (\rho\theta-1)(X_1-\mu)
+\end{align*}
+The telomere attrition with the regression-to-the-mean effect removed is
+\begin{align}
+    \Delta &= X_2-X_1 - (\rho\theta-1)(X_1-\mu)=X_2-\mu-\rho\theta(X_1-\mu)\label{hetero}
+\end{align}
+\end{itemize}
+
+Prior to applying the derived formula on the telomere length data, we conducted a heterogeneity test suggested by Berry et al. \citep{berry1984assessing}, which revealed significantly unequal variance between baseline and follow-up telomere length measurements. Therefore, we calculated telomere attrition using formula~\ref{hetero}. To simplify the interpretation of telomere attrition (rate), we changed the signs of all terms to yield positive values.
+
+
+\section{\small DNA methylome profiling and data preprocessing (ENVIR\textit{ON}AGE)}\label{suppl_meth:DNAm_ENVIRONAGE}
+
+ 
+Cord blood DNA samples were bisulphite-converted, amplified and hybridized to the Illumina HumanMethylationEPIC Bead-Chip array (Illumina, San Diego, CA, USA), at the service lab GenomeScan (Leiden, The Netherlands). The array measurements were scanned using an Illumina iScan and the data quality was assessed using the R script MethylAid. DNA methylation data were preprocessed using the minfi package in R \citep{aryee2014minfi}. Briefly, probes with a call rate lower than 95\% based on detection p-value > $10^{-16}$ \citep{lehne2015coherent}, samples with a call rate lower than 98\% and samples with discordant sex, predicted using shinyMethyl \citep{fortin2014shinymethyl}, were removed. Methylation data was normalized using functional normalization \citep{fortin2014functional}. For each CpG locus the methylation level was expressed as beta value calculated by M/(M+U) where M stands for the signal intensity from methylated probes and U stands for the signal intensity of unmethylated probes. The preprocessing resulted in DNA methylation data with 857,898 CpGs. The missingness in the matrix of beta values was imputed by K-nearest neighbor (KNN) imputation and technical confounding effects (batch and position) were removed from the beta matrix using an empirical Bayes method \citep{johnson2007adjusting}. Subsequently, we trimmed the data CpG-wisely for outliers which were lower than 3 interquartile range (IQR) below the 1st quartile, or higher than 3 IQR above the 3rd quartile. CpG probes were filtered to exclude CpGs on X and Y chromosomes, those known to be common SNPs and those having cross-reactivity with multiple genomic locations \citep{pidsley2016critical}. 787,264 CpGs remained in the DNA methylation data that were used in the EWAS of telomere lengths. 
+
+Based on the DNA methylation data, blood cell proportions (nucleated red blood cells, granulocytes, monocytes, natural killer cells, B cells, CD4+ T cells, and CD8+ T cells) in the cord blood samples were estimated using the Bakulski algorithm \citep{bakulski2016dna}.
+
+
+
+
+\section{\small Urine and blood sample collection and processing (HELIX)}\label{suppl_meth:urine_blood_collection_HELIX}
+
+During clinical examination, two spot urine samples (one before bedtime and one first morning void) were brought by the participants to the research center in cool packs and stored at \SI{4}{\degreeCelsius} until processing. Two urine samples collected in the evening and morning prior to clinical examination were pooled to generate a more representative sample of the last 24 h for metabolomic analysis (N=1107). In cases where a pooled sample was missing, the night-time void (n=37) or morning void (n=48) sample was analyzed. 
+
+A total of 18 ml of peripheral blood was collected at the end of the child's clinical examination to ensure a fasting time of approximately 3 hours (median = 3.5 hours, SD = 1.1 hours) since the last meal. Blood samples were collected using a ‘butterfly’ vacuum clip and local anesthetic and processed into a variety of sample matrices, including serum, plasma, whole blood, red cells, and buffy coat. These samples were frozen at \SI{-80}{\degreeCelsius} under optimized and standardized procedures until analysis. For telomere length measurements, all blood samples were collected and sent to Hasselt University.
+
+
+
+
+\section{\small DNA and RNA extraction (HELIX)}\label{suppl_meth:DNA_RNA_extraction_HELIX}
+
+DNA was extracted from the buffy coat of the children’s peripheral blood collected in EDTA tubes. DNA was extracted using the Chemagen kit (Perkin Elmer, USA) in batches of 12 samples within each cohort. DNA concentration was determined with a NanoDrop 1000 UV-Vis spectrophotometer (Thermo Fisher Scientific, USA) and with Quant-iT\textsuperscript{\texttrademark}  PicoGreen\textsuperscript{\textregistered}  dsDNA Assay Kit (Life Technologies). DNA extraction was repeated in about 8\% of the blood samples as the amount or quality of the DNA from the first extraction was low. Less than 1.5\% of the samples were finally excluded due to poor quality. DNA integrity was assessed by agarose gel electrophoresis. DNA was extracted per cohort at the University of Santiago de Compostela – Spanish National Genotyping Center (CeGen-USC) (Spain), using the Chemagen DNABloodkit (PerkinElmer). DNA was stored at -80°C until further analysis.
+
+RNA was extracted from whole blood samples collected in Tempus tubes (Thermo Fisher Scientific, USA) using the MagMAX for Stabilized Blood Tubes RNA Isolation Kit (TermoFisher). The quality of RNA was evaluated with a 2100 Bioanalyzer (Agilent) and the concentration with a NanoDrop 1000 UV-Vis Spectrophotometer. The samples classified as good RNA quality had a RIN >5, a similar RNA integrity pattern on visual inspection (bioanalyzer) and a concentration >10 ng/µl. The mean values (standard deviation) for RIN, concentration (ng/µl), Nanodrop 260/280 ratio and Nanodrop 260/230 ratio were: 7.05 (0.72), 109.07 (57.63), 2.15 (0.16) and 0.61 (0.41).
+
+
+\section{\small Genome-wide genotyping and imputation (HELIX)}\label{suppl_meth:genotyping_HELIX}
+
+Genome-wide genotyping was performed using the Infinium Global Screening Array (GSA) MD version 1 (Illumina) at the Human Genomics Facility (HuGe-F), Erasmus MC (www.glimdna.org). Genotype calling was performed using the GenTrain2.0 algorithm based on a custom cluster file for 692,367 variants implemented in the GenomeStudio software. Annotation was done with the GSAMD-24v1-0\_20011747\_A4 manifest, SNP coordinates were reported on human reference GRCh37 and Source strand (Forward strand report in GenomeStudio). The samples were genotyped in two rounds (HELIX-MOBA and HELIX-others), but 10 duplicate pairs of MOBA were included between rounds to verify consistency. In addition, four other duplicate pairs were included in one of the rounds. 
+
+Quality control was performed with the PLINK program following standard recommendations \citep{purcell2007plink, chang2015second}. We applied the following sample quality controls: sample call rate <97\% (N filtered=43), sex concordance (N=8), heterozygosity (N=0), relatedness (N=10, including potential DNA contamination), duplicates (N=19). The Peddy program was then used to predict the ancestry of GWAS data \citep{pedersen2017s}, for which 6,642 genetic variants, highly polymorphic between populations, and data from the 1000G project were used. We contrasted the predicted ancestry from GWAS with self-reported ethnicity in the questionnaires. Twelve samples were excluded due to discordances between the two variables. In total, 93 (6.7\%) samples, including duplicates, were filtered out. The distribution of samples by cohort is as follows: 193 BIB, 145 EDEN, 317 INMA, 201 KANC, 258 MoBa, 190 RHEA, and Total=1304. The variant quality control included the following steps: variant call rate <95\% (N filtered=4,046), non-canonical PAR (N=47), MAF <1\% (N=178,017), HWE p-value <1E-06 (N=913). Note that the QC of the sexual chromosomes considered the sex of individuals. Some other SNPs were filtered during the matching between the data and the reference before imputation (N=14,436). The final quality control dataset consisted of 1,304 samples and 494,908 variants (PLINK format, Genome build: GRCh37/hg19, + strand). 
+
+Imputation of the GWAS data was performed with the Imputation Michigan server (Das et al., 2016) using the Haplotype Reference Consortium cosmopolitan panel, Version r1.1 \citep{haplotype2016reference}. Before imputation, PLINK GWAS data was converted into VCF format and variants were aligned with the reference genome. The phasing of the haplotypes was done with Eagle v2.4 \citep{loh2016reference} and the imputation with minimac4 \citep{fuchsberger2014minimac2}, both implemented in the code by the Imputation Michigan server. Chromosome X was imputed, including PAR and non-PAR regions. In total, we retrieved 40,405,505 variants after imputation. Then, we applied the following QC criteria to the imputed dataset: imputation accuracy (R\textsuperscript{2}) > 0.8, MAF > 1\%, HWE p-value > 1E-06; and genotype probabilities were converted to genotypes using the best guest approach. The final post-imputation quality-controlled dataset consisted of 1304 samples and 6,143,757 variants (PLINK format, Genome build: GRCh37/hg19, + strand). Around 7\% of the variants of the final dataset were directly genotyped. For around 80\% of the variants we could translate the SNPID chr:pos:A1:A2 to a rsID.
+
+Out of the 1304 children, 1155 children of European ancestry, inferred based on the genotypes, were included in this study. The distribution of samples by cohort is as follows: 93 BIB, 138 EDEN, 198 KANC, 245 MoBa, 187 RHEA, 294 INMA. The PCA in the European children resulted in the first 20 PCs explaining 31.2\% (5.5\% for PC1) of the variability. The first 4 PCs were highly related to cohort and self-reported ethnicity, and were used in the current study to correct for the heterogeneity due to cohort and ethnicity.
+
+
+
+\section{\small DNA methylome profiling (HELIX)}\label{suppl_meth:DNAm_profile_HELIX}
+
+DNA methylation was assessed with the Infinium HumanMethylation450 beadchip from Illumina at the University of Santiago de Compostela – Spanish National Genotyping Center (CeGen-USC) (Spain). 700 ng of DNA were bisulfite-converted using the EZ 96-DNA methylation kit following the manufacturer’s standard protocol, and DNA methylation measured using the Infinium protocol. A HapMap sample and 24 HELIX inter-plate duplicates were included in each plate. Samples were randomized across sex and cohorts. 
+
+DNA methylation data was pre-processed using the minfi package \citep{aryee2014minfi}. We increased the stringency of the detection p-value threshold to <10E-16, and probes not reaching a 98\% call rate were excluded \citep{lehne2015coherent}. Two samples were filtered due to overall low quality: one had a call rate <98\% and the other did not pass QC parameters of the MethylAid package \citep{van2017controlling}. Then, data was normalized with the functional normalization method, which also includes Noob background subtraction and dye-bias correction \citep{triche2013low}. After that, several quality control checks were performed. First, we checked sex consistency using the shinyMethyl package \citep{fortin2014shinymethyl} and two samples were excluded. Genetic consistency of duplicates and samples from the same participant was checked with the 450k genotypes. In addition, genetic consistency was evaluated in those samples that had GWAS data and two of them were excluded. Centered-correlation was around 0 for unrelated samples and around 0.8 for duplicates samples. Principal component analysis showed no differential clusters, however a degree of grouping within the cluster was observed for cell type proportions, sex and cohort and for some technical variables. Finally, duplicated samples and HapMap samples were removed as well as control probes, probes designed to detect SNPs and probes to measures methylation levels at non-CpG sites. The final dataset consisted of 1,347 HELIX samples representing 1,192 subjects and 386,518 probes after filtering of probes with SNPs, probes that cross-hybridize and probes in sexual chromosomes. White blood cell proportions (CD4+ and CD8+ T-cells, natural killer cells, monocytes, eosinophiles, neutrophils, and B-cells) were estimated using Houseman algorithm \citep{houseman2012dna} and the Reinius reference panel \citep{reinius2012differential} from raw methylation data.
+
+Residuals of surrogate variables, representing all batch effects and cell type compositions, estimated with the surrogate variable method (SmartSVA) were calculated \citep{leek2007capturing, chen2017fast}. 
+
+
+
+\section{\small Gene expression (HELIX)}\label{suppl_meth:geneexpr_profile_HELIX}
+
+Gene expression was assessed using the GeneChip\textsuperscript{\textregistered}  Human Transcriptome Array 2.0 (HTA 2.0) (Affymetrix, USA) at the University of Santiago de Compostela (USC) (Spain). RNA samples were concentrated or evaporated in order to reach the required RNA input concentration (200 ng of total RNA). Amplified and biotinylated sense-strand DNA targets were generated from total RNA. Microarrays were hybridized according to the Affymetrix recommendations using the Affymetrix labeling and hybridization kits. All samples were randomized within each batch for sex and cohort. Two different types of control RNA samples (HeLa and FirstChoice\textsuperscript{\textregistered}  Human Brain Reference RNA (Thermo Fisher Scientific, USA)) were included in each batch, but they were hybridized only in the first batches. Raw data were extracted with the Affymetrix AGCC software and normalized with the GCCN (SST-RMA) algorithm at the gene level. Annotation of TCs to genes was done with the Affymetrix ExpressionConsole software using the HTA-2\_0 Transcript Cluster Annotations Release na36 (hg19). After normalization, four samples with discordant sex detected with the MassiR package (v1.10.0) \citep{buckberry2014massir} were excluded. Control probes, and TCs in sexual chromosomes and without chromosome information were filtered out. To control for potential confounding by technical bias and cell type proportions, the residuals of surrogate variables estimated with the SmartSVA method \citep{chen2017fast} on gene expression were obtained and were regressed out. TCs with a DABG (Detected Above Background) p-value < 0.05 were considered to have an expression level different from the background, and they were defined as detected. TCs detected in less than 1\% of the samples were excluded from the analysis. In total, 61,975 TCs remained after the pre-processing and quality control. All gene expression values were log2 transformed and winsorized to reduce the affect by extreme values at the 0.5\% tails.
+
+\section{\small MiRNA expression (HELIX)}\label{suppl_meth:mirna_profile_HELIX}
+
+MiRNA expression was quantified using the SurePrint Human miRNA Microarray rel.21 (Agilent Technologies, USA), which evaluates >2000 miRNA from miRbase v2122, at the Genomics Core facility at the Centre for Genomic Regulation (CRG) (Spain). Batches consisted of 24 samples were hybridized onto 3 slides (8 samples per slide). One control RNA (a mixture of RNAs from several human tissues: universal miRNA reference kit) was included in 2/3 of the batches (N=39 control samples). HELIX RNA samples were concentrated or evaporated using a SpeedVac in order to reach the required RNA input (100 ng of total RNA). The miRNA Complete Labeling and Hyb kit generates fluorescentlylabeled miRNA with a sample input of 100 ng of total RNA. This method involves the ligation of one Cyanine 3-pCp molecule to the 3' end of a RNA molecule. Agilent SurePrint G3 Human miRNA microarrays were hybridized following the Agilent Microarray Hybridization Chamber User Guide. Raw data and GeneView files were extracted with the Feature Extraction software (Agilent). 
+
+The initial quality control included: check of the Agilent quality control parameters, check of the number of miRNAs in duplicated samples, and calculation of the sample and miRNA call rate. Agilent considers that miRNAs are not detected when the expression signal is not different from the background or the standard error of the different probes is >3 times higher than the expression signal. At a 70\% call rate, 308 miRNAs were detected in HELIX samples. Seventy-two samples with low quality were excluded (6.1\%). None sample had sex discrepancies. After testing different normalization methods using the 39 control RNA samples, miRNA expression levels were normalized with the Least Variant Set (LVS) method23 with background correction with the Normexp method implemented in the limma v3.46.0 R package \citep{smyth2005limma}. LVS normalization method builds upon the fact that the data-driven housekeeping miRNAs that are the least variant across samples might be a good reference set for normalization. For the identification of housekeeping miRNAs, a random set of 50 HELIX samples was used. Normalization using the selected miRNA reference set was done by applying the variance stabilization and calibration for microarray data (vsn) method. Normalized miRNA levels were log2 transformed and annotated using a combination of information from Agilent annotation (“Annotation\_7056”) and miRbase v21 (GRCh38 and mapped back to hg19) released in January 2017 (“annotation\_miRBase\_GRCh38\_coordinates-gff3”). Then control probes, miRNAs in sexual chromosomes and unannotated miRNAs were excluded from the database. Batch effects and cell type heterogeneity were removed by empirical Bayesian analysis using ComBat \citep{price2018adjusting}.
+
+
+\section{\small Plasma proteins (HELIX)}\label{suppl_meth:prot_profile_HELIX}
+
+A set of 43 proteins were selected a priori based on the literature and on the Luminex kits commercially available from Life Technologies and Millipore. Three kits were selected for the subsequent analyses, which assessed a total 50 measurements: Cytokines 30-plex (Cat no.LHC6003M), Apoliprotein 5-plex (LHP0001M) and Adipokine 15-plex (LHC0017M). All samples from the six cohorts were randomized and blocked by cohort prior measurement to ensure a representation of each cohort in each measurement plate (batch). The plasma samples were analyzed in the CRG/UPF Proteomics Unit with the xMAP and Luminex system and following the manufacturer’s protocol. Nineteen different plates of each kit were needed to measure the whole collection of samples. For protein quantification, an 8-point calibration curve per plate was performed with protein standards provided in the Luminex kit and following the procedures described in the standard procedures described by the vendor. Commercial heat inactivated, sterile-filtered plasma from human male AB plasma (Sigma Cat no.H3667) was used as constant controls to control for intra- and inter-plate variability. Four control samples were added per plate. No duplicate measurements were done for the HELIX samples. All samples were diluted by 1/2 for the 30-plex kit, 1/4 for the 15-plex kit and 1/2500 for the 5-plex kit.
+
+Raw intensities obtained with the xMAP and Luminex system for each plasma sample were converted to ng/ml (5-plex kit: adiponectine, CRP, APO-A1, APO-B, APO-E) and to pg/ml (15 and 30-plex kits) using the calculated standard curves of each plate and accounting for the dilutions that were made prior measurement. The CV for each protein estimated by plate and then averaged ranged from 3.42\% to 36\%. For each protein, the LOD was determined and the lower and upper quantification limits (LOQ1 and LOQ2, respectively) were obtained from the calibration curves. Seven proteins were removed because they had <30\% of measurements in the linear range (three of them had values <LOD or <LOQ1: IL7, VEGF, GMCSF; and 4 of them had values >LOQ2: Lipocalin2, RANTES, Resistin, SAA). Seven proteins were measured in two different plex and the measure with lower quality was excluded from the analysis. For the 36 proteins that passed the QC, data was log2-transformed. Then, the plate batch effect was corrected by subtracting for each individual and each protein the difference between the overall protein average minus the plate specific protein average. Finally, values below LOQ1 and above LOQ2 were imputed using a truncated normal distribution implemented in the truncdist R package \citep{nadarajah2006exponentiated}.
+
+
+\section{\small Serum metabolites (HELIX)}\label{suppl_meth:mets_profile_HELIX}
+
+Serum samples were quantified using the AbsoluteIDQ p180 kit following the manufacturer’s protocol using LC-MS/MS and Agilent HPLC 1100 liquid chromatography coupled to a SCIEX QTRAP 6500 triple quadrupole mass spectrometer. The kit allows for the targeted analysis of 188 metabolites in the classes of amino acids, biogenic amines, acylcarnitines, glycerophospholipids, sphingolipids and sum of hexoses, covering a wide range of analytes and metabolic pathways in one targeted assay. The kit consists of a single sample processing procedure, with two separate analytical runs, a combination of liquid chromatography (LC) and flow injection analysis (FIA) coupled to tandem mass spectrometry (MS/MS). Isotopically labelled and chemically homologous internal standards were used for quantification; in total, 56 analytes were fully quantified and validated. Of the total 188 metabolites measured, 42 metabolites were measured by LC-MS/MS and 146 metabolites by FIA-MS/MS. The amino acids and biogenic amines were analyzed quantitatively by LC–ESI-MS/MS, with the use of an external seven-point calibration curve based on isotope-labelled internal standards. The quantification method for all amino acids and amines was fully validated. The acylcarnitines (40), glycerophospholipids (90), sphingolipids (15), and sum of hexoses (1) were analysed by FIA-ESI-MS/MS, using a one-point internal standard calibration with representative internal standards. Metabolites were quantified (results shown in micromolar concentration units) according to the manufacturer’s protocol using the MetIDQ\textsuperscript{\texttrademark}  Version 5.4.8 Boron software for targeted metabolomic data processing and management. Blank PBS (phosphate-buffered saline) samples (three technical replicates) were used for the calculation of the LOD. The median values of all PBS samples on the plate were calculated as approximation of the background noise per metabolite signal, and 3 times this value was calculated as the LOD.
+
+LC-MS/MS data of serum samples were acquired in 18 batches. Every analytical batch, in a 96-well plate format, is included up to 76 randomised cohort samples. Also in every analytical batch, three sets of quality control samples were included, the NIST SRM 1950 plasma reference material (in 4 replicates), a commercial available serum QC material (CQC in 2 replicates, SeraLab, S-123-M-27485) and the QCs provided by the manufacturer in three concentration levels. The NIST SRM 1950 reference was used as the main quality control sample for the LC-MS/MS analysis. 
+
+Analytical performance in the serum LC-MS/MS data was assessed by reference to the QC samples measured at regular intervals during the run, with 4 QC samples analyzed in every 96-well plate batch. Serum metabolite exclusion was based on a variable meeting two conditions: (1) CV of over 30\% and (2) over 30 of the data are below LOD. Eleven out of the 188 serum metabolites detected were excluded as a result, leaving 177 serum metabolites to be used for further statistical analysis. Mean coefficients of variations across the 177 LC-MS/MS detected serum metabolites was 15\%. The serum metabolite signals were log2-transformed.
+
+
+
+\section{\small Urinary metabolites (HELIX)}\label{suppl_meth:metu_profile_HELIX}
+
+One-dimensional 600 MHz 1H NMR spectra of all urine samples were acquired on the same Bruker Avance III spectrometer operating at 14.1 Tesla within a period of 1 month. The spectrometer was equipped with a Bruker SampleJet system, and a 5-mm broad-band inverse configuration probe maintained at 300K. Prior to analysis, cohort samples were randomized to mitigate analytical bias, and individual samples were thawed and homogenized using a vortex mixer and centrifuged at 13,000 g for 10 min at \SI{4}{\degreeCelsius} to remove insoluble material. Urine sample of 540 μl was mixed with 60 μL of a buffer solution (1.5 M KH2PO4, 2 mM NaN3, 1\% deuterated 3-(trimethylsilyl)-[2,2,3,3-d4]-propionic acid sodium salt (TSP) solution, pH 7.4) and was transferred into an NMR tube (5 mm Bruker SampleJet NMR tubes). 96-sample tube well plates were kept at \SI{6}{\degreeCelsius} in the cooled Bruker SampleJet unit. Aliquots of the study QC sample, made from pooled urine samples from 20 individuals included in this study, were used to monitor analytical performance throughout the run and were analysed at an interval of every 23 samples (i.e. 4 QC samples per well plate). The 1H NMR spectra were acquired using a standard one-dimensional solvent suppression pulse sequence (relaxation delay - 90° pulse - 4 μs delay - 90° pulse - mixing time - 90° pulse - acquire FID). For each sample, 32 transients were collected into 64K data points using a spectral width of 12,000 Hz with a recycle delay of 4 s, a mixing time of 100 ms, and an acquisition time of 2.73 s. A line-broadening function of 0.3 Hz was applied prior to Fourier transformation. All 1H NMR spectra were automatically phased and baseline-corrected using Topspin 3.2 software (BrukerBioSpin, Rheinstetten, Germany). The 1H NMR urine spectra were referenced to the TSP resonance at 0 ppm. NMR spectra were imported into the MATLAB 2014a (MathWorks, Massachusetts, USA) computing environment and aligned using the recursive segment-wise peak alignment method \citep{veselkov2009recursive}, an algorithm based on cross-correlation. The study QC sample spectrum was used as a reference for spectral alignment. A single representative resonance in the spectrum was selected for each assigned metabolite, based on its presence in a high proportion of the spectra, high signal-to-noise ratio, and limited overlap with other resonances. Metabolite resonance peak areas were estimated using trapezoidal numerical integration and were corrected for local spectral baseline, and 44 metabolites were obtained using this method. Quantification was achieved for 24 metabolites; 20 metabolites were semi-quantified using a method of signal integration and quantification as previously described \citep{maitre2017assessment}. Probabilistic quotient normalization \citep{dieterle2006probabilistic} was used to adjust for variable urine sample dilution.
+
+Assignment of endogenous urinary metabolites was made by reference to online databases (HMDB) \citep{wishart2007hmdb}, statistical total correlation spectroscopy (STOCSY) \citep{cloarec2005statistical} and using ChenomxNMRsuite 7.1 profiler (ChenomxInc, Edmonton, Canada) and/or confirmed by 2D NMR experiments on a selected sample including homonuclear 1H-1H correlation spectroscopy (COSY), and 1H-1H total correlation spectroscopy (TOCSY) and 1H-13C heteronuclear single quantum coherence spectroscopy (HSQC). Spike-in experiments using authentic chemical standards were also used to confirm novel metabolite annotations. The analytical performance in the urinary NMR was assessed in a similar way as for the serum LC-MS/MS data. Mean CV across the 44 NMR detected urinary metabolites was 11\%. The urinary metabolite signals were log2-transformed. 
+
+
+\section{\small Calculation of DNAmTL and polygenic scores of telomere length (HELIX)}\label{suppl_meth:DNAmTL_PRS_HELIX}
+
+Although telomere length is a complex trait, in practice the measured telomere length did not have sufficient variation to identify relevant features from the high-dimensional multi-omics data, which was resolved by incorporating multiple measures of telomere length as the outcome variables. Therefore, with the measured relative telomere length as the main marker under study, we used in the meantime two types of estimated biomarkers of telomere length: the DNAmTL and two PRS' of telomere length. 
+
+As one of the epigenetic ageing clocks that have been developed so far, DNAmTL \citep{lu2019dna} has been shown to have a stronger correlation with chronological age compared to the measured telomere length. We estimated the DNAmTL for each HELIX child using the 140 CpGs as a linear combination of the CpG methylation levels weighted by the coefficients reported by Lu et al.
+
+For the calculation of the PRS of telomere length, we considered using the GWAS studies discussed above in the omics feature pre-selection (supplementary Table S3), except for the GWAS by Taub et al. \citep{taub2022genetic} where the information on the effect allele of the sentinel SNPs was not provided. The polygenic scores were estimated via the allelic scoring in PLINK (version 2.0) \citep{plik2} with the “--score” method \citep{purcell2007plink}, and no variant filtering was applied in order to keep more variants available. For Li’s PRS, the calculation was based on the association coefficient of the significant independent SNPs reported by Li et al. \citep{li2020genome} (52 SNPs, 43 out of which were available in HELIX data). For Codd’s PRS, the calculation was based on the association estimated of the conditionally independent genome-wide significant variants in the work of Codd et al. \citep{codd2021polygenic} (197 SNPs, 124 out of which were available in HELIX data). SNPs that were not available in the processed HELIX whole-genome genetic data were weighted with zero.
+
+
+\section{\small Literature-based preselection of the omics features (HELIX)}\label{suppl_meth:literature_preselection_HELIX}
+
+We used a literature- and database-based pre-selection strategy on the omics features that were integrated in a multi-omics analysis for three purposes. First, by restricting the omics data to only the features that have been reported to be relevant to cellular ageing or telomere biology, the omics data could be denoised so that a higher analysis power could be reached with the same sample size. Second, the features in each omics layer after the pre-selection are relevant for the same biological traits. As a result, the between-omics intercorrelation would be more pronounced. Finally, overfitting could be largely avoided by adding literature-based prior knowledge to a data-driven analysis. Therefore, the results from the current study would be more likely to apply in the biology of telomere regulation or cellular ageing for the general European population in early life rather than being sample-specific. 
+
+The feature pre-selection was performed on the omics where the data dimension was relatively higher, i.e., CpGs from the DNA methylation data and transcripts from the gene expression data, based on knowledge from literature and databases. Regarding the CpG pre-selection, it has been shown that the reliability of measurements at individual CpG probes between the two replicated arrays varies substantially across different CpG probes \citep{sugden2020patterns}. Thus, we further filtered the DNA methylation data by considering the measurement reliability that has been assessed using technical replicates for the Illumina 450K array \citep{bose2014evaluation}, where we only included the CpGs with an ICC no less than 0.75, which was the suggested threshold of relatively high ICC values for reliability analyses \citep{koo2016guideline}. Regarding the gene transcripts, in case multiple selected transcripts mapped to the same gene, only the transcript probe with the largest IQR was selected. This pre-selection procedure is depicted in Figure 2B and consisted of a three-stage selection as described below. 
+
+In the first stage, published SNPs associated with telomere length reported in large-scale GWAS were used to select CpGs and mRNA transcripts based on validated mQTL and eQTL mapping results. The starting SNPs were selected from two published GWASs of telomere length, where the European population and participants at a similar age as the HELIX children were involved in the study \citep{li2020genome,taub2022genetic}, and one UK Biobank-based study which is the most powerful genomic study of telomere length so far and where results in the European sub-population were accessible \citep{codd2021polygenic} (the selected published SNPs are shown in supplementary Table S13). All SNP IDs were converted to both GRCh37 and GRCh38 rs-IDs as well as chr:pos\_allele IDs using the NCBI dbSNP \citep{sherry1999dbsnp}. In total, 293 unique SNPs (based on either the rsID or the genomic location) were selected. A first set of CpGs that are significantly associated with the selected SNPs was obtained from the Genetics of DNA Methylation Consortium (GoDMC) blood mQTL database \citep{min2021genomic} and the ARIES child blood mQTL database \citep{gaunt2016systematic}, from which both \textit{cis}- and \textit{trans}-mQTLs were extracted using the genomic distances and significance thresholds defined in the respective studies (this set of selected CpGs is shown in supplementary Table S14). As a result of the mQTL mapping, the 293 SNPs were mapped to 5,507 CpGs in the GoDMC database that were identified in either \textit{cis}- or \textit{trans}-mQTL in the unclumped analysis using a random effect model, and 258 CpGs in the AIRES database suggested from the unclumped analysis. In total, 5,561 unique CpGs were obtained, among which 1,797 CpGs were considered relatively reliable in the DNA methylation 450K array. 
+
+For the first set of transcripts in the gene expression data, three databases were queried for open access eQTL mapping results (supplementary Table S15): from the Genotype-Tissue Expression (GTEx) project, the significant whole blood \textit{cis}- and \textit{trans}-eQTLs from GTEx Analysis V8 (dbGaP Accession phs000424.v8.p2) were used; from the eQTL Catalogue \citep{kerimov2021compendium}, two studies in blood samples \citep{lepik2017c, buil2015gene} were used for eQTL mapping (only \textit{cis}-eQTL was available); from the Framingham heart study (FHS) \citep{joehanes2017integrated}, significant whole blood \textit{cis}- and \textit{trans}-eQTLs were extracted. For the first two databases, gene Ensembl IDs were available and were converted to Affy HTA 2.0 probe IDs in Ensembl Biomart \citep{cunningham2022ensembl} and for the FHS study gene symbols were used to match the mRNA transcript IDs. In total, 164 unique gene transcripts were selected.
+
+In the second stage, genes in the telomere length regulation pathway and two pathways crucial to cellular ageing – the mTOR and AMPK signaling pathways \citep{amorim2022mitochondrial}– were used to select a second set of CpGs and mRNA transcripts. The gene lists of the three pathways were extracted from the KEGG Pathway Database \citep{kanehisa2023kegg} and the gene symbols were used to match the gene transcripts to select a second set of features from the gene expression data. As a result, 225 unique gene transcripts were selected. The gene lists were in parallel used to select a second set of CpGs from the DNA methylome via querying a previously published eQTM study performed in the HELIX children \citep{ruiz2022identification}. 374 CpGs were selected, where 132 CpGs remained after reliability filtering. 
+
+In stage three, a third set of CpGs was selected that were reported to be significantly associated with telomere length from the EWAS by Lee et al. \citep{lee2019epigenome}, where 823 CpGs were found significant. Out of these 823 CpGs, 242 had relatively higher array reliability \citep{bose2014evaluation}. 
+
+The above pre-selection resulted in a total of 1,848 CpGs and 384 gene transcripts that were available in the preprocessed HELIX data and were used in the subsequent multi-omics integration (Approach II). 
+%The association estimates obtained from the Approach I analysis of telomere length to the above-mentioned SNPs, CpGs and gene transcripts are shown in supplementary Data S11-13, respectively.
+
+%\newpage
+%\makeatletter\@openrightfalse
+%\fancyhead[LO, LE]{Supplementary Methods}
+%\fancyhead[RO, RE]{References}
+%\printbibliography[title={Supplementary references}]
+%\@openrighttrue\makeatother 
+
+\newpage
+%\fancyhead[LO, LE]{Chapter \thechapter}
+%\fancyhead[RO, RE]{References}
+\printbibliography[heading=subbibintoc,title={References}]
+\end{refsection}
+

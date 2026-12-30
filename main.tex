@@ -1,0 +1,328 @@
+\documentclass[english,9pt,twoside]{book}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage[
+    paperwidth=17cm, paperheight=24cm,
+    %textwidth=13cm, textheight=20cm,
+    nomarginpar,
+    top=2.5cm, bottom=2cm,
+    left=2cm, right=2cm,
+    %voffset = 2cm - oneinch,
+    %headheight=3cm, 
+    %footskip=1cm
+    %showframe
+    %includehead
+    ]{geometry}
+\usepackage{setspace}
+% Load the parskip package with skip and indent options
+\usepackage{parskip}\setlength{\parskip}{3pt plus1pt minus1pt}
+\usepackage{pdflscape}
+\usepackage{float}
+
+\usepackage{fancyhdr}
+% global settings for header and footer 
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[RO,LE]{\small \thepage}
+
+\usepackage{emptypage}
+%\let\cleardoublepage\clearpage
+\usepackage{titlesec}
+\usepackage{caption} 
+\captionsetup[table]{singlelinecheck=false}
+
+\usepackage{ragged2e}
+\usepackage{fontspec}
+\usepackage{textcomp}
+\usepackage{gensymb}
+\usepackage{paralist}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{textcomp}
+\usepackage[euler]{textgreek}
+\usepackage{siunitx}
+\usepackage[none]{hyphenat}
+
+
+\usepackage{nomencl}
+\makenomenclature
+%% This code creates the nomenclature groups
+% -----------------------------------------
+\usepackage{etoolbox}
+\renewcommand{\nomgroup}[1]{%
+  \item[\bfseries
+  \ifstrequal{#1}{A}{Abbreviations}{%
+  \ifstrequal{#1}{S}{Symbols}{%
+  \ifstrequal{#1}{U}{Units}{}}
+  }]%
+  %\hspace*{-\leftmargin}\vspace{1in}%
+}
+
+% -----------------------------------------
+
+\usepackage{graphicx} % Required for inserting images
+\graphicspath{ {images/} } % image path
+\captionsetup[figure]{font=small,labelfont=small}
+
+
+% for chemical expression
+\usepackage[version=4]{mhchem}
+
+% for tables
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{longtable, array}
+%\newcolumntype{H}{>{\setbox0=\hbox\bgroup}c<{\egroup}@{}}
+\newcolumntype{H}{@{}>{\lrbox0}l<{\endlrbox}}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+
+
+
+
+% title of TOC
+\renewcommand{\contentsname}{Table of Contents}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks,
+    citecolor=black,
+    filecolor=black,
+    linkcolor=black,
+    urlcolor=black
+}
+
+
+% for bibliography
+\usepackage[backend=biber, style=numeric, natbib=true, sorting=none, maxbibnames=40]{biblatex}
+\addbibresource{reference.bib}
+%\renewcommand*{\bibfont}{\normalfont\small}
+\renewcommand*{\bibfont}{\footnotesize}
+\AtBeginBibliography{\footnotesize}
+
+
+\numberwithin{figure}{chapter}
+\numberwithin{table}{chapter}
+
+\usepackage{titlesec}
+\usepackage[titletoc,toc,page,title,header]{appendix}%
+
+
+
+
+
+
+
+% chapter title format
+\titleformat{\chapter}[display]
+  {\bfseries\LARGE} % Chapter title font and size
+  {Chapter \ \thechapter} 
+  {3mm} % Space between number and title
+  {
+    \centering\rule{\textwidth}{1pt}\\
+    \vspace*{3mm}
+    \RaggedRight
+  }
+
+
+
+
+
+\begin{document}
+
+% prevent too many overflows
+\sloppy
+
+% set font family
+\defaultfontfeatures{Mapping=text-text}
+\setmainfont{Verdana}
+%\renewcommand*{\familydefault}{\sfdefault}
+
+
+% Set line spacing to 1.5
+\onehalfspacing 
+
+
+% summary, abbrev and TOC
+\frontmatter 
+
+\thispagestyle{empty}
+
+% ------------------------------------------------
+\vspace*{\fill}
+{\large The molecular and urban exposome signature of telomere length in early life: data-driven insights from birth cohort studies}
+
+
+{\small Doctoral dissertation presented on the 18\textsuperscript{th} of February 2025 at Hasselt University}
+
+%\vspace*{\fill}
+
+% ------------ 
+%\textbf{PhD thesis presented on the xx-th of December 2024 at Hasselt University}
+\small
+\vspace{3cm}
+Members of the Jury:
+
+\textbf{Prof. Dr Jan Colpaert}, Hasselt University, Belgium, Chair
+
+\textbf{Prof. Dr Tim Nawrot}, Hasselt University, Belgium, Promoter
+
+\textbf{Dr Dries Martens}, Hasselt University, Belgium, Co-promoter
+
+\textbf{Dr Mariona Bustamante}, Barcelona Institute for Global Health, Spain
+
+\textbf{Prof. Dr Patrick De Boever}, Hasselt University, Belgium
+
+\textbf{Prof. Dr Tim De Meyer}, Ghent University, Belgium
+
+\textbf{Prof. Dr Michelle Plusquin}, Hasselt University, Belgium
+
+\textbf{Prof. Dr Olivier Thas}, Hasselt University, Belgium
+
+\vspace{3cm}
+% -------------------------------------------------
+\newpage
+
+\thispagestyle{empty}
+\ % The empty page
+
+\newpage
+
+\renewcommand{\tablename}{\small Table}
+\renewcommand{\thetable}{\Roman{table}}
+\setcounter{page}{0}
+\pagenumbering{roman}
+
+\chapter*{Summary}
+%\thispagestyle{empty}
+\addcontentsline{toc}{chapter}{Summary}
+\input{chapters/summary}
+
+
+\chapter*{Samenvatting}
+%\thispagestyle{empty}
+\addcontentsline{toc}{chapter}{Samenvatting}
+\input{chapters/samenvatting}
+
+
+
+\pagestyle{fancy}
+\fancyhead[RO, LE]{\small Table of Contents}
+\fancyhead[RE, LO]{}
+
+\small
+\tableofcontents \cleardoublepage
+\thispagestyle{empty}
+
+\fancyhead[RO, LE]{\small List of Tables}
+\fancyhead[RE, LO]{}
+\small
+\listoftables \cleardoublepage
+
+\fancyhead[RO, LE]{\small List of Figures}
+\fancyhead[RE, LO]{}
+\listoffigures \cleardoublepage
+\small
+
+
+
+\thispagestyle{empty}
+\pagestyle{fancy}
+\fancyhead[RO, LE]{\small Nomenclature}
+\fancyhead[RE, LO]{}
+\fancyfoot[RO, LE]{\small\thepage}
+\printnomenclature[1in]
+\addcontentsline{toc}{chapter}{Nomenclature}
+\input{chapters/nomenclature}
+
+
+
+% main chapters
+\mainmatter %
+
+
+
+\setcounter{table}{0}
+\renewcommand{\thetable}{\arabic{chapter}.\arabic{table}}
+\renewcommand{\thefigure}{\arabic{chapter}.\arabic{figure}}
+
+\setcounter{page}{0}
+\pagenumbering{arabic}
+
+
+\chapter{General Introduction}
+%\thispagestyle{empty}
+\pagestyle{fancy}
+\fancyhead[RE, LO]{}
+\fancyfoot[RO,LE]{\small \thepage}
+
+\newpage
+\input{chapters/chapter1_general_introduction}
+
+
+
+\newpage
+\input{chapters/chapter2}
+
+
+
+
+\newpage
+\input{chapters/chapter3}
+
+
+
+\newpage
+\input{chapters/chapter4}
+
+
+
+
+\newpage
+\input{chapters/chapter5}
+
+
+
+\chapter{General Discussion}
+%\thispagestyle{empty}
+\newpage
+\input{chapters/chapter6_general_discussion}
+
+
+
+\setcounter{table}{0}
+\setcounter{figure}{0}
+\renewcommand{\thesection}{\small Method S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+
+
+\appendix
+\addtocontents{toc}{\protect\setcounter{tocdepth}{0}} % prevent supplementary methods from appearing in toc
+
+\chapter*{Supplementary Methods} 
+\addcontentsline{toc}{chapter}{Supplementary Methods}
+\input{chapters/suppl_methods}
+
+
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}} % add back lof and lot
+\chapter*{Supplementary Tables}
+\addcontentsline{toc}{chapter}{Supplementary Tables}
+\input{chapters/suppl_tables}
+
+\chapter*{Supplementary Figures}
+\addcontentsline{toc}{chapter}{Supplementary Figures}
+\input{chapters/suppl_figures}
+
+%\end{appendices}
+
+
+\backmatter
+\makeatletter\@openrightfalse
+\input{chapters/cv}
+\input{chapters/list_of_publications}
+\input{chapters/acknowledgments}
+\@openrighttrue\makeatother 
+
+
+\end{document}

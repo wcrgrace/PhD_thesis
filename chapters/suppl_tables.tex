@@ -1,0 +1,1903 @@
+\newpage
+\pagestyle{fancy}
+\fancyhead{}
+\fancyhead[RO, LE]{\small Supplementary Tables}
+\fancyfoot[RO,LE]{\small \thepage}
+
+% -----chapter 2 -----
+
+
+\begin{table}[ht]
+    \centering
+    \scriptsize
+    \caption[Distribution of between-CpG correlations]{\small The summary of correlation of the CpGs passed pre-screening by epigenome-wide association analysis.}
+    \label{suppl_tab:chapter2_1}
+    \begin{tabular}{lccccc}
+        \toprule
+        & \textbf{min} & \textbf{5th percentile} & \textbf{Median} & \textbf{95th percentile} & \textbf{max} \\
+        \midrule
+        \textbf{Cord blood telomere length\(^1\)} & -0.95 & -0.19 & 0.05 & 0.78 & 0.99 \\
+        \textbf{Telomere attrition rate\(^2\)} & -0.96 & -0.28 & 0.03 & 0.49 & 0.98 \\
+        \bottomrule
+    \end{tabular}
+    \begin{flushleft}
+        \(^1\) 260,296,336 pairwise Pearson correlations of 22,817 CpGs. \\
+        \(^2\) 48,624,591 pairwise Pearson correlations of 9,862 CpGs.
+    \end{flushleft}
+\end{table}
+
+
+
+
+
+\newpage
+\begin{landscape}
+
+%\begin{table}[!htb]
+\centering
+\scriptsize
+\begin{longtable}{@{}p{3cm} p{3cm} p{2.5cm} p{1.5cm} p{1.5cm} p{1.5cm} p{1cm} p{1cm} p{1cm}@{}} 
+\kill
+\caption[The 47 CpGs and 7 interactions selected for cord blood telomere length.]{\small The 47 CpGs and 7 interactions selected for cord blood telomere length. From left to right column: names of the CpGs or CpG-CpG interactions, coefficients (contributing weights) of each CpG in the final model with bootstrap p-value, the fully adjusted association and corrected p-value obtained in epigenome-wide association analysis (EWAS), the chromosome where the CpGs were located and the genes to which the CpGs were mapped. Gene names of interaction terms (two gene names in italic and separated by “*”) indicate that both interacting CpGs were annotated with gene names. \label{suppl_tab:chapter2_2}}\\
+\toprule
+\textbf{Name of CpG or interaction} & \textbf{Coefficient (bootstrap p-value)} & \textbf{EWAS Coefficient (p-value)} & \textbf{Chromosome} & \textbf{Position on chromosome} & \textbf{Relation to island} & \textbf{Gene name} & \textbf{DMR} & \textbf{Promoter associated} \\\midrule
+%(intercept) & 1.1605 (0.00e+00) &  &  &  &  &  &  &  \\ \midrule
+cg00036011 & 0.0169 (4.00e-04) & 20.68 (9.17e-04) & chr6 & 26271718 & N\_Shore & HIST1H3G; HIST1H2BI &  &  \\ \midrule
+cg00064950 & -0.0135 (1.10e-03) & -8.51 (4.32e-03) & chr17 & 7184216 & Island & SLC2A4 &  &  \\ \midrule
+cg00487989 & 0.0177 (7.00e-04) & 7.64 (7.07e-04) & chr16 & 89688244 & OpenSea & DPEP1 &  &  \\ \midrule
+cg00871560 & 0.0112 (1.12e-02) & 1.47 (2.32e-04) & chr3 & 132756721 & N\_Shore & TMEM108 &  &  \\ \midrule
+cg00973724 & 0.0109 (1.18e-02) & 7.43 (2.76e-03) & chr12 & 49524797 & Island & TUBA1B &  & yes \\ \midrule
+cg00973724:cg00064950 & -0.0086 (2.66e-02) &  &  &  &  & \textit{TUBA1B * SLC2A4} &  &  \\ \midrule
+cg01567315 & 0.0156 (1.10e-03) & 4.52 (2.60e-04) & chr1 & 155650264 & OpenSea & YY1AP1 &  &  \\ \midrule
+cg02576753 & 0.0132 (4.40e-03) & 1.56 (2.56e-06) & chr15 & 27772640 & OpenSea & GABRG3 &  &  \\ \midrule
+cg02802645 & -0.0139 (5.60e-03) & -6.17 (3.64e-03) & chr22 & 38904757 & S\_Shore &  &  &  \\ \midrule
+cg03891344 & -0.0193 (4.00e-04) & -9.98 (1.25e-04) & chr16 & 19533212 & Island & GDE1 &  & yes \\ \midrule
+cg04372430 & -0.0074 (7.54e-02) & -9.06 (6.31e-03) & chr8 & 48591406 & OpenSea & SPIDR &  &  \\ \midrule
+cg04372430:cg16435922 & -0.0171 (2.00e-04) &  &  &  &  &  &  &  \\ \midrule
+cg06105699 & 0.0162 (4.00e-04) & 1.15 (2.53e-03) & chr17 & 79971436 & OpenSea & ASPSCR1 &  &  \\ \midrule
+cg06529600 & -0.0066 (1.18e-01) & -2.15 (2.60e-03) & chr6 & 112652308 & OpenSea &  &  &  \\ \midrule
+cg06826039 & -0.0099 (2.82e-02) & -6.65 (3.07e-04) & chr1 & 204379650 & N\_Shore & PPP1R15B &  & yes \\ \midrule
+cg07131116 & 0.0113 (2.57e-02) & 9.4 (2.34e-06) & chr14 & 94546722 & N\_Shore & DDX24; IFI27L1 &  & yes \\ \midrule
+cg07417551 & 0.0108 (1.75e-02) & 3.34 (3.30e-03) & chr19 & 14586295 & S\_Shore & PTGER1 &  &  \\ \midrule
+cg08878914 & -0.0099 (2.53e-02) & -5.9 (4.85e-03) & chr8 & 86435445 & OpenSea &  &  &  \\ \midrule
+cg09793256 & -0.0112 (9.80e-03) & -7.08 (4.66e-04) & chr2 & 55646604 & N\_Shore & CCDC88A & DMR & yes \\ \midrule
+cg09880724 & -0.0142 (1.30e-03) & -34.01 (3.75e-03) & chr16 & 87425644 & Island & FBXO31; MAP1LC3B &  & yes \\ \midrule
+cg11300971 & 0.0143 (4.10e-03) & 1.88 (1.33e-04) & chr4 & 89619038 & OpenSea & NAP1L5; HERC3 &  & yes \\ \midrule
+cg11455582 & -0.0129 (3.90e-03) & -8.57 (7.86e-03) & chr3 & 155272990 & OpenSea & PLCH1 &  &  \\ \midrule
+cg12581244 & 0.0091 (6.35e-02) & 4.65 (2.06e-03) & chr17 & 33700295 & N\_Shore & SLFN11 &  & yes \\ \midrule
+cg13074173 & -0.0074 (7.85e-02) & -3.27 (4.55e-03) & chr8 & 144462007 & Island & RHPN1 &  &  \\ \midrule
+cg13074173:cg00973724 & -0.0146 (2.20e-03) &  &  &  &  & \textit{RHPN1 * TUBA1B} &  &  \\ \midrule
+cg14055864 & -0.0129 (7.50e-03) & -7.72 (3.72e-03) & chr3 & 138067120 & Island & MRAS &  &  \\ \midrule
+cg14102251 & 0.0062 (1.46e-01) & 6.08 (7.67e-03) & chr14 & 75745098 & Island & FOS &  &  \\ \midrule
+cg14102251:cg12581244 & 0.0101 (2.70e-02) &  &  &  &  & \textit{FOS * SLFN11} &  &  \\ \midrule
+cg14264119 & 0.0169 (0.00e+00) & 2.37 (5.41e-05) & chr10 & 11783794 & N\_Shore & ECHDC3 &  &  \\ \midrule
+cg14493336 & 0.0085 (3.73e-02) & 0.68 (5.11e-03) & chr2 & 65295115 & OpenSea & CEP68 &  &  \\ \midrule
+cg14493336:cg14264119 & 0.0091 (1.50e-02) &  &  &  &  & \textit{CEP68 * ECHDC3} &  &  \\ \midrule
+cg15380694 & 0.0125 (1.06e-02) & 9.52 (3.49e-04) & chr8 & 125577065 & OpenSea & MTSS1 &  & yes \\ \midrule
+cg15661580 & -0.0132 (6.00e-03) & -3.82 (1.04e-03) & chr10 & 71896835 & OpenSea &  &  &  \\ \midrule
+cg15821589 & -0.0169 (2.00e-04) & -2.89 (8.26e-06) & chr1 & 78444904 & Island & FUBP1 &  &  \\ \midrule
+cg16435922 & 0.016 (6.00e-04) & 3.84 (4.55e-05) & chr16 & 55053053 & Island &  &  &  \\ \midrule
+cg17282982 & 0.0161 (0.00e+00) & 34.56 (4.40e-05) & chr1 & 114355064 & Island & RSBN1 &  & yes \\ \midrule
+cg17332573 & 0.0126 (3.10e-03) & 10.68 (1.22e-06) & chr6 & 26250934 & N\_Shore & HIST1H2BH; IST1H3F &  & yes \\ \midrule
+cg19822755 & -0.0108 (7.60e-03) & -1.95 (1.97e-04) & chr16 & 30108259 & S\_Shore & YPEL3 &  &  \\ \midrule
+cg20249169 & 0.0128 (6.60e-03) & 10.23 (2.72e-03) & chr2 & 64881356 & Island & SERTAD2 &  &  \\ \midrule
+cg20249169:cg07417551 & 0.0191 (1.00e-03) &  &  &  &  & \textit{SERTAD2 * PTGER1} &  &  \\ \midrule
+cg20467667 & 0.0127 (6.10e-03) & 15.65 (1.32e-06) & chr10 & 75987922 & OpenSea & ADK &  & yes \\ \midrule
+cg21954346 & 0.0126 (5.80e-03) & 8.03 (2.26e-04) & chr16 & 68271489 & Island & ESRP2 &  & yes \\ \midrule
+cg22069262 & -0.0095 (4.73e-02) & -3.66 (6.60e-03) & chr7 & 1587402 & Island & TMEM184A &  &  \\ \midrule
+cg22335713 & 0.0106 (1.36e-02) & 4.78 (3.94e-04) & chr10 & 123357603 & Island & FGFR2 &  &  \\ \midrule
+cg22335713:cg22577984 & -0.0157 (5.10e-03) &  &  &  &  & \textit{FGFR2 * C2CD2L} &  &  \\ \midrule
+cg22577984 & -0.011 (1.83e-02) & -2.86 (5.99e-03) & chr11 & 118981363 & S\_Shelf & C2CD2L &  &  \\ \midrule
+cg22749642 & 0.012 (4.70e-03) & 1.29 (6.78e-03) & chr11 & 857033 & N\_Shore & TSPAN4 &  &  \\ \midrule
+cg23455212 & -0.0056 (2.24e-01) & -1.7 (8.00e-03) & chr12 & 91505417 & OpenSea & LUM &  &  \\ \midrule
+cg24803876 & 0.0112 (1.07e-02) & 12.81 (7.11e-04) & chr8 & 67340974 & Island & RRS1 &  &  \\ \midrule
+cg26035817 & -0.0115 (1.70e-02) & -1.89 (7.30e-04) & chr1 & 114414802 & OpenSea & PTPN22 &  & yes \\ \midrule
+cg26110653 & -0.0139 (3.00e-04) & -6.7 (7.53e-06) & chr13 & 38924412 & Island & UFM1 &  & yes \\ \midrule
+cg26725552 & -0.0143 (2.40e-03) & -2.77 (1.73e-03) & chr10 & 126314758 & OpenSea & FAM53B &  &  \\ \midrule
+cg26795934 & 0.0079 (1.01e-01) & 23.3 (7.15e-06) & chr11 & 58421700 & OpenSea &  &  &  \\ \midrule
+ch.7.1140112F & 0.0105 (3.39e-02) & 10.2 (1.28e-05) & chr7 & 49032475 & OpenSea &  &  &  \\ \bottomrule
+
+\end{longtable}
+\end{landscape}
+
+
+\newpage
+\begin{landscape}
+
+%\begin{table}[!htb]
+\centering
+\scriptsize
+\begin{longtable}{@{}p{3cm} p{3cm} p{2.5cm} p{1.5cm} p{1.5cm} p{1.5cm} p{1cm} p{1cm} p{1cm}@{}} 
+\kill
+\caption[The 31 CpGs and 5 interactions selected for telomere attrition.]{\small The 31 CpGs and 5 interactions selected for telomere attrition. From left to right column: names of the CpGs or CpG-CpG interactions, coefficients (contributing weights) of each CpG in the final model with bootstrap p-value, the fully adjusted association and corrected p-value obtained in epigenome-wide association analysis (EWAS), the chromosome where the CpGs were located and the genes to which the CpGs were mapped. DMR: differentially methylated region. RDMR: reprogramming-specific DMR. Gene names of interaction terms (two gene names in italic and separated by “*”) indicate that both interacting CpGs were annotated with gene names.\label{suppl_tab:chapter2_3}}
+\\\toprule
+\textbf{Name of CpG or interaction} & \textbf{Coefficient (bootstrap p-value)} & \textbf{EWAS Coefficient (p-value)} & \textbf{Chromosome} & \textbf{Position on chromosome} & \textbf{Relation to island} & \textbf{Gene name} & \textbf{DMR} & \textbf{Promoter associated} \\\midrule
+%(intercept) & 8e-04 (4.62e-01) &  &  &  &  &  &  &  \\ \midrule
+cg02537587 & 0.002   (1.90e-03) & 1.24   (3.32e-05) & chr12 & 3982809 & S\_Shore & PARP11 &  & yes \\ \midrule
+cg02690648 & 0.0024   (1.00e-04) & 1.93   (1.49e-06) & chr8 & 10683044 & OpenSea & PINX1;   MIR1322 &  &  \\ \midrule
+cg04043642 & -0.0024   (4.00e-04) & -0.17   (6.00e-03) & chr20 & 55842871 & S\_Shore & BMP7 &  &  \\ \midrule
+cg04935434 & 0.0021   (2.10e-03) & 1.12   (3.83e-03) & chr2 & 177024947 & Island &  &  &  \\ \midrule
+cg05201958 & 0.002   (7.00e-04) & 0.14   (1.34e-03) & chr10 & 61968731 & OpenSea & ANK3 &  &  \\ \midrule
+cg06107116 & 0.0019   (1.00e-03) & 1.31   (6.96e-05) & chr6 & 33267515 & Island & TAPBP;   RGL2 &  & yes \\ \midrule
+cg08134068 & -0.0022   (3.00e-04) & -1.37   (9.09e-03) & chr7 & 151039078 & Island & NUB1 &  & yes \\ \midrule
+cg09366730 & -0.0021   (1.90e-03) & -0.2   (4.61e-06) & chr4 & 2341370 & Island & ZFYVE28 &  &  \\ \midrule
+cg10020325 & 0.0016   (9.90e-03) & 0.17   (7.77e-03) & chr2 & 220362163 & Island & GMPPA &  & yes \\ \midrule
+cg10020325:cg16798728 & -0.0025   (1.00e-04) &  &  &  &  & \textit{GMPPA *   DPP6} &  &  \\ \midrule
+cg11086312 & 0.002   (1.60e-03) & 0.1   (9.34e-04) & chr14 & 92720273 & OpenSea &  &  &  \\ \midrule
+cg11872375 & 0.0024   (3.00e-04) & 0.7   (3.43e-04) & chr12 & 124709358 & OpenSea & ZNF664-FAM101A &  &  \\ \midrule
+cg12267637 & 0.0018   (2.90e-03) & 0.15   (7.96e-04) & chr2 & 4102455 & OpenSea &  &  &  \\ \midrule
+cg12267637:cg23423086 & -0.0017   (4.20e-03) &  &  &  &  &  &  &  \\ \midrule
+cg12782249 & -0.0017   (4.50e-03) & -0.07   (6.00e-04) & chr15 & 91458455 & OpenSea & MAN2A2 &  &  \\ \midrule
+cg13960352 & 0.0017   (3.10e-03) & 0.59   (4.79e-06) & chr19 & 45826863 & Island & CKM &  &  \\ \midrule
+cg15072796 & 0.0015   (1.40e-02) & 1.31   (9.86e-04) & chr10 & 105727772 & S\_Shore & SLK &  &  \\ \midrule
+cg16467775 & -0.0017   (4.30e-03) & -0.2   (7.31e-04) & chr16 & 90085110 & Island & DBNDD1 &  &  \\ \midrule
+cg16718624 & -0.0016   (3.70e-03) & -3.55   (1.38e-03) & chr3 & 77089518 & S\_Shore & ROBO2 &  &  \\ \midrule
+cg16798728 & -0.0015   (7.50e-03) & -0.22   (7.03e-03) & chr7 & 153984755 & OpenSea & DPP6 &  &  \\ \midrule
+cg16798728:cg15072796 & -0.0022   (3.00e-04) &  &  &  &  & \textit{DPP6 * SLK} &  &  \\ \midrule
+cg16975599 & 0.0017   (7.40e-03) & 0.15   (4.88e-05) & chr3 & 158962761 & OpenSea & IQCJ &  &  \\ \midrule
+cg17751153 & -0.0021   (1.00e-03) & -0.39   (3.51e-04) & chr5 & 447880 & OpenSea & EXOC3 &  & yes \\ \midrule
+cg19027504 & 0.0025   (0.00e+00) & 1.23   (1.39e-04) & chr12 & 40013700 & OpenSea & ABCD2 &  & yes \\ \midrule
+cg19291087 & 0.002   (1.00e-03) & 1.27   (1.67e-04) & chr2 & 3502760 & N\_Shore & ADI1 &  &  \\ \midrule
+cg19291087:cg04935434 & -0.0022   (4.00e-04) &  &  &  &  &  &  &  \\ \midrule
+cg19291087:cg16718624 & 0.0021   (5.00e-04) &  &  &  &  & \textit{ADI1 * ROBO2} &  &  \\ \midrule
+cg19887293 & -0.0015   (8.80e-03) & -0.2   (1.19e-03) & chr6 & 33132693 & S\_Shelf & COL11A2 &  &  \\ \midrule
+cg20054536 & -0.0027   (7.00e-04) & -0.27   (1.40e-05) & chr19 & 376069 & Island & THEG &  &  \\ \midrule
+cg23155965 & 0.0021   (5.00e-04) & 0.11   (2.70e-03) & chr10 & 134778176 & N\_Shore &  &  &  \\ \midrule
+cg23423086 & 0.0017   (6.50e-03) & 0.58   (1.24e-03) & chr11 & 85856245 & OpenSea &  &  &  \\ \midrule
+cg23965459 & -0.0025   (0.00e+00) & -0.52   (3.71e-04) & chr14 & 104647094 & S\_Shore & KIF26A &  &  \\ \midrule
+cg24101053 & 0.0021   (1.00e-03) & 0.56   (1.03e-03) & chr5 & 14419738 & OpenSea & TRIO &  &  \\ \midrule
+cg24790788 & -0.0015   (8.60e-03) & -0.1   (1.05e-03) & chr3 & 145879626 & S\_Shore & PLOD2 & RDMR &  \\ \midrule
+cg24942922 & -8e-04   (1.28e-01) & -0.17   (2.41e-04) & chr3 & 120003547 & N\_Shore &  &  &  \\ \midrule
+cg25615010 & 0.0013   (3.78e-02) & 1.9   (7.57e-03) & chr7 & 152456741 & Island & ACTR3B &  & yes \\ \bottomrule
+   
+%\end{tabular}
+%\end{table}
+
+\end{longtable}
+\end{landscape}
+
+
+\newpage
+\begin{table}[htbp]
+    \caption{\small Comparison of characteristics of the selected subset with the total data in ENVIR\textit{ON}AGE cohort.}
+    \label{suppl_tab:chapter2_4}
+    \centering
+    \scriptsize
+    \begin{tabular}{lcc}
+        \toprule
+        & \textbf{Selected data (N=247)} & \textbf{Total data (N=916)} \\
+        \midrule
+        \textbf{Newborns} & & \\
+        Sex &  & \\
+        \hspace{1em} Female & 121 (49.0\%) & 459 (50.1\%) \\
+        Ethnicity &  & \\
+        \hspace{1em} European & 231 (93.5\%) & 808 (88.2\%) \\
+        Birth weight (kg) & 3.39 ± 0.46 & 3.39 ± 0.48 \\
+        Gestational age (weeks) & 39.24 ± 1.37 & 39.13 ± 1.58 \\
+        \midrule
+        \textbf{Mothers} & & \\
+        Education &  & \\
+        \hspace{1em} No diploma & 24 (9.7\%) & 115 (12.6\%) \\
+        \hspace{1em} High school diploma & 67 (27.1\%) & 214 (23.4\%) \\
+        \hspace{1em} 3-year college & 124 (50.2\%) & 354 (38.6\%) \\
+        \hspace{1em} A 4-year college or university & 32 (13.0\%) & 114 (12.4\%) \\
+        Smoking status &  & \\
+        \hspace{1em} Never smoker & 167 (67.6\%) & 582 (63.5\%) \\
+        \hspace{1em} Former smoker & 48 (19.4\%) & 210 (22.9\%) \\
+        \hspace{1em} Smoker & 32 (13.0\%) & 124 (13.5\%) \\
+        Parity &  & \\
+        \hspace{1em} Primiparous & 129 (52.2\%) & 503 (54.9\%) \\
+        \hspace{1em} Secundiparous & 95 (38.5\%) & 313 (34.2\%) \\
+        \hspace{1em} Multiparous & 23 (9.3\%) & 100 (10.9\%) \\
+        With pregnancy complications & 37 (15.0\%) & 169 (18.4\%) \\
+        Age at delivery (years) & 30.21 ± 4.38 & 29.99 ± 4.31 \\
+        Pre-pregnancy BMI (kg/m\textsuperscript{2}) & 24.28 ± 4.56 & 24.26 ± 4.54 \\
+        \midrule
+        \textbf{Fathers} & & \\
+        Age at the mother's delivery (years) & 32.87 ± 5.60 & 31.88 ± 5.52 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+
+
+% -----chapter 3 -----
+\newpage
+\begin{landscape}
+\centering \scriptsize
+\begin{table}[ht]
+    \caption{\small  26 SNPs related to telomere length and aging involved in the current study.}
+    \label{suppl_tab:chapter3_1}
+    \centering
+    \scriptsize
+    \begin{tabular}{p{4cm} p{1.5cm} p{2.5cm} p{3cm} p{1cm} p{2cm}}
+        \toprule
+        \textbf{SNP (major/minor allele)} & \textbf{Gene} & \textbf{Position} & \textbf{Discovery study} & \textbf{MAF} & \textbf{HWE p-value} \\
+        \midrule
+        rs918147 (G/A) & SOD2 & chr6:15947936 & Luetenta \textit{et al.}, (2007) & 0.293 & 0.046 \\\midrule
+        rs13409581 (C/G) & LEPR & chr1:65957465 & Luetenta \textit{et al.}, (2007) & 0.238 & 0.160 \\\midrule
+        rs1137101 (A/G) & LEPR & chr1:65387935 & Luetenta \textit{et al.}, (2007) & 0.237 & 0.153 \\\midrule
+        rs10830963 (C/G) & MTNR1B & chr11:9275163 & Lyssenko \textit{et al.}, (2009) & 0.383 & 0.214 \\\midrule
+        rs2664009 (C/G) & GAPDH & chr12:6538148 & Luetenta \textit{et al.}, (2007) & 0.318 & 0.244 \\\midrule
+        rs751141 (T/A) & LEPR & chr1:65938341 & Luetenta \textit{et al.}, (2007) & 0.183 & 0.094 \\\midrule
+        rs10494379 (C/A) & NPY & chr7:15950284 & Luetenta \textit{et al.}, (2007) & 0.429 & 0.245 \\\midrule
+        rs2735940 (G/T) & NPHP1 & chr2:11014501 & Levy \textit{et al.}, (2010) & 0.333 & 0.264 \\\midrule
+        rs3757334 (T/G) & MYLIP & chr6:12635856 & Luetenta \textit{et al.}, (2007) & 0.283 & 0.140 \\\midrule
+        rs981778 (G/A) & MYLIP & chr6:16233651 & Luetenta \textit{et al.}, (2007) & 0.178 & 0.127 \\\midrule
+        rs16847897 (C/T) & TERC & chr3:17006041 & Prescott \textit{et al.}, (2011) & 0.316 & 0.207 \\\midrule
+        rs653911 (A/G) & ZNF676 & chr19:22176638 & Mannino \textit{et al.}, (2012) & 0.281 & 0.139 \\\midrule
+        rs2736098 (A/G) & TERT & chr5:132171197 & Pooley \textit{et al.}, (2010) & 0.383 & 0.034 \\\midrule
+        rs207608 (C/T) & VDR & chr12:48272311 & Verma \textit{et al.}, (2002) & 0.290 & 0.267 \\\midrule
+        rs1800202 (C/A) & CCR2 & chr3:46439680 & Wei \textit{et al.}, (2013) & 0.350 & 0.288 \\\midrule
+        rs5522 (G/A) & NR3C2 & chr4:148432383 & Codd \textit{et al.}, (2013) & 0.218 & 0.060 \\\midrule
+        rs11742827 (G/T) & ACTP2 & chr7:52487739 & Luiz \textit{et al.}, (2010) & 0.225 & 0.456 \\\midrule
+        rs10418451 (C/T) & DAB1 & chr1:6547293 & Xun \textit{et al.}, (2011) & 0.318 & 0.433 \\\midrule
+        rs1804532 (G/T) & DAT1 & chr5:134139295 & Mitchell \textit{et al.}, (2014) & 0.092 & 0.124 \\\midrule
+        rs8045662 (C/T) & SIRT2 & chr7:21919885 & Mitchell \textit{et al.}, (2014) & 0.283 & 0.428 \\\midrule
+        rs3758391 (T/C) & TRHR & chr8:119791333 & Codd \textit{et al.}, (2013) & 0.429 & 0.202 \\\midrule
+        rs4783702 (G/A) & SIRT2 & chr7:21919885 & Mitchell \textit{et al.}, (2014) & 0.338 & 0.326 \\\midrule
+        rs4746720 (T/C) & SIRT1 & chr10:730949 & TenNapel \textit{et al.}, (2014) & 0.316 & 0.117 \\\midrule
+        rs3811448 (T/C) & DCTN2 & chr10:86687164 & TenNapel \textit{et al.}, (2014) & 0.283 & 0.292 \\\midrule
+        rs2855178 (T/C) & SIRT3 & chr11:730949 & Mannino \textit{et al.}, (2015) & 0.204 & 0.133 \\\midrule
+        rs3758391 (A/G) & DCAF4 & chr14:72948525 & Mannino \textit{et al.}, (2015) & 0.281 & 0.433 \\\bottomrule
+        \multicolumn{6}{l}{\tiny\textsuperscript{*}{MAF}: minor allele frequency in the 281 samples used in the current study.} \\
+        \multicolumn{6}{l}{\tiny\textsuperscript{*}{HWE P-value}: Hardy-Radberg equilibrium chi-square test p-value in the 281 samples used in the current study.}
+    \end{tabular}
+\end{table}
+\end{landscape}
+
+\newpage
+
+\begin{table}[ht]
+    \caption[Summary of \textit{cis} SNP-CpG pairs]{\small Numbers of SNP-CpG pairs in \textit{cis} ($\pm$500kb) and the number of CpG that were significantly associated with each SNP.}
+    \label{suppl_tab:chapter3_2}
+    \centering
+    \scriptsize
+    \begin{tabular}{p{2.5cm} p{1cm} p{2.5cm} p{2cm} p{2cm}}
+        \toprule
+        \textbf{SNP} & \textbf{Gene name} & \textbf{SNP position} & \textbf{\#CpGs in cis} & \textbf{\#CpGs associated} \\ \midrule
+        rs1475398 (C/G) & \textit{LEPR} & chr1:65517574 & 349 & 2 \\ \midrule
+        rs1349381 (A/G) & \textit{LEPR} & chr1:65579645 & 348 & 3 \\\midrule
+        rs10949379 (G/A) & \textit{LEPR} & chr1:65580244 & 345 & 1 \\\midrule
+        rs6669117 (T/C) & \textit{LEPR} & chr1:65559389 & 471 & 14 \\\midrule
+        rs4452212 (G/A) & \textit{CXCR4} & chr2:130652841 & 66 & 0 \\\midrule
+        rs1049679 (T/C) & \textit{NXPH2} & chr2:139264101 & 73 & 1 \\\midrule
+        rs11125529 (C/A) & \textit{ACY1P2} & chr2:54824729 & 238 & 0 \\\midrule
+        rs16941959 (C/T) & \textit{TERC} & chr3:169747313 & 405 & 11 \\\midrule
+        rs16847897 (G/C) & \textit{TERC} & chr3:169830328 & 420 & 2 \\\midrule
+        rs1045143 (T/C) & \textit{DAT1} & chr5:13751135 & 1435 & 4 \\\midrule
+        rs3816246 (G/A) & \textit{SOD2} & chr6:159461936 & 302 & 0 \\\midrule
+        rs7375384 (T/C) & \textit{MYLIP} & chr6:16253536 & 331 & 2 \\\midrule
+        rs4827135 (C/T) & \textit{SIRT3} & chr7:28753038 & 258 & 1 \\\midrule
+        rs491985 (T/C) & \textit{OBFC1} & chr10:103916158 & 680 & 9 \\\midrule
+        rs9402907 (C/A) & \textit{OBFC1} & chr10:103916707 & 650 & 1 \\\midrule
+        rs7114774 (T/C) & \textit{SIRT3} & chr11:210998 & 882 & 1 \\\midrule
+        rs1657322 (T/C) & \textit{KRT80} & chr12:52197344 & 569 & 0 \\\midrule
+        rs4786063 (G/T) & \textit{GAPDH} & chr12:21958183 & 376 & 1 \\\midrule
+        rs10499181 (G/A) & \textit{TPH2} & chr12:71951843 & 448 & 1 \\\midrule
+        rs73076165 (T/C) & \textit{DCAF4} & chr14:65170587 & 752 & 1 \\\midrule
+        rs1386934 (C/T) & \textit{MON2} & chr14:91584263 & 808 & 1 \\\midrule
+        rs1047337 (T/C) & \textit{CCDC94} & chr18:4373417 & 1248 & 6 \\\midrule
+        rs2037284 (C/T) & \textit{CTC1} & chr17:8232774 & 1034 & 0 \\\midrule
+        rs1342626 (G/T) & \textit{ZNF676} & chr19:2216658 & 294 & 1 \\\midrule
+        rs705217 (T/C) & \textit{SIRT6} & chr19:4176088 & 1074 & 4 \\\midrule
+        rs75017 (A/G) & \textit{RTEL1} & chr20:63790269 & 370 & 1 \\\bottomrule
+    \end{tabular}
+\end{table}
+
+
+
+\newpage
+\begin{landscape}
+
+%\begin{table}[!htb]
+\centering
+\scriptsize
+\begin{longtable}{@{}p{1.3cm} p{1.7cm} p{.8cm} p{1.2cm} p{1.7cm} p{1.2cm} p{.9cm} p{1.2cm} p{.9cm} p{1.2cm} p{.9cm} p{1.2cm}@{}} 
+\kill
+\caption[57 SNP-CpG pairs identified significant in both dominant coding and additive coding models]{\small 57 SNP-CpG pairs identified significant (under Bonferroni correction) in both dominant coding and additive coding models, among which 22 mQTLs confirmed the findings in mQTLdb at birth. All models were adjusted for newborn sex, gestational age, ethnicity, birth weight, maternal medical conditions during pregnancy, pre-pregnancy BMI, parity, education level, smoking status, paternal age and cell type heterogeneity.  \label{suppl_tab:chapter3_3}}\\
+\toprule
+\multicolumn{3}{c}{\textbf{SNP}} & \multicolumn{3}{c}{\textbf{CpG}} & \multicolumn{2}{c}{\textbf{binary model}} & \multicolumn{2}{c}{\textbf{additive model}} & \multicolumn{2}{c}{\textbf{mQTLdb}} \\\midrule
+\textbf{SNP} & \textbf{position} & \textbf{gene} & \textbf{CpG} & \textbf{position} & \textbf{gene} & \multicolumn{1}{c}{\textbf{beta}} & \multicolumn{1}{c}{\textbf{adj. p-value}} & \multicolumn{1}{c}{\textbf{beta}} & \multicolumn{1}{c}{\textbf{adj. p-value}} & \multicolumn{1}{c}{\textbf{beta}} & \multicolumn{1}{c}{\textbf{p-value}} \\ \midrule
+rs1475398 & chr1:65517574 & \textit{LEPR} & cg05197142 & chr1:65990802 & \textit{LEPR} & 0.268 & 5.44e-12 & 0.235 & 1.18e-14 &  &  \\ \midrule
+rs1475398 & chr1:65517574 & \textit{LEPR} & cg06864398 & chr1:65774568 & \textit{DNAJC6} & -0.150 & 1.09e-04 & -0.139 & 1.75e-06 &  &  \\ \midrule
+rs1343981 & chr1:65579645 & \textit{LEPR} & cg05197142 & chr1:65990802 & \textit{LEPR} & 0.278 & 2.87e-13 & 0.248 & 3.02e-16 &  &  \\ \midrule
+rs1343981 & chr1:65579645 & \textit{LEPR} & cg09168320 & chr1:66031046 & \textit{LEPR} & -0.391 & 1.20e-09 & -0.361 & 1.19e-12 &  &  \\ \midrule
+rs1343981 & chr1:65579645 & \textit{LEPR} & cg06864398 & chr1:65774568 & \textit{DNAJC6} & -0.175 & 4.59e-07 & -0.155 & 2.26e-08 &  &  \\ \midrule
+rs10493379 & chr1:65580244 & \textit{LEPR} & cg05197142 & chr1:65990802 & \textit{LEPR} & 0.275 & 6.30e-13 & 0.247 & 5.29e-16 &  &  \\ \midrule
+rs10493379 & chr1:65580244 & \textit{LEPR} & cg09168320 & chr1:66031046 & \textit{LEPR} & -0.398 & 4.10e-10 & -0.367 & 3.70e-13 &  &  \\ \midrule
+rs10493379 & chr1:65580244 & \textit{LEPR} & cg06864398 & chr1:65774568 & \textit{DNAJC6} & -0.173 & 7.16e-07 & -0.154 & 3.09e-08 &  &  \\ \midrule
+rs6669117 & chr1:65595389 & \textit{LEPR} & cg09168320 & chr1:66031046 & \textit{LEPR} & -0.572 & 5.23e-20 & -0.431 & 1.75e-29 &  &  \\ \midrule
+rs6669117 & chr1:65595389 & \textit{LEPR} & cg05197142 & chr1:65990802 & \textit{LEPR} & 0.224 & 7.08e-07 & 0.175 & 1.38e-10 &  &  \\ \midrule
+rs4452212 & chr2:136258421 & \textit{CXCR4} & cg20242066 & chr2:136595261 & \textit{LCT} & -0.267 & 2.73e-04 & -0.195 & 1.39e-07 &  &  \\ \midrule
+rs11125529 & chr2:54248729 & \textit{ACYP2} & cg13006717 & chr2:54479214 & \textit{ACYP2} & -0.213 & 2.66e-10 & -0.199 & 1.07e-10 & -0.709 & 9.67e-44 \\ \midrule
+rs10936599 & chr3:169774313 & \textit{TERC} & cg08193579 & chr3:169529701 & \textit{LRRC34} & 0.491 & 1.68e-04 & 0.452 & 2.84e-05 & 0.503 & 6.53e-24 \\ \midrule
+rs10936599 & chr3:169774313 & \textit{TERC} & cg21687591 & chr3:169492002 & \textit{MYNN} & -0.381 & 8.39e-20 & -0.333 & 9.96e-20 &  &  \\ \midrule
+rs10936599 & chr3:169774313 & \textit{TERC} & cg13337095 & chr3:169531783 & \textit{LRRC34} & 0.382 & 4.18e-05 & 0.358 & 4.53e-06 &  &  \\ \midrule
+rs10936599 & chr3:169774313 & \textit{TERC} & cg04714994 & chr3:169530875 & \textit{LRRC34} & 0.225 & 1.68e-04 & 0.208 & 2.84e-05 &  &  \\ \midrule
+rs10936599 & chr3:169774313 & \textit{TERC} & cg03369965 & chr3:169531731 & \textit{LRRC34} & 0.353 & 1.68e-04 & 0.336 & 2.84e-05 &  &  \\ \midrule
+rs10936599 & chr3:169774313 & \textit{TERC} & cg05344026 & chr3:169530920 & \textit{LRRC34} & 0.324 & 1.68e-04 & 0.302 & 2.84e-05 &  &  \\ \midrule
+rs16847897 & chr3:169850328 & \textit{TERC} & cg08193579 & chr3:169529701 & \textit{LRRC34} & 0.499 & 3.24e-04 & 0.465 & 5.19e-06 & 0.419 & 5.38e-17 \\ \midrule
+rs16847897 & chr3:169850328 & \textit{TERC} & cg13337095 & chr3:169531783 & \textit{LRRC34} & 0.338 & 6.27e-04 & 0.319 & 8.66e-06 &  &  \\ \midrule
+rs2841505 & chr6:13571363 & \textit{SIRT5} & cg02206980 & chr6:13574034 & \textit{SIRT5} & -0.468 & 3.38e-23 & -0.421 & 1.39e-32 & -0.626 & 1.33e-55 \\ \midrule
+rs2841505 & chr6:13571363 & \textit{SIRT5} & cg01064902 & chr6:13574091 & \textit{SIRT5} & 0.478 & 2.74e-20 & 0.392 & 3.59e-22 & 0.575 & 1.31e-33 \\ \midrule
+rs2841505 & chr6:13571363 & \textit{SIRT5} & cg19366958 & chr6:13574150 & \textit{SIRT5} & 0.216 & 1.79e-07 & 0.174 & 5.83e-08 & 0.308 & 1.14e-10 \\ \midrule
+rs2841505 & chr6:13571363 & \textit{SIRT5} & cg07534331 & chr6:13574296 & \textit{SIRT5} & 0.444 & 7.79e-05 & 0.446 & 2.63e-08 & 0.613 & 4.35e-54 \\ \midrule
+rs511744 & chr11:219089 & \textit{SIRT3} & cg23513443 & chr11:236781 & \textit{PSMD13; SIRT3} & -0.190 & 1.45e-07 & -0.161 & 3.19e-09 & -0.417 & 3.63e-19 \\ \midrule
+rs17653722 & chr12:52193734 & \textit{KRT80} & cg08070646 & chr12:52616097 & \textit{LOC283404} & -0.231 & 1.73e-06 & -0.195 & 1.45e-05 & -0.327 & 5.70e-09 \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg07142400 & chr12:6602447 & \textit{NCAPD2; MRPL51} & 0.598 & 1.40e-32 & 0.522 & 1.15e-58 & 0.576 & 2.40e-52 \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg10692528 & chr12:6605071 & \textit{NCAPD2} & 0.470 & 2.15e-19 & 0.363 & 6.79e-23 & 0.476 & 7.66e-24 \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg15719903 & chr12:6570167 & \textit{TAPBPL} & 0.271 & 4.86e-11 & 0.220 & 9.41e-15 & 0.312 & 1.75e-16 \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg10383428 & chr12:6604190 & \textit{NCAPD2} & 0.212 & 2.95e-08 & 0.181 & 3.41e-12 & 0.278 & 5.03e-09 \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg22129323 & chr12:6572482 & \textit{VAMP1} & 0.706 & 4.67e-22 & 0.572 & 9.21e-30 &  &  \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg08283181 & chr12:6619112 & \textit{NCAPD2; SCARNA10} & -0.196 & 3.40e-10 & -0.185 & 3.80e-19 &  &  \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg16399745 & chr12:6604039 & \textit{NCAPD2} & 0.187 & 4.84e-10 & 0.147 & 2.84e-12 &  &  \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg25241256 & chr12:6580691 & \textit{VAMP1} & 0.324 & 4.23e-09 & 0.257 & 2.52e-11 &  &  \\ \midrule
+rs4764600 & chr12:6492814 & \textit{GAPDH} & cg05740381 & chr12:6630724 & \textit{NCAPD2} & -0.204 & 3.37e-05 & -0.178 & 4.11e-08 &  &  \\ \midrule
+rs2535913 & chr14:72948525 & \textit{DCAF4} & cg12610013 & chr14:73409314 & \textit{DCAF4} & -0.250 & 6.91e-17 & -0.201 & 4.25e-19 &  &  \\ \midrule
+rs2535913 & chr14:72948525 & \textit{DCAF4} & cg00792184 & chr14:73355148 & \textit{DPF3} & -0.157 & 6.11e-05 & -0.121 & 5.61e-05 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg08322244 & chr17:8066669 & \textit{VAMP2} & -0.889 & 3.61e-15 & -0.810 & 4.67e-18 & -0.469 & 3.04e-19 \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg11257113 & \multicolumn{2}{l}{chr17:8062204} & -0.266 & 5.95e-10 & -0.227 & 3.71e-10 & -0.293 & 2.94e-10 \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg06726167 & chr17:8076949 & \textit{TMEM107} & -0.203 & 8.72e-09 & -0.157 & 3.78e-07 & -0.336 & 8.46e-18 \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg16597406 & chr17:8130173 & \textit{C17orf68} & -0.349 & 5.01e-06 & -0.318 & 3.78e-07 & -0.336 & 1.58e-12 \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg04219014 & chr17:8150601 & \textit{CTC1} & 1.040 & 1.34e-28 & 0.887 & 3.11e-29 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg26173986 & chr17:8067016 & \textit{VAMP2} & -0.542 & 2.56e-16 & -0.469 & 1.46e-17 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg22315544 & chr17:8066671 & \textit{VAMP2} & -0.440 & 4.95e-16 & -0.398 & 9.42e-19 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg12459718 & chr17:8129997 & \textit{C17orf68} & -0.509 & 1.08e-06 & -0.461 & 8.16e-08 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg14209583 & chr17:8214081 & \textit{ARHGEF15} & -0.232 & 2.56e-06 & -0.205 & 4.55e-07 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg04055490 & \multicolumn{2}{l}{chr17:8059012} & 0.083 & 4.13e-05 & 0.065 & 2.74e-04 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg19537511 & chr17:8213813 & \textit{ARHGEF15} & -0.156 & 2.44e-04 & -0.138 & 9.73e-05 &  &  \\ \midrule
+rs3027234 & chr17:8232774 & \textit{CTC1} & cg21143441 & chr17:8124011 & \textit{C17orf44} & -0.128 & 3.19e-04 & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} \\ \midrule
+rs412658 & chr19:22176638 & \textit{ZNF676} & cg22620746 & chr19:22234992 & \textit{ZNF257} & -0.648 & 4.41e-14 & -0.553 & 1.05e-17 & -0.683 & 5.88e-53 \\ \midrule
+rs412658 & chr19:22176638 & \textit{ZNF676} & cg20662725 & chr19:22235022 & \textit{ZNF257} & -0.364 & 1.88e-10 & -0.336 & 1.54e-15 & -0.573 & 1.20e-37 \\ \midrule
+rs412658 & chr19:22176638 & \textit{ZNF676} & cg06394874 & chr19:22235850 & \textit{ZNF257} & -0.494 & 3.95e-09 & -0.433 & 5.53e-12 & -0.477 & 2.00e-26 \\ \midrule
+rs412658 & chr19:22176638 & \textit{ZNF676} & cg16672337 & chr19:22605111 & \textit{ZNF98; ZNF98} & -0.308 & 4.79e-06 & -0.224 & 2.41e-05 &  &  \\ \midrule
+rs107251 & chr19:4176088 & \textit{SIRT6} & cg23999422 & \multicolumn{2}{l}{chr19:4173466} & 0.890 & 6.18e-24 & 0.814 & 3.84e-24 & 0.773 & 1.21e-39 \\ \midrule
+rs107251 & chr19:4176088 & \textit{SIRT6} & cg09617135 & \multicolumn{2}{l}{chr19:4173482} & 0.553 & 1.86e-16 & 0.498 & 6.16e-16 & 0.529 & 1.41e-18 \\ \midrule
+rs107251 & chr19:4176088 & \textit{SIRT6} & cg23943923 & chr19:4194526 & \textit{ANKRD24} & 0.172 & 1.35e-04 & 0.154 & 1.82e-04 &  &  \\ \midrule
+rs107251 & chr19:4176088 & \textit{SIRT6} & cg02721952 & chr19:4182885 & \textit{SIRT6; ANKRD24} & 0.245 & 1.35e-04 & 0.235 & 4.10e-05 &  &  \\ \bottomrule
+   
+\end{longtable}
+
+
+
+
+\begin{table}[ht]
+    \caption[Nominally significant associations between cord blood telomere length and the CpGs from the identified mQTL]{\small Nominally significant associations between cord blood telomere length and the CpGs from the identified mQTL (p-value < 0.05). All models were adjusted for newborn sex, gestational age, ethnicity, birth weight, maternal medical conditions during pregnancy, pre-pregnancy BMI, parity, education level, smoking status, paternal age, and cell count heteroscedasticity.}
+    \label{suppl_tab:chapter3_4}
+    \centering
+    \scriptsize
+    \begin{tabular}{p{1.5cm} p{2cm} p{3cm} p{1.5cm} p{3.5cm} p{2.7cm}}
+        \toprule
+        \textbf{CpG} & \textbf{Position} & \textbf{Relation to Island} & \textbf{Gene} & \textbf{CpG regulatory feature} & \textbf{Estimate (p-value)} \\ \midrule
+        cg12610013 & Chr4:73409314 & Open Sea & \textit{DCAF4} & & 0.115 (p=0.043) \\ \midrule
+        cg01064902 & Chr6:13574091 & N Shore & \textit{SIRT5} & Promoter Associated & 0.055 (p=0.042) \\ \midrule
+        cg14209583 & Chr17:8214081 & Open Sea & \textit{ARHGEF15} & & -0.080 (p=0.038) \\ \midrule
+        cg22620746 & Chr19:22234992 & Open Sea & \textit{ZNF257} & Promoter Associated & 0.045 (p=0.020) \\ \midrule
+        cg22139223 & Chr12:6572482 & Open Sea & \textit{VAMP1} & Promoter Associated & 0.046 (p=0.046) \\ \midrule
+    \end{tabular}
+\end{table}
+
+
+
+\begin{table}[ht]
+    \caption[Mediation analysis estimates]{\small Estimates (bootstrap p-value) of direct, indirect and total effects from the mediation analysis. All models were adjusted for newborn sex, gestational age, ethnicity, birth weight, maternal medical conditions during pregnancy, pre-pregnancy BMI, parity, education level, smoking status, paternal age, and cell count heteroscedasticity.}
+    \label{suppl_tab:chapter3_5}
+    \centering
+    \scriptsize
+    \begin{tabular}{p{2.7cm} p{2.7cm} p{3.3cm} p{3.5cm} p{3.3cm}}
+        \midrule
+        \textbf{SNP} & \textbf{Direct effect} & \textbf{mediator CpG} & \textbf{Indirect effect (p-value)} & \textbf{Total effect (p-value)} \\ \midrule
+        rs2535913 (DCAF1) & -0.012 (p=0.65) & cg12610013 (DCAF1) & {-0.026 (p=0.04)} & -0.038 (p=0.11) \\ \midrule
+        rs2841505 (SIRT5) & -0.044 (p=0.13) & cg10604902 (SIRT5) & {0.039 (p=0.01)} & -0.0044 (p=0.82) \\ \midrule
+        rs3027234 (CTC1) & -0.011 (p=0.65) & cg14209583 (ARHGEF15) & {0.020 (p=0.02)} & 0.0085 (p=0.72) \\ \midrule
+        rs412658 (ZNF276) & 0.041 (p=0.14) & cg22620746 (ZNF276) & {-0.036 (p=0.01)} & 0.0047 (p=0.83) \\ \midrule
+        rs4764600 (GAPDH) & -0.008 (p=0.80) & cg22192323 (VAMP1) & {0.040 (p=0.01)} & 0.032 (p=0.22) \\ \midrule
+    \end{tabular}
+\end{table}
+
+
+\end{landscape}
+
+
+% ----- chapter 4 -----
+\begin{landscape}
+    \begin{table}[ht]
+    \caption[An overview of the omics data in the HELIX children]{\small An overview of the omics data in the HELIX children.}
+    \label{suppl_tab:chapter4_1}    
+    \centering
+    \scriptsize
+    \begin{tabular}{p{1.7cm} p{3.2cm} p{3cm} p{1.5cm} p{1.5cm} p{1.85cm} p{1.5cm} p{1.5cm}}
+        \toprule
+        \textbf{Molecular layer} & \textbf{Biological matrix} & \textbf{Omics platform} & \textbf{N features initial}\textsuperscript{i} & \textbf{N features after pre- processing}\textsuperscript{ii} & \textbf{N features in multi-omics integration} & \textbf{N samples initial} & \textbf{N samples final}\textsuperscript{iii} \\ \midrule
+        Genotypes & Peripheral blood (buffy coat) & Infinium Global Screening Array (GSA) MD version 1.0, Illumina & 692,597 & 7,150,699 & - & 1,304 & 1,004 \\ \midrule
+        DNA methylation & Peripheral blood (buffy coat) & Infinium HumanMethylation450- Beadchip, Illumina & 485,512 & 386,518 & 1,848 & 1,242 & 990 \\ \midrule
+        Gene expression & Whole blood samples collected in Tempus tubes & HTA v2.0, Affymetrix & 53,732 & 20,315 & 384 & 1,304 & 790 \\ \midrule
+        miRNA expression & Whole blood samples collected in Tempus tubes & SuperSisrt Human miRNA v2, 5bp Adapter, Illumina & 2,578 & 1,789 & 165 & 1,304 & 792 \\ \midrule
+        Proteins & Plasma & 3 multiplex assays, Luminex AbcamBioPlex 100/200; kit Biocrates & 1,653 & 36 & 36 & 1,053 & 972 \\ \midrule
+        \multirow{2}{*}{Metabolites} & Serum & AbsoluteIDQ   p180 kit, Biocrates & 188 & 177 & 177 & 1,209 & 982 \\ \cline{2-8}
+                                    & Urine (pool of last night-time and first morning voids, as a   representative sample of the last 24h) & 1H NMR & 36 & 44 & 44 & 1,212 & 986 \\ 
+        \bottomrule
+        \multicolumn{8}{p{19cm}}{\textsuperscript{i} \scriptsize Number of initial features in the arrays, including control probes, in the commercial kits or in the untargeted H NMR assay.} \\
+        \multicolumn{8}{p{19cm}}{\textsuperscript{ii} \scriptsize For DNA methylation and gene expression, this is the number of features after general preprocessing and probe filtering, but before performing the literature-based pre-selection. For genotypes, this is the number of variants after preprocessing and imputation. }\\
+        \multicolumn{8}{p{19cm}}{\textsuperscript{iii} \scriptsize Number of samples in the study population of the current study.} \\
+    \end{tabular}%
+\end{table}
+\end{landscape}
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Methods of denoising the omics data]{\small Methods of denoising the omics data.}
+\label{suppl_tab:chapter4_denoising}    
+\centering
+\scriptsize\begin{tabular}{@{}m{4cm} m{4.8cm} m{4.7cm} m{4.5cm}@{}}
+\toprule
+\textbf{Omics} & \textbf{Removal of batch effects and variation due to sample quality} & \textbf{Correction in omics-wide association analysis (Approach I)} & \textbf{Denoising before multi-omics integration (Approach II)} \\ \midrule
+Genome-wide genetic variants &  & \multirow{16}{4.5cm}{\begin{tabular}{p{4cm}}Sex, age, first 4 genetic principal components (PCs), blood cell compositions were adjusted for in the multiple regression models.\end{tabular}} &  \\ \cmidrule{1-2} \cmidrule{4-4} 
+DNA methylation & Batch and cell type heterogeneity were removed by regressing out surrogate variables. &  & \multirow{15}{4cm}{\begin{tabular}{p{4cm}}Sex, age and the first four genetic PCs were regressed out.\end{tabular}} \\ \cmidrule{1-2}
+Gene expression & Batch and cell type heterogeneity were removed by regressing out surrogate variables. &  &  \\ \cmidrule{1-2}
+Micro RNA & Batch and cell type heterogeneity were removed by regressing out surrogate variables &  &  \\ \cmidrule{1-2}
+Serum metabolites & Time to last meal, hour of blood collection, and batch were regressed out. &  &  \\ \cmidrule{1-2}
+Urine metabolites & Sampling time (bedtime, morning, or pool) and batch were regressed out. &  &  \\ \cmidrule{1-2}
+Plasma proteins & Time to last meal and hour of blood collection were regressed out. &  &  \\ \midrule
+Telomere length & Batch was regressed out. &   & Sex, age, the first four genetic PCs, and blood cell compositions were regressed out. \\ \bottomrule
+\end{tabular}
+\end{table}  
+
+
+
+
+
+\begin{table}[ht]
+\centering\scriptsize
+\caption[ANOVA of first 6 genetic PCs by cohort and self-report ethnicity.]{\small Analysis of variance of the first 6 genetic principal components (PCs) by cohort and self-report ethnicity. Genetic PC1 to PC4 were used to represent the variation due to cohort and ethnicity, as part of the key covariates in the model adjustments.}
+\label{suppl_tab:chapter4_geneticPCs}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+\multirow{2}{*}{\textbf{Genetic PC}} & \multicolumn{2}{c}{\textbf{Cohort}} & \multicolumn{2}{c}{\textbf{Self-report ethnicity}} \\ \cmidrule(l){2-5} 
+ & \multicolumn{1}{c}{Type 3 sum square test p-value} & \multicolumn{1}{c}{Proportion of variance explained} & \multicolumn{1}{c}{Type 3 sum square test p-value} & \multicolumn{1}{c}{Proportion of variance explained} \\ \midrule
+PC1 & <   0.00001 & 97.2\% & 0.00061 & 1.00\% \\
+PC2 & <   0.00001 & 96.0\% & <   0.00001 & 2.40\% \\
+PC3 & <   0.00001 & 94.4\% & 0.077 & 0.30\% \\
+PC4 & <   0.00001 & 36.9\% & <   0.00001 & 4.00\% \\
+PC5 & <   0.00001 & 5.70\% & 0.60 & 0.02\% \\
+PC6 & 0.99 & 0.04\% & 0.18 & 0.02\% \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\end{landscape}
+
+
+
+\begin{table}[htp!]
+\caption[Characteristics of the HELIX children]{\small Characteristics of the HELIX children. Descriptive statistics of n (\%) or mean ± SD are shown. A comparison is shown between the HELIX subcohorts children and the study population of the current study.}
+\label{suppl_tab:chapter4_3}
+\centering
+\scriptsize
+\begin{tabular}{@{}p{2.5cm} >{\raggedleft}p{2.8cm}  >{\raggedleft}p{2.3cm}  >{\raggedleft}p{2.3cm}  >{\raggedleft\arraybackslash}p{1.5cm}@{}}
+\toprule
+\multicolumn{2}{c}{\multirow{3}{*}{\textbf{Characteristics}}} & \textbf{HELIX} & \textbf{Study} & \textbf{$\chi^2$-/} \\
+\multicolumn{2}{c}{} & \textbf{subcohorts} & \textbf{population} & \textbf{t-test} \\
+\multicolumn{2}{c}{} & \textbf{(N=1301)} & \textbf{(N=1001)} & \textbf{p-value}\textsuperscript{i} \\ \midrule
+\multirow{6}{*}{\textbf{Cohort}} & BiB & 205 (15.8\%) & 92 (9.2\%) & \multirow{6}{*}{\textless{}0.0001} \\
+ & EDEN & 198   (15.2\%) & 137 (13.7\%) &  \\
+ & INMA & 223   (17.1\%) & 199 (19.8\%) &  \\
+ & KANC & 204   (15.7\%) & 193 (19.3\%) &  \\
+ & MoBa & 272   (20.9\%) & 194 (19.4\%) &  \\
+ & RHEA & 199 (15.3\%) & 186   (18.6\%) &  \\ \midrule
+\multirow{2}{*}{\textbf{Sex}} & Male & 711 (54.7\%) & 549 (54.8\%) & \multirow{2}{*}{0.71} \\
+ & Female & 590 (45.3\%) & 452   (45.2\%) &  \\ \midrule
+\textbf{Self-reported ethnic group} & White European & 1169 (89.9\%) & 995 (99.4\%) & \textless{}0.0001 \\ \midrule
+\multirow{4}{*}{\begin{tabular}{m{2.5cm}}\textbf{Birth weight}\end{tabular}} & \textless 2500 g & 48 (3.7\%) & 28 (2.8\%) & \multirow{4}{*}{0.66} \\
+ & {[}2500 g, 3500 g) & 711 (54.7\%) & 537 (53.6\%) &  \\
+ & {[}3500 g, 4500 g) & 395 (30.4\%) & 313 (31.3\%) &  \\
+ & ≥ 4500 g & 133 (10.2\%) & 99   (9.9\%) &  \\ \midrule
+\multirow{4}{*}{\begin{tabular}{m{2.5cm}}\textbf{Child body-mass-index (BMI)}\textsuperscript{ii}\end{tabular}} & Underweight & 101 (7.8\%) & 62 (6.2\%) & \multirow{4}{*}{0.46} \\
+ & Normal & 938 (72.1\%) & 709 (70.8\%) &  \\
+ & Overweight & 183 (14.1\%) & 150 (15.0\%) &  \\
+ & Obese & 70 (5.4\%) & 59 (5.9\%) &  \\ \midrule
+\multirow{3}{*}{\begin{tabular}{m{2.5cm}}\textbf{Maternal education level}\end{tabular}} & Primary school & 173 (13.3\%) & 113   (11.3\%) & \multirow{3}{*}{0.37} \\
+ & Secondary school & 433 (33.3\%) & 340 (34.0\%) &  \\
+ & University or higher & 651 (50.0\%) & 510 (50.9\%) &  \\ \midrule
+\multirow{4}{*}{\begin{tabular}{m{2.5cm}}\textbf{Maternal pre-pregnancy BMI}\textsuperscript{iii}\end{tabular}} & Underweight & 50 (3.8\%) & 37   (3.7\%) & \multirow{4}{*}{0.99} \\
+ & Normal & 727   (55.9\%) & 557 (55.6\%) &  \\
+ & Overweight & 312   (24.0\%) & 239 (23.9\%) &  \\
+ & Obese & 188 (14.5\%) & 140   (14.0\%) &  \\ \midrule
+\multirow{2}{*}{\begin{tabular}{m{2.5cm}}\textbf{Maternal smoking status}\end{tabular}} & Never smoker & 1027 (78.9\%) & 778   (77.8\%) & \multirow{2}{*}{0.38} \\
+ & Sustained   smoker during pregnancy & 114   (8.8\%) & 99 (9.9\%) &  \\ \midrule
+\multirow{3}{*}{\begin{tabular}{m{2.5cm}}\textbf{Childhood parental smoking}\end{tabular}} & Neither & 800 (61.5\%) & 587   (58.6\%) & \multirow{3}{*}{0.61} \\
+ & One & 350   (26.9\%) & 275 (27.5\%) &  \\
+ & Both & 136 (10.5\%) & 112   (11.2\%) &  \\ \midrule
+\multirow{3}{*}{\begin{tabular}{m{3cm}}\textbf{Family affluence score}\textsuperscript{iv}\end{tabular}} & Low & 136 (10.5\%) & 89   (8.9\%) & \multirow{3}{*}{0.50} \\
+ & Middle & 499   (38.4\%) & 378 (37.8\%) &  \\
+ & High & 658   (50.6\%) & 513 (51.3\%) &  \\ \midrule
+\multicolumn{2}{l}{\textbf{Age (years)}} & 8.0 ± 1.6 & 7.9 ±   1.6 & 0.12 \\ \midrule
+\multicolumn{2}{l}{\textbf{Gestational age (weeks)}} & 39.6 ± 1.7 & 39.6 ±   1.6 & 0.11 \\ \midrule
+\multicolumn{2}{l}{\begin{tabular}{>{\raggedright}p{6cm}}\textbf{Child moderate-to-vigorous physical activity (min/day)}\end{tabular}} & 39.2 ± 25.3 & 40.0 ±   25.3 & 0.07 \\ \midrule
+\multicolumn{2}{l}{\textbf{KIDMED index}\textsuperscript{v}} & 2.9 ± 1.8 & 2.8 ±   1.7 & 0.51 \\ \bottomrule
+\end{tabular}
+\end{table}
+\newpage
+\begin{table}[htp!]
+\begin{tabular}{p{\textwidth}}
+    \textsuperscript{i} \scriptsize The p-values were obtained from a t-test for the continuous variables and from a $\chi^2$-test for the categorical variables, between the study population of N=1001 and the remaining N=300 participants from the HELIX subcohorts to insure the independence of observations in the tests.\\
+    \textsuperscript{ii} \scriptsize Child body mass index (BMI) categories were defined according to the CDC growth charts of sex-specific BMI-for-age percentile curves. Children with BMI less than the 5th percentile were “underweight”, from the 5th to 85th percentiles were “normal”, from the 85th to the 95th were “overweight”, and greater than the 95th percentile were “obese”. \\
+    \textsuperscript{iii} \scriptsize Maternal pre-pregnancy BMI was grouped according to WHO categories for underweight (<18.5 kg/m\textsuperscript{2}), normal (18.5–24.9 kg/m\textsuperscript{2}), overweight (25–29.9 kg/m\textsuperscript{2}) and obese (≥30 kg/m\textsuperscript{2}). \\
+    \textsuperscript{iv} \scriptsize Family affluence score was categorized as “low” for scores 0, 1 and 2, as “medium” for scores 3, 4 and 5, and as “high” for scores 6, 7, 8, and 9. \\
+    \textsuperscript{v} \scriptsize The Mediterranean Diet Quality Index (KIDMED index) was used to quantify the children’s Mediterranean diet patterns. Ranging from -4 to 11, a higher KIDMED index reflects greater adherence to a Mediterranean diet.  
+\end{tabular}
+\end{table}
+
+
+
+\begin{table}[ht]
+\caption[Availability of the omics data in the study population]{\small Availability of the omics data in the study population (N=1001). Genomic data is available in all children and is not counted below.}
+\label{suppl_tab:chapter4_4}
+\centering
+\scriptsize
+
+\begin{tabular}{@{}cr@{}}
+\toprule
+\multicolumn{1}{r}{Number   of omics available} & Number of children (proportion) \\\midrule
+6                                               & 743 (74.2\%)                    \\\midrule
+5                                               & 38 (3.8\%)                      \\\midrule
+4                                               & 210 (21.0\%)                    \\\midrule
+3                                               & 8 (0.8\%)                       \\\midrule
+2                                               & 2 (0.2\%)                       \\\midrule
+1                                               & 0                               \\\midrule
+no omics available                            & 0        \\ \bottomrule                 \end{tabular}%
+
+\end{table}
+
+
+
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[The top 20 individual SNPs from the GWAS in HELIX children]{\small The top 20 individual SNPs from the genome-wide association study (GWAS) in HELIX children (N=1001). Additive model was used, adjusting for the sex, age, first 4 genetic PCs and cell type proportions (estimated from DNA methylation data). The association estimated for the effect allele (beta), and the nominal p-values were shown below. The r\textsuperscript{2} measure of linkage disequilibrium was estimated for each individual SNP relative to the lead SNP.}
+\label{suppl_dat:chapter4_4}
+\centering
+\scriptsize
+\begin{tabular}{@{}lll p{1cm} p{1cm} llllll p{1.2cm} p{1.2cm}@{}}
+\toprule
+\textbf{SNP} & \textbf{Chr} & \textbf{Position} & \textbf{Reference allele} & \textbf{Effect allele} & \textbf{MAF} & \textbf{P-value} & \textbf{Beta} & \textbf{r\textsuperscript{2}} & \textbf{Lead SNP} & \textbf{Nearest Gene} & \textbf{Distance to gene} & \textbf{Functional group} \\ \midrule
+rs10773413 & 12 & 128060406 & G & C & 0.25 & 5.18E-08 & -0.02 & 1.00 & rs10773413 & RP11-351O2.1 & 22306 & intergenic \\
+rs7300513 & 12 & 128063305 & C & T & 0.25 & 5.73E-08 & -0.02 & 0.98 & rs10773413 & RP11-351O2.1 & 19407 & intergenic \\
+rs449973 & 3 & 21425977 & G & C & 0.44 & 3.57E-07 & -0.02 & 1.00 & rs449973 & AC104183.1 & 4047 & intergenic \\
+rs1049467 & 12 & 51636259 & T & C & 0.24 & 4.51E-07 & 0.02 & 1.00 & rs1049467 & DAZAP2 & 0 & exonic \\
+rs2137074 & 12 & 51638783 & T & A & 0.24 & 5.25E-07 & 0.02 & 0.99 & rs1049467 & DAZAP2; SMAGP & 0 & UTR3 \\
+rs1697707 & 3 & 21424213 & G & A & 0.43 & 5.28E-07 & -0.02 & 0.94 & rs449973 & AC104183.1 & 5811 & intergenic \\
+rs369545 & 3 & 21425791 & G & A & 0.43 & 5.28E-07 & -0.02 & 0.94 & rs449973 & AC104183.1 & 4233 & intergenic \\
+rs386201 & 3 & 21425909 & G & A & 0.43 & 5.28E-07 & -0.02 & 0.94 & rs449973 & AC104183.1 & 4115 & intergenic \\
+rs449166 & 3 & 21428730 & A & G & 0.43 & 5.28E-07 & -0.02 & 0.93 & rs449973 & AC104183.1 & 1294 & intergenic \\
+rs1702772 & 3 & 21429007 & G & A & 0.43 & 5.28E-07 & -0.02 & 0.94 & rs449973 & AC104183.1 & 1017 & intergenic \\
+rs378681 & 3 & 21425033 & C & T & 0.43 & 5.86E-07 & -0.02 & 0.94 & rs449973 & AC104183.1 & 4991 & intergenic \\
+rs7308873 & 12 & 51643242 & G & A & 0.24 & 6.33E-07 & 0.02 & 0.98 & rs1049467 & DAZAP2; SMAGP & 0 & intronic \\
+rs10735833 & 12 & 51631016 & A & C & 0.24 & 7.27E-07 & 0.02 & 1.00 & rs1049467 & DAZAP2 & 1059 & intergenic \\
+rs341863 & 3 & 21435127 & T & C & 0.43 & 8.72E-07 & -0.02 & 0.87 & rs449973 & AC104183.1 & 5017 & intergenic \\
+rs341836 & 3 & 21422785 & C & T & 0.42 & 9.79E-07 & -0.02 & 0.93 & rs449973 & AC104183.1 & 7239 & intergenic \\
+rs148456 & 3 & 21434013 & G & A & 0.43 & 9.83E-07 & -0.02 & 0.86 & rs449973 & AC104183.1 & 3903 & intergenic \\
+rs7397479 & 12 & 51630614 & C & T & 0.24 & 1.08E-06 & 0.02 & 0.99 & rs1049467 & DAZAP2 & 1461 & intergenic \\
+rs7311832 & 12 & 51618856 & A & G & 0.24 & 1.18E-06 & 0.02 & 0.99 & rs1049467 & AC139768.1 & 1003 & intergenic \\
+rs7312011 & 12 & 51619155 & T & C & 0.24 & 1.18E-06 & 0.02 & 0.99 & rs1049467 & AC139768.1 & 704 & upstream \\
+rs341856 & 3 & 21432015 & C & G & 0.43 & 1.24E-06 & -0.02 & 0.87 & rs449973 & AC104183.1 & 1905 & intergenic \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[The top 20 CpGs from the EWAS in HELIX children]{\small The top 20 CpGs from the epigenome-wide association study (EWAS) in HELIX children (N=1001). Robust linear regression model was used with telomere length as the dependent variable. Models were adjusted for child age, sex, first 4 genetic PCs and blood cell composition.}
+\label{suppl_dat:chapter4_5}
+\centering \scriptsize
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+\textbf{CpG} & \textbf{Chromosome} & \textbf{Position} & \textbf{Beta} & \textbf{P-value} & \textbf{UCSC RefGene} & \textbf{UCSC RefGene group} \\ \midrule
+cg23686403 & 18 & 78005607 & 0.40 & 3.08E-10 & PARD6G & TSS1500 \\
+cg16238918 & 18 & 78004303 & 0.27 & 1.80E-08 & PARD6G & Body \\
+cg23548885 & 2 & 47150 & 0.27 & 2.91E-07 & FAM110C & TSS1500 \\
+cg15631337 & 17 & 46048070 & -0.34 & 3.72E-07 & CDK5RAP3 & TSS1500 \\
+cg18836174 & 18 & 11724 & 0.28 & 1.34E-06 &  &  \\
+cg26013791 & 5 & 153785129 & 0.44 & 2.85E-06 & GALNT10 & Body \\
+cg05872073 & 18 & 78005649 & 0.62 & 3.08E-06 & PARD6G & TSS1500 \\
+cg04522310 & 16 & 27378982 & -0.21 & 3.60E-06 &  &  \\
+cg17627829 & 6 & 30292258 & 0.22 & 3.93E-06 & HCG18 & Body \\
+cg07414525 & 3 & 390449 & -0.22 & 1.27E-05 & CHL1 & Body \\
+cg10373147 & 14 & 45133024 & 0.37 & 3.23E-05 &  &  \\
+cg15855450 & 6 & 26103952 & -0.07 & 4.55E-05 & HIST1H4C & TSS1500 \\
+cg09713834 & 7 & 116501558 & -0.17 & 5.56E-05 & CAPZA2 & TSS1500 \\
+cg18424208 & 5 & 149546337 & 0.09 & 5.90E-05 & CDX1 & TSS200 \\
+cg05415131 & 11 & 58940866 & -0.39 & 6.08E-05 & DTX4 & Body \\
+cg04460362 & 17 & 79913303 & 0.37 & 6.50E-05 & NOTUM & Body \\
+cg08274073 & 8 & 63776508 & -0.26 & 6.73E-05 & NKAIN3 & Body \\
+cg06815153 & 14 & 24899287 & 0.17 & 6.76E-05 & CBLN3; KHNYN & TSS1500; 1stExon; 5'UTR \\
+cg14777244 & 19 & 49110198 & -0.38 & 6.91E-05 & SPACA4; FAM83E & 1stExon; Body; 5'UTR \\
+cg04690395 & 2 & 19558507 & -0.30 & 7.76E-05 & OSR1 & TSS200 \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+\begin{table}[ht]
+\caption[The top 20 gene transcripts from the TWAS in HELIX children]{\small The top 20 gene transcripts from the association study in HELIX children (N=785). Robust linear regression model was used with telomere length as the dependent variable. Models were adjusted for child age, sex, first 4 genetic PCs and blood cell composition.}
+\label{suppl_dat:chapter4_6}
+\centering \scriptsize
+\begin{tabular}{@{}lllll@{}}
+\toprule
+\textbf{Transcript cluster ID} & \textbf{Position} & \textbf{Beta} & \textbf{P-value} & \textbf{Gene} \\ \midrule
+TC16000860.hg.1 & chr16: 11022748 - 11036317 & -0.17 & 1.28E-06 & DEXI \\
+TC11000269.hg.1 & chr11: 23752134 - 23818516 & -0.07 & 5.97E-06 &  \\
+TC10002034.hg.1 & chr10: 43916037 - 43918820 & -0.10 & 1.47E-05 &  \\
+TC12001522.hg.1 & chr12: 52817854 - 52828309 & -0.15 & 1.48E-05 & KRT75 \\
+TC07001818.hg.1 & chr7: 122753585 - 122840040 & -0.17 & 4.90E-05 & SLC13A1 \\
+TC01005607.hg.1 & chr1: 88138180 - 88143985 & -0.05 & 5.95E-05 &  \\
+TC19002561.hg.1 & chr19: 52095036 - 52097633 & -0.08 & 8.07E-05 & LINC01530 \\
+TC08001788.hg.1 & chr8: 8780049 - 8784509 & -0.04 & 8.79E-05 &  \\
+TC20001286.hg.1 & chr20: 50721863 - 50740875 & 0.10 & 1.07E-04 &  \\
+TC02001899.hg.1 & chr2: 62817390 - 62889789 & 0.11 & 1.07E-04 & BC038779 \\
+TC07000609.hg.1 & chr7: 99686577 - 99689823 & -0.12 & 1.17E-04 & COPS6 \\
+TC01002183.hg.1 & chr1: 9561151 - 9563530 & 0.08 & 1.24E-04 &  \\
+TC02003219.hg.1 & chr2: 47630345 - 47657022 & 0.04 & 1.30E-04 & MSH2 \\
+TC14000498.hg.1 & chr14: 80677762 - 80921812 & 0.10 & 1.41E-04 & DIO2-AS1 \\
+TC14001890.hg.1 & chr14: 104672215 - 104676114 & 0.09 & 1.55E-04 &  \\
+TC03001193.hg.1 & chr3: 14153577 - 14166371 & -0.09 & 1.60E-04 & CHCHD4 \\
+TC11000858.hg.1 & chr11: 82904754 - 82971736 & -0.13 & 1.83E-04 & ANKRD42 \\
+TC01002191.hg.1 & chr1: 10696661 - 10856707 & 0.18 & 1.84E-04 & CASZ1 \\
+TC09002518.hg.1 & chr9: 43130533 - 43132735 & 0.04 & 2.25E-04 &  \\
+TC05001193.hg.1 & chr5: 18965970 - 19142455 & 0.05 & 2.58E-04 &  \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\begin{table}[ht]
+\caption[The top 20 miRNAs from the mirWAS in HELIX children]{\small The top 20 miRNAs from the association analysis in HELIX children (N=790). Robust linear regression model was used with telomere length as the dependent variable. Models were adjusted for child age, sex, first 4 genetic PCs and blood cell composition.}
+\label{suppl_dat:chapter4_7}
+\centering \scriptsize
+\begin{tabular}{@{}lllll@{}}
+\toprule
+\textbf{mirna} & \textbf{Gene symbol} & \textbf{Chromosome} & \textbf{Beta} & \textbf{P-value} \\ \midrule
+hsa-miR-6752-3p & MIR6752 &  & 0.005 & 0.003 \\
+hsa-miR-4725-5p & MIR4725 &  & 0.004 & 0.016 \\
+hsa-miR-6165 & MIR6165 &  & -0.005 & 0.021 \\
+hsa-miR-6511b-3p & MIR6511B1 &  & 0.005 & 0.024 \\
+hsa-miR-6850-5p & MIR6850 &  & -0.004 & 0.029 \\
+hsa-miR-6851-3p & MIR6851 &  & 0.004 & 0.033 \\
+hsa-miR-4749-3p & MIR4749 &  & 0.003 & 0.034 \\
+hsa-miR-6865-3p & MIR6865 &  & 0.004 & 0.039 \\
+hsa-miR-6734-5p & MIR6734 &  & -0.005 & 0.043 \\
+hsa-miR-6780b-5p & MIR6780B &  & -0.004 & 0.059 \\
+hsa-miR-874-3p & MIR874 & chr5 & -0.008 & 0.060 \\
+hsa-miR-425-3p & MIR425 & chr3 & 0.003 & 0.062 \\
+hsa-miR-1914-3p & MIR1914 & chr20 & -0.003 & 0.066 \\
+hsa-miR-933 & MIR933 &  & 0.003 & 0.071 \\
+hsa-miR-181b-5p & MIR181B1 & chr1 & -0.003 & 0.077 \\
+hsa-miR-6763-5p & MIR6763 &  & -0.005 & 0.091 \\
+hsa-let-7b-3p & MIRLET7B & chr22 & 0.003 & 0.092 \\
+hsa-miR-1268b & MIR1268B &  & -0.003 & 0.097 \\
+hsa-miR-1268a & MIR1268A & chr15 & -0.005 & 0.098 \\
+hsa-miR-550a-5p & MIR550A1 & chr7 & 0.003 & 0.099 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[ht]
+\caption[The top 20 serum metabolites from the metWAS in HELIX children]{\small The top 20 serum metabolites from the association analysis in HELIX children (N=982). Robust linear regression model was used with telomere length as the dependent variable. Models were adjusted for child age, sex and first 4 genetic PCs.}
+\label{suppl_dat:chapter4_8}
+\centering \scriptsize
+\begin{tabular}{@{}lllll@{}}
+\toprule
+\textbf{Serum   metabolite} & \textbf{Class} & \textbf{Common name} & \textbf{Beta} & \textbf{P-value} \\ \midrule
+C10:1 & acylcarnitines &  & -0.015 & 0.023 \\
+C0 & acylcarnitines &  & -0.021 & 0.044 \\
+PC aa C38:0 & glycerophospholipids &  & 0.014 & 0.073 \\
+C18:2 & acylcarnitines &  & -0.014 & 0.087 \\
+Putrescine & biogenicamines & Putrescine & 0.006 & 0.097 \\
+C5-M-DC & acylcarnitines &  & 0.029 & 0.098 \\
+ADMA & biogenicamines & Asymmetric dimethylarginine & -0.024 & 0.116 \\
+PC ae C40:6 & glycerophospholipids &  & 0.014 & 0.117 \\
+C5 & acylcarnitines &  & 0.010 & 0.132 \\
+Orn & aminoacids &  & 0.013 & 0.142 \\
+PC aa C42:0 & glycerophospholipids &  & 0.013 & 0.174 \\
+Asn & aminoacids &  & 0.013 & 0.178 \\
+Thr & aminoacids &  & 0.013 & 0.178 \\
+PC ae C38:6 & glycerophospholipids &  & 0.011 & 0.192 \\
+PC aa C36:0 & glycerophospholipids &  & 0.010 & 0.193 \\
+C9 & acylcarnitines &  & -0.017 & 0.194 \\
+C12:1 & acylcarnitines &  & -0.011 & 0.213 \\
+SM (OH) C16:1 & sphingolipids &  & 0.012 & 0.228 \\
+PC aa C40:6 & glycerophospholipids &  & 0.008 & 0.239 \\
+C14:2-OH & acylcarnitines &  & -0.021 & 0.240 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+\begin{table}[ht]
+\caption[The top 20 urinary metabolites from the metWAS in HELIX children]{\small The top 20 urinary metabolites from the association analysis in HELIX children (N=986). Robust linear regression model was used with telomere length as the dependent variable. Models were adjusted for child age, sex and first 4 genetic PCs.}
+\label{suppl_dat:chapter4_9}
+\centering \scriptsize
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Urinary   metabolite} & \textbf{Beta} & \textbf{P-value} \\ \midrule
+Formate & 0.008 & 0.033 \\
+p-cresol sulfate & -0.004 & 0.066 \\
+N1-methyl-nicotinamide & 0.004 & 0.067 \\
+Leucine & 0.013 & 0.082 \\
+Alanine & 0.008 & 0.093 \\
+p-hydroxyphenylacetate & -0.007 & 0.102 \\
+2-hydroxyisobutyrate & -0.011 & 0.106 \\
+Glucose & 0.006 & 0.106 \\
+3-Indoxylsulfate & -0.003 & 0.159 \\
+Lactate & 0.007 & 0.188 \\
+Urea & -0.009 & 0.191 \\
+Valine & 0.011 & 0.195 \\
+3-aminoisobutyrate & 0.002 & 0.226 \\
+Succinate & 0.002 & 0.246 \\
+Taurine & 0.002 & 0.283 \\
+Trimethylamine & 0.005 & 0.285 \\
+Glutamine & -0.003 & 0.304 \\
+5-oxoproline & 0.003 & 0.315 \\
+4-deoxyerythronic acid & 0.005 & 0.339 \\
+Acetone & -0.002 & 0.344 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+\begin{table}[ht]
+\caption[The top 20 plasma proteins from protWAS in HELIX children]{\small The top 20 plasma proteins from the association analysis in HELIX children (N=972). Robust linear regression model was used with telomere length as the dependent variable. Models were adjusted for child age, sex and first 4 genetic PCs.}
+\label{suppl_dat:chapter4_10}
+\centering \scriptsize
+\begin{tabular}{@{}lllll@{}}
+\toprule
+\textbf{Protein} & \textbf{Gene symbol} & \textbf{Gene name} & \textbf{Beta} & \textbf{P-value} \\ \midrule
+IL1beta & IL1B & Interleukin 1 Beta & -0.007 & 0.013 \\
+IL6 & IL6 & interleukin 6 & -0.009 & 0.021 \\
+PAI1 & SERPINE1 & Serpin Family E Member 1 & -0.004 & 0.067 \\
+Cpeptide & INS & insulin & -0.002 & 0.099 \\
+Leptin & LEP & Leptin & -0.003 & 0.121 \\
+IFNalfa & IFNA1 & Interferon Alpha 1 & -0.003 & 0.151 \\
+APO.A1 & APOA1 & Apolipoprotein A1 & 0.007 & 0.169 \\
+TNFalfa & TNF & Tumor Necrosis Factor & 0.013 & 0.199 \\
+HGF & HGF & hepatocyte growth factor & -0.014 & 0.214 \\
+IL2R & IL2RA & Interleukin 2 Receptor Subunit Alpha & -0.003 & 0.317 \\
+IL2 & IL2 & interleukin 2 & 0.002 & 0.335 \\
+GCSF & CSF3 & Colony Stimulating Factor 3 & -0.004 & 0.361 \\
+INSULIN & INS & insulin & 0.003 & 0.370 \\
+IL5 & IL5 & interleukin 5 & -0.002 & 0.387 \\
+IL15 & IL15 & interleukin 15 & 0.001 & 0.393 \\
+CRP & CRP & C-reactive protein & 0.001 & 0.398 \\
+IFNgamma & IFNG & Interferon Gamma & -0.001 & 0.422 \\
+IP10 & CXCL10 & C-X-C Motif Chemokine Ligand 10 & -0.003 & 0.434 \\
+APO.E & APOE & Apolipoprotein E & 0.003 & 0.452 \\
+MIG & CXCL9 & C-X-C Motif Chemokine Ligand 9 & -0.002 & 0.521 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+
+\begin{table}[hp]
+\centering\scriptsize
+\caption[Enrichment test between pre-selection and XWAS]{\small Fisher’s exact test results for the over-representation of the pre-selected CpGs and gene transcripts in top signals from the epigenome-wide association study (EWAS) and transcriptome-wide association study (TWAS), respectively. Top signals were defined as CpGs/transcripts with a nominal p-value < 0.10.}
+\label{suppl_tab:chapter4_enrichment}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Omics feature    & Odds ratio (95\% confidence interval) & Fisher’s exact test p-value \\ \midrule
+CpGs             & 0.98 (0.85, $+\infty$)                       & 0.61                        \\
+Gene transcripts & 1.14 (0.86, $+\infty$)                       & 0.22                        \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+\begin{table}[ht]
+\caption[Number of latent components extracted]{\small Number of latent components to extract form the multi-block PLS based on two types of criteria. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_5}
+\centering
+\scriptsize
+
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+              & DNAm & GE & miRNA & MetS & MetU & Prot \\\midrule
+Based on MSC  & 5    & 6  & 3     & 1    & 4    & 10   \\\midrule
+Based on RMSC & 6    & 6  & 5     & 1    & 4    & 1   \\\bottomrule
+\end{tabular}%
+
+\end{table}
+
+
+\begin{table}[ht]
+\caption[Number of features selected]{\small Number of features to keep in the 6-component model obtained by tuning a sPLS model based in each omics block. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_6}
+\centering
+\scriptsize
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+            & DNAm & GE & miRNA & MetS & MetU & Prot \\ \midrule
+Component 1 & 5    & 25 & 2     & 24   & 2    & 16   \\ \midrule
+Component 2 & 45   & 5  & 2     & 2    & 10   & 2    \\ \midrule
+Component 3 & 40   & 5  & 14    & 2    & 2    & 4    \\ \midrule
+Component 4 & 5    & 5  & 10    & 26   & 10   & 2    \\ \midrule
+Component 5 & 5    & 5  & 2     & 2    & 2    & 2    \\ \midrule
+Component 6 & 5    & 5  & 6     & 2    & 2    & 8  \\ \bottomrule
+\end{tabular}%
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+\begin{landscape}
+\centering 
+\tiny
+\begin{longtable}{p{.8cm} p{1.8cm} p{.8cm} p{.8cm} p{.8cm} p{.8cm} p{.8cm} p{.8cm} p{.8cm} p{1cm} p{1cm} p{1cm} p{1.5cm} p{1.5cm}}
+\caption[Component loadings of the omics features from the final multi-block sPLS model.]{\small Component loadings of the omics features from the final multi-block sPLS model. The component loadings shown below are for each feature with respective to each of the six components within the corresponding omics block. For each component, the features with an absolute loading \textgreater 0.10 were used for the interpretation of the component. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urinary metabolites. Prot: plasma proteins.}
+\label{suppl_dat:chapter4_14}\\
+\toprule
+\textbf{Omics} & \textbf{Feature} & \textbf{Comp1} & \textbf{Comp2} & \textbf{Comp3} & \textbf{Comp4} & \textbf{Comp5} & \textbf{Comp6} & \textbf{Chr} & \textbf{Pos} & \textbf{TC start} & \textbf{TC stop} & \textbf{Gene symbol} & \textbf{miRNA gene target} \\* \midrule
+\endfirsthead
+%
+\endhead
+%
+\bottomrule
+\endfoot
+%
+\endlastfoot
+%
+DNAm & cg02493846 & 0.23 & 0.00 & 0.00 & 0.00 & 0.00 & 0.08 & chr1 & 151809534 &  &  & LOC100132111 &  \\
+DNAm & cg07839457 & 0.00 & -0.15 & 0.00 & 0.00 & 0.00 & 0.00 & chr16 & 57023022 &  &  & NLRC5 &  \\
+DNAm & cg12798040 & 0.00 & -0.20 & 0.00 & 0.00 & 0.00 & 0.00 & chr14 & 104171840 &  &  & XRCC3 &  \\
+DNAm & cg13619623 & 0.00 & -0.23 & 0.00 & 0.00 & 0.00 & 0.00 & chr7 & 33637324 &  &  & BBS9 &  \\
+DNAm & cg21461082 & 0.00 & 0.16 & 0.00 & 0.00 & 0.00 & 0.00 & chr21 & 48081619 &  &  & PRMT2 &  \\
+DNAm & cg25921609 & 0.00 & -0.20 & 0.00 & 0.00 & 0.00 & 0.00 & chr17 & 8379225 &  &  & MYH10 &  \\
+DNAm & cg00637745 & -0.28 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr2 & 121497334 &  &  &  &  \\
+DNAm & cg01297670 & 0.00 & 0.00 & 0.21 & 0.00 & 0.00 & 0.00 & chr6 & 31651070 &  &  &  &  \\
+DNAm & cg01548777 & 0.00 & 0.00 & 0.12 & 0.00 & 0.00 & 0.00 & chr20 & 62433998 &  &  & ZBTB46 &  \\
+DNAm & cg02067584 & 0.00 & 0.00 & 0.00 & -0.45 & 0.00 & 0.00 & chr17 & 8094552 &  &  & C17orf59 &  \\
+DNAm & cg02169713 & 0.00 & 0.00 & 0.28 & 0.00 & 0.00 & 0.00 & chr6 & 31651094 &  &  &  &  \\
+DNAm & cg02197634 & 0.00 & 0.28 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048875 &  &  & HLA-DPB1 &  \\
+DNAm & cg02304584 & 0.00 & 0.00 & 0.27 & 0.00 & 0.00 & 0.00 & chr6 & 31650790 &  &  &  &  \\
+DNAm & cg02389040 & 0.00 & 0.00 & 0.25 & 0.00 & 0.00 & 0.00 & chr6 & 31650786 &  &  &  &  \\
+DNAm & cg03078486 & 0.00 & 0.00 & 0.00 & 0.00 & 0.53 & 0.00 & chr6 & 31148474 &  &  &  &  \\
+DNAm & cg03229061 & 0.00 & 0.31 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048483 &  &  & HLA-DPB1 &  \\
+DNAm & cg03270332 & -0.34 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr19 & 45594670 &  &  & GEMIN7 &  \\
+DNAm & cg05857999 & 0.00 & 0.00 & 0.26 & 0.00 & 0.00 & 0.00 & chr6 & 31650760 &  &  &  &  \\
+DNAm & cg06437840 & 0.00 & 0.29 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048529 &  &  & HLA-DPB1 &  \\
+DNAm & cg06484123 & 0.00 & 0.18 & 0.00 & 0.00 & 0.00 & 0.00 & chr19 & 53107200 &  &  &  &  \\
+DNAm & cg07455790 & 0.00 & 0.00 & 0.28 & 0.00 & 0.00 & 0.00 & chr6 & 31650735 &  &  &  &  \\
+DNAm & cg07808761 & 0.00 & 0.11 & 0.00 & 0.00 & 0.00 & 0.00 & chr19 & 37329760 &  &  & ZNF790 &  \\
+DNAm & cg08322244 & 0.00 & 0.00 & 0.00 & -0.69 & 0.00 & 0.00 & chr17 & 8066669 &  &  & VAMP2 &  \\
+DNAm & cg08624648 & 0.00 & 0.00 & 0.19 & 0.00 & 0.00 & 0.00 & chr6 & 31651029 &  &  &  &  \\
+DNAm & cg09179646 & 0.00 & 0.00 & 0.00 & 0.00 & 0.15 & 0.00 & chr6 & 31148383 &  &  &  &  \\
+DNAm & cg09234582 & 0.00 & 0.21 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048286 &  &  & HLA-DPB1 &  \\
+DNAm & cg09940188 & 0.00 & 0.00 & 0.19 & 0.00 & 0.00 & 0.00 & chr17 & 1686671 &  &  & SMYD4 &  \\
+DNAm & cg10850215 & 0.00 & 0.26 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048469 &  &  & HLA-DPB1 &  \\
+DNAm & cg11991824 & 0.00 & 0.00 & 0.26 & 0.00 & 0.00 & 0.00 & chr6 & 31651283 &  &  &  &  \\
+DNAm & cg12459718 & 0.00 & 0.00 & 0.00 & -0.43 & 0.00 & 0.00 & chr17 & 8129997 &  &  & C17orf68 &  \\
+DNAm & cg12948621 & 0.00 & 0.10 & 0.00 & 0.00 & 0.00 & 0.00 & chr19 & 37825446 &  &  & HKR1 &  \\
+DNAm & cg13740929 & 0.00 & 0.00 & 0.22 & 0.00 & 0.00 & 0.00 & chr6 & 31651291 &  &  &  &  \\
+DNAm & cg13872898 & -0.78 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr2 & 121498194 &  &  &  &  \\
+DNAm & cg14036627 & 0.00 & 0.00 & 0.00 & 0.00 & 0.83 & 0.00 & chr6 & 31148657 &  &  &  &  \\
+DNAm & cg14983728 & 0.00 & 0.00 & -0.11 & 0.00 & 0.00 & 0.00 & chr22 & 35695234 &  &  & TOM1 &  \\
+DNAm & cg15829535 & 0.00 & 0.29 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048760 &  &  & HLA-DPB1 &  \\
+DNAm & cg16597406 & 0.00 & 0.00 & 0.00 & -0.37 & 0.00 & 0.00 & chr17 & 8130173 &  &  & C17orf68 &  \\
+DNAm & cg16616918 & 0.00 & 0.00 & 0.17 & 0.00 & 0.00 & 0.00 & chr17 & 1686627 &  &  & SMYD4 &  \\
+DNAm & cg17588455 & 0.00 & 0.23 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048485 &  &  & HLA-DPB1 &  \\
+DNAm & cg18264486 & 0.00 & 0.00 & 0.20 & 0.00 & 0.00 & 0.00 & chr6 & 31650916 &  &  &  &  \\
+DNAm & cg18576957 & 0.00 & 0.00 & 0.25 & 0.00 & 0.00 & 0.00 & chr6 & 31651020 &  &  &  &  \\
+DNAm & cg19053046 & 0.00 & 0.30 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048254 &  &  & HLA-DPB1 &  \\
+DNAm & cg20219891 & -0.37 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr2 & 121496875 &  &  &  &  \\
+DNAm & cg20435535 & 0.00 & 0.00 & 0.25 & 0.00 & 0.00 & 0.00 & chr6 & 31651151 &  &  &  &  \\
+DNAm & cg23712594 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.38 & chr1 & 226591890 &  &  & PARP1 &  \\
+DNAm & cg24937136 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.92 & chr1 & 226593346 &  &  & PARP1 &  \\
+DNAm & cg25045942 & 0.00 & 0.26 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048291 &  &  & HLA-DPB1 &  \\
+DNAm & cg25417675 & 0.00 & 0.00 & 0.25 & 0.00 & 0.00 & 0.00 & chr6 & 31651059 &  &  &  &  \\
+DNAm & cg25491704 & 0.00 & 0.16 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 & 33048879 &  &  & HLA-DPB1 &  \\
+DNAm & cg25769566 & 0.00 & 0.00 & 0.27 & 0.00 & 0.00 & 0.00 & chr6 & 31651278 &  &  &  &  \\
+DNAm & cg27286011 & 0.00 & -0.17 & 0.00 & 0.00 & 0.00 & 0.00 & chr14 & 105167574 &  &  & INF2 &  \\
+GE & TC01002867.hg.1 & 0.39 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr1 &  & 92940318 & 92952433 & GFI1 &  \\
+GE & TC01003227.hg.1 & 0.00 & 0.30 & 0.00 & 0.00 & 0.00 & 0.00 & chr1 &  & 151375200 & 151431941 & POGZ &  \\
+GE & TC01003876.hg.1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & -0.99 & chr1 &  & 224102741 & 226595801 & PARP1 &  \\
+GE & TC06000197.hg.1 & 0.00 & 0.00 & 0.00 & -0.43 & 0.00 & 0.00 & chr6 &  & 26554350 & 26554423 & TRNA\_Ile &  \\
+GE & TC06004059.hg.1 & 0.00 & 0.00 & 0.00 & 0.00 & -0.86 & 0.00 & chr6 &  & 31236526 & 31239913 & HLA-C &  \\
+GE & TC07003337.hg.1 & 0.00 & 0.12 & 0.00 & 0.00 & 0.00 & 0.00 & chr7 &  & 99815864 & 99819113 & PVRIG &  \\
+GE & TC12000985.hg.1 & 0.22 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr12 &  & 123868320 & 123893905 & KMT5A;SETD8 &  \\
+GE & TC16000430.hg.1 & 0.19 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr16 &  & 48278207 & 48389415 & LONP2 &  \\
+GE & TC16000565.hg.1 & 0.00 & 0.00 & 0.46 & 0.00 & 0.00 & 0.00 & chr16 &  & 69221032 & 69342955 & SNTB2 &  \\
+GE & TC16001230.hg.1 & 0.18 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr16 &  & 70253484 & 70259936 & \multicolumn{2}{l}{LOC100506060;SMG1P7} \\
+GE & TC17001111.hg.1 & 0.00 & 0.00 & 0.00 & -0.90 & 0.00 & 0.00 & chr17 &  & 8128139 & 8151413 & CTC1 &  \\
+GE & TC22001500.hg.1 & -0.21 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr22 &  & 50964181 & 50968514 & TYMP &  \\
+GE & TC06002270.hg.1 & 0.00 & -0.53 & 0.00 & 0.00 & 0.00 & 0.00 & chr6 &  & 159455500 & 159466184 & TAGAP &  \\
+GE & TC14000082.hg.1 & -0.11 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr14 &  & 21538429 & 21558399 & ARHGEF40 &  \\
+GE & TC19000865.hg.1 & 0.00 & -0.71 & 0.00 & 0.00 & 0.00 & 0.00 & chr19 &  & 54369477 & 54379691 & MYADM &  \\
+GE & TC01003711.hg.1 & -0.33 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr1 &  & 202909951 & 202927700 & ADIPOR1 &  \\
+GE & TC02000078.hg.1 & 0.20 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr2 &  & 11817721 & 11967535 & LPIN1 &  \\
+GE & TC02001178.hg.1 & -0.24 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr2 &  & 202252581 & 202345574 & STRADB &  \\
+GE & TC04002643.hg.1 & -0.41 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr4 &  & 100799495 & 100815703 & LAMTOR3 &  \\
+GE & TC05000317.hg.1 & 0.00 & 0.00 & 0.00 & 0.00 & -0.10 & 0.00 & chr5 &  & 69345350 & 69374349 & SMN1;SMN2 &  \\
+GE & TC05001298.hg.1 & 0.34 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr5 &  & 40759481 & 40798476 & PRKAA1 &  \\
+GE & TC06001948.hg.1 & 0.00 & 0.00 & 0.00 & 0.00 & -0.12 & 0.00 & chr6 &  & 91223292 & 91296907 & MAP3K7 &  \\
+GE & TC07001898.hg.1 & 0.14 & 0.00 & 0.00 & 0.00 & 0.00 & -0.12 & chr7 &  & 137559725 & 137686847 & CREB3L2 &  \\
+GE & TC10000721.hg.1 & 0.23 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr10 &  & 102106772 & 102124591 & SCD &  \\
+GE & TC11002009.hg.1 & -0.22 & 0.00 & -0.88 & 0.00 & 0.00 & 0.00 & chr11 &  & 68522088 & 68609399 & CPT1A &  \\
+GE & TC11002708.hg.1 & -0.10 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr11 &  & 62649171 & 62656355 & SLC3A2 &  \\
+GE & TC17001192.hg.1 & 0.12 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr17 &  & 17714653 & 17740325 & \multicolumn{2}{l}{SREBF1;SREBP-1} \\
+GE & TC17001251.hg.1 & 0.00 & 0.33 & 0.00 & 0.00 & 0.45 & 0.00 & chr17 &  & 19674143 & 19771249 & ULK2 &  \\
+GE & TC19001111.hg.1 & -0.14 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr19 &  & 7112266 & 7294011 & INSR &  \\
+GE & TC19002628.hg.1 & 0.00 & 0.00 & 0.00 & 0.00 & -0.18 & 0.00 & chr19 &  & 18263928 & 18281343 & PIK3R2 &  \\
+miRNA & hsa-miR-1268b & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & -0.57 &  &  &  &  & MIR1268B &  \\
+miRNA & hsa-miR-144-5p & 0.00 & 0.00 & 0.00 & 0.00 & 0.15 & 0.00 & chr17 &  & 27188586 & 27188566 & MIR144 &  \\
+miRNA & hsa-miR-15b-3p & -0.81 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr3 &  & 160122434 & 160122454 & MIR15B &  \\
+miRNA & hsa-miR-16-5p & 0.00 & 0.00 & 0.00 & 0.36 & 0.00 & 0.00 & chr3 &  & 160122545 & 160122563 & MIR16-1 & see foot note\textsuperscript{i} \\
+miRNA & hsa-miR-191-5p & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.41 & chr3 &  & 49058088 & 49058075 & MIR191 & CTDSP2 \\
+miRNA & hsa-miR-192-5p & 0.00 & 0.00 & 0.00 & 0.00 & 0.99 & 0.00 & chr11 &  & 64658652 & 64658635 & MIR192 & DBT;RB1;ZBTB34 \\
+miRNA & hsa-miR-194-5p & 0.00 & 0.00 & 0.00 & 0.34 & 0.00 & 0.00 & chr1 &  & 220291534 & 220291519 & MIR194-1 & TJAP1;ITGA9 \\
+miRNA & hsa-miR-25-3p & 0.00 & 0.35 & 0.00 & 0.00 & 0.00 & 0.00 & chr7 &  & 99691255 & 99691239 & MIR25 & see foot note\textsuperscript{ii}\\
+miRNA & hsa-miR-3180-3p & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & -0.33 &  &  &  &  & MIR3180-1 &  \\
+miRNA & hsa-miR-331-3p & 0.59 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & chr12 &  & 94226390 & 94226407 & MIR331 & NACC1;SOCS1;KDELR1 \\
+miRNA & hsa-miR-4270 & 0.00 & 0.00 & -0.22 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR4270 &  \\
+miRNA & hsa-miR-4281 & 0.00 & 0.00 & -0.34 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR4281 &  \\
+miRNA & hsa-miR-4505 & 0.00 & 0.00 & 0.00 & -0.17 & 0.00 & 0.00 &  &  &  &  & MIR4505 &  \\
+miRNA & hsa-miR-4516 & 0.00 & 0.00 & -0.61 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR4516 &  \\
+miRNA & hsa-miR-4530 & 0.00 & 0.00 & 0.00 & -0.21 & 0.00 & 0.00 &  &  &  &  & MIR4530 &  \\
+miRNA & hsa-miR-486-3p & 0.00 & 0.00 & 0.00 & 0.21 & 0.00 & 0.00 &  &  &  &  & MIR486-1 &  \\
+miRNA & hsa-miR-575 & 0.00 & 0.00 & 0.00 & -0.23 & 0.00 & 0.00 &  &  &  &  & MIR575 &  \\
+miRNA & hsa-miR-6068 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.63 &  &  &  &  & MIR6068 &  \\
+miRNA & hsa-miR-6090 & 0.00 & 0.00 & -0.52 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR6090 &  \\
+miRNA & hsa-miR-6125 & 0.00 & 0.00 & 0.00 & -0.10 & 0.00 & 0.00 &  &  &  &  & MIR6125 &  \\
+miRNA & hsa-miR-642a-3p & 0.00 & 0.00 & -0.28 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR642A &  \\
+miRNA & hsa-miR-6511b-3p & 0.00 & 0.00 & 0.10 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR6511B1 &  \\
+miRNA & hsa-miR-6734-5p & 0.00 & 0.00 & -0.14 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR6734 &  \\
+miRNA & hsa-miR-6749-5p & 0.00 & 0.00 & 0.00 & 0.27 & 0.00 & 0.00 &  &  &  &  & MIR6749 &  \\
+miRNA & hsa-miR-6821-5p & 0.00 & 0.00 & -0.27 & 0.00 & 0.00 & 0.00 &  &  &  &  & MIR6821 &  \\
+miRNA & hsa-miR-7150 & 0.00 & 0.00 & 0.00 & -0.71 & 0.00 & 0.00 &  &  &  &  & MIR7150 &  \\
+miRNA & hsa-miR-92a-3p & 0.00 & 0.94 & 0.00 & 0.00 & 0.00 & 0.00 & chr13 &  & 92003621 & 92003636 & MIR92A1 & see foot note\textsuperscript{ii} \\
+MetS & Asn & 0.00 & 0.00 & 0.00 & -0.22 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & C14.1 & 0.00 & 0.00 & -1.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & C3 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & -0.11 &  &  &  &  &  &  \\
+MetS & C5 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & -0.99 &  &  &  &  &  &  \\
+MetS & Gln & 0.00 & 0.00 & 0.00 & -0.21 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & Gly & 0.00 & 0.00 & 0.00 & -0.12 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & His & 0.00 & 0.00 & 0.00 & -0.13 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & lysoPC.a.C16.0 & 0.00 & 0.00 & 0.00 & -0.20 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & lysoPC.a.C18.0 & 0.00 & 0.00 & 0.00 & -0.36 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & lysoPC.a.C18.1 & 0.00 & 0.00 & 0.00 & -0.19 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.aa.C32.2 & 0.00 & -0.67 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.aa.C34.4 & 0.00 & -0.75 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.aa.C36.0 & -0.33 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.aa.C36.2 & 0.00 & 0.00 & 0.00 & -0.15 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.aa.C38.0 & -0.42 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.aa.C38.6 & -0.21 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.aa.C40.6 & -0.17 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C34.2 & -0.10 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C34.3 & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C36.3 & -0.12 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C36.4 & -0.22 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C36.5 & -0.29 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C38.0 & -0.15 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C38.5 & -0.25 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C38.6 & -0.51 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C40.6 & -0.31 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C42.4 & 0.00 & 0.00 & 0.00 & -0.14 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & PC.ae.C44.4 & 0.00 & 0.00 & 0.00 & -0.15 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & Ser & 0.00 & 0.00 & 0.00 & -0.52 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & t4.OH.Pro & 0.00 & 0.00 & 0.00 & -0.18 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetS & Thr & 0.00 & 0.00 & 0.00 & -0.52 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Valine & 0.00 & -0.17 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & 3-hydroxyisobutyrate & 0.00 & -0.21 & 0.00 & 0.30 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & 4-deoxyerythronic acid & 0.00 & -0.73 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & 4-deoxythreonic acid & 0.00 & 0.18 & 0.00 & 0.00 & 0.00 & -0.78 &  &  &  &  &  &  \\
+MetU & Lactate & 0.00 & 0.00 & 0.00 & -0.41 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & 2-hydroxyisobutyrate & 0.00 & 0.00 & -0.72 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Alanine & 0.00 & -0.47 & 0.00 & -0.13 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Acetate & 0.00 & 0.00 & 0.00 & 0.00 & -0.98 & 0.00 &  &  &  &  &  &  \\
+MetU & Citrate & 0.00 & 0.00 & 0.00 & -0.18 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Carnitine & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & -0.63 &  &  &  &  &  &  \\
+MetU & Trimethylamine oxide & 0.00 & 0.00 & 0.00 & 0.14 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Taurine & -0.53 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Creatine & -0.85 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Formate & 0.00 & 0.00 & 0.00 & 0.00 & -0.20 & 0.00 &  &  &  &  &  &  \\
+MetU & 3-hydroxyisovalerate & 0.00 & 0.00 & 0.00 & 0.81 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Acetone & 0.00 & 0.34 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Urea & 0.00 & 0.00 & 0.69 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+MetU & Tyrosine & 0.00 & -0.15 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  &  &  \\
+Prot & Adiponectin & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.55 &  &  &  &  & ADIPOQ &  \\
+Prot & CRP & 0.00 & 0.00 & 0.00 & 0.96 & 0.00 & 0.00 &  &  &  &  & CRP &  \\
+Prot & APO.A1 & -0.63 & 0.00 & 0.00 & 0.00 & 1.00 & 0.00 &  &  &  &  & APOA1 &  \\
+Prot & APO.B & 0.00 & 0.00 & 0.00 & 0.26 & 0.00 & 0.00 &  &  &  &  & APOB &  \\
+Prot & IL1beta & 0.00 & -0.97 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IL1B &  \\
+Prot & IL6 & 0.00 & -0.23 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IL6 &  \\
+Prot & MCP1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.56 &  &  &  &  & CCL2 &  \\
+Prot & HGF & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.44 &  &  &  &  & HGF &  \\
+Prot & INSULIN & 0.00 & 0.00 & 0.99 & 0.00 & 0.00 & 0.00 &  &  &  &  & INS &  \\
+Prot & PAI1 & 0.33 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & SERPINE1 &  \\
+Prot & IL8 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.18 &  &  &  &  & CXCL8 &  \\
+Prot & IL10 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & -0.30 &  &  &  &  & IL10 &  \\
+Prot & IL13 & 0.26 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IL13 &  \\
+Prot & Eotaxin & 0.24 & 0.00 & 0.15 & 0.00 & 0.00 & 0.00 &  &  &  &  & CCL11 &  \\
+Prot & IL17 & 0.17 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IL17A &  \\
+Prot & MIP1alfa & 0.14 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & CCL3 &  \\
+Prot & MIP1beta & 0.30 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & CCL4 &  \\
+Prot & EGF & 0.20 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & EGF &  \\
+Prot & IL5 & 0.15 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IL5 &  \\
+Prot & IFNalfa & 0.14 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IFNA1 &  \\
+Prot & IL1RA & 0.17 & 0.00 & 0.00 & 0.00 & 0.00 & -0.25 &  &  &  &  & IL1RN &  \\
+Prot & IP10 & 0.13 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & CXCL10 &  \\
+Prot & IL2R & 0.20 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IL2RA &  \\
+Prot & MIG & 0.21 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & CXCL9 &  \\
+Prot & IL4 & 0.12 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 &  &  &  &  & IL4 &  \\* \bottomrule
+\end{longtable}
+\centering
+\begin{tabular}{p{19cm}}
+     \textsuperscript{i} \tiny UBE2V1;DIXDC1;TLE4;CDV3;RAB30;VEGFA;EZH1;DICER1;C1orf21;LUZP1;ZMAT3;AMER1;CNNM2;PEDS1-UBE2V1;MOB4;PPP6R3;TXN2;TMEM154;TMCC1;TSC22D2;KIF1B;AHCYL2;RAB9B;GALNT7;CDC37L1;UBFD1;\\CLDN2;TAOK1;MTMR3;DMTF1;PSAT1;IPPK;SRPK1;HMGA2;PPM1D;EFNB2;ARL3;KIF3B;ONECUT2;CAPZA2;SPTLC1;SRP72;TBL1XR1;PNISR;PISD;FBXW7;B4GALT1;IGF2R;SLC6A4;ATG9A;FBXL20;TGFBR3;BACE1;CCNT2;\\CHEK1 \\
+     \textsuperscript{ii} \tiny SESN3;RGS3;CPEB4;SLC25A32;YIPF4;SLX4;PCMTD1;FNIP1;BCL2L11;C5orf24;PDZD8;SERTAD3;SPRYD4;MYLIP;RBFOX2;LHFPL2;PER2;DSC2;RNF4;NSMAF;GOLGA3;BTG2;TENT4A;TMF1;EIF4G2;ARF1;DDX3X \\
+     \textsuperscript{ii} \tiny ATP7A;GOLGA8J;TRIP12;GRAMD1B;PCMTD1;DMXL1;USP28;GLYR1;CPEB4;EVI5;SLC25A32;YIPF4;SLX4;DAB2IP;FNIP1;BCL2L11;SOCS5;TNPO1;MCOLN2;CREB3L2;INSIG1;G3BP2;SPRYD4;PHTF2;SPOCK2;LHFPL2;\\DENND4B;OTUD3;NF2;DNAJB12;PPP1R37;FAM20C;NUFIP2;C11orf24;PER2;ELOVL6;PTPRJ;CHST1;KCNC4;GOLGA3;CDK16;APPL1;SGK3;ATXN1;ARID1B;TENT4B;ATXN7;IKZF2;EIF4G2;TSC1;C21orf91;SLC12A5;ANP32E;\\NFIB;BMPR2;RPL15
+\end{tabular}
+\end{landscape}
+
+
+
+
+
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Association estimates between latent component 1 score and the risk factors of ageing]{\small The estimates and p-values of the association between the latent component 1 score in each omics block and the risk factors of ageing. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_7}
+\centering
+\scriptsize
+\begin{tabular}{@{}rllllll@{}}
+\toprule
+\multicolumn{1}{c}{\textbf{Risk   factor}} & \multicolumn{1}{c}{\textbf{DNAm}} & \multicolumn{1}{c}{\textbf{GE}} & \multicolumn{1}{c}{\textbf{MetS}} & \multicolumn{1}{c}{\textbf{MetU}} & \multicolumn{1}{c}{\textbf{miRNA}} & \multicolumn{1}{c}{\textbf{Prot}} \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   BMI z-score}} & -0.02 (p=0.67) & -0.01 (p=0.84) & 0.00 (p=0.96) & -0.04 (p=0.26) & 0.02   (p=0.46) & 0.06 (p=0.40) \\ \midrule
+\multicolumn{5}{l}{\textbf{Birth   weight (ref: \textless 2500 g)}} & \multicolumn{2}{l}{} \\
+{[}2500 g,   3500 g) & -0.08 (p=0.84) & -0.19 (p=0.51) & -0.36   (p=0.63) & 0.12 (p=0.67) & -0.28 (p=0.23) & -0.54 (p=0.30) \\
+{[}3500 g,   4000 g) & 0.09   (p=0.83) & -0.02 (p=0.96) & -0.10   (p=0.90) & 0.16 (p=0.61) & -0.17 (p=0.49) & -0.28 (p=0.62) \\
+\textgreater   4000 g & 0.39   (p=0.38) & 0.18   (p=0.61) & -0.14   (p=0.87) & 0.37 (p=0.28) & -0.07 (p=0.79) & -0.41 (p=0.50) \\ \midrule
+\multicolumn{1}{l}{\textbf{Gestational   age}} & 0.02   (p=0.71) & -0.04 (p=0.27) & -0.08   (p=0.31) & 0.02 (p=0.52) & 0.02   (p=0.53) & -0.13 (p=0.03) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   education level (ref: Primary school)}} & \multicolumn{2}{l}{} \\
+Secondary   school & -0.18 (p=0.38) & 0.17   (p=0.31) & 0.21 (p=0.61) & -0.04 (p=0.80) & -0.31 (p=0.02) & -0.52 (p=0.07) \\
+University   degree or higher & -0.31 (p=0.15) & 0.07   (p=0.67) & -0.74   (p=0.08) & -0.14 (p=0.38) & -0.26 (p=0.05) & -0.55 (p=0.06) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   pre-pregnancy BMI (ref: Normal)}} & \multicolumn{2}{l}{} \\
+Underweight & -0.41 (p=0.15) & 0.11   (p=0.60) & -0.81   (p=0.13) & 0.34 (p=0.10) & -0.03 (p=0.85) & -0.33 (p=0.38) \\
+Overweight & -0.12 (p=0.39) & -0.10 (p=0.35) & -0.28   (p=0.30) & -0.13 (p=0.24) & -0.03 (p=0.73) & -0.29 (p=0.13) \\
+Obese & -0.14 (p=0.46) & 0.06   (p=0.69) & -0.04   (p=0.91) & -0.21 (p=0.14) & 0.17   (p=0.16) & -0.49 (p=0.06) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   smoking status (ref: Never smoker)}} & \multicolumn{2}{l}{} \\
+Sustained   smoker during pregnancy & 0.06 (p=0.60) & 0.00 (p=0.98) & 0.09 (p=0.66) & -0.08 (p=0.30) & -0.04 (p=0.56) & -0.17 (p=0.25) \\ \midrule
+\multicolumn{5}{l}{\textbf{Parental   smoking in childhood (ref: Neither)}} & \multicolumn{2}{l}{} \\
+One & -0.12 (p=0.39) & -0.22 (p=0.04) & 0.35 (p=0.19) & 0.00 (p=0.99) & 0.14   (p=0.12) & 0.06   (p=0.77) \\
+Both & 0.10   (p=0.65) & -0.05 (p=0.78) & 0.36 (p=0.41) & -0.03 (p=0.84) & 0.14   (p=0.33) & 0.06   (p=0.85) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   KIDMED score}} & -0.07 (p=0.05) & -0.01 (p=0.77) & -0.05   (p=0.47) & -0.01 (p=0.68) & 0.01 (p=0.59) & -0.12 (p=0.01) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   MVPA}} & 0.00   (p=0.32) & 0.00   (p=0.66) & -0.01   (p=0.33) & 0.00 (p=0.13) & 0.00 (p=0.16) & 0.00 (p=0.22) \\ \midrule
+\multicolumn{5}{l}{\textbf{Family   affluence score (ref: low)}} & \multicolumn{2}{l}{} \\
+Middle & 0.33   (p=0.14) & -0.07 (p=0.70) & 0.87 (p=0.04) & 0.20 (p=0.23) & 0.17   (p=0.22) & 0.29 (p=0.33) \\
+High & 0.63   (p=0.01) & 0.00   (p=1.00) & 1.22 (p=0.01) & 0.19 (p=0.26) & 0.21   (p=0.14) & 0.35   (p=0.26) \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Association estimates between latent component 2 score and the risk factors of ageing]{\small The estimates and p-values of the association between the latent component 2 score in each omics block and the risk factors of ageing. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_8}
+\centering
+\scriptsize
+\begin{tabular}{@{}rlllllll@{}}
+\toprule
+\multicolumn{1}{l}{\textbf{Risk factor}} & \textbf{DNAm} & \textbf{GE} & \textbf{MetS} & \multicolumn{2}{l}{\textbf{MetU}} & \textbf{miRNA} & \textbf{Prot} \\ \midrule
+\multicolumn{1}{l}{\textbf{Child BMI   z-score}} & -0.16 (p=0.09) & -0.08 (p=0.02) & -0.19 (p=1.4e-05) & \multicolumn{2}{l}{-0.21 (p=9.4e-06)} & -0.11 (p=0.00) & -0.76 (p=3.3e-105) \\ \midrule
+\multicolumn{8}{l}{\textbf{Birth weight (ref: \textless 2500 g)}} \\
+{[}2500 g, 3500 g) & 1.00 (p=0.15) & 0.54 (p=0.04) & -0.10 (p=0.77) & \multicolumn{2}{l}{0.39 (p=0.26)} & -0.05 (p=0.83) & 0.47 (p=0.03) \\
+{[}3500 g, 4000 g) & 1.34 (p=0.07) & 0.66 (p=0.02) & -0.06 (p=0.86) & \multicolumn{2}{l}{0.40 (p=0.28)} & 0.03 (p=0.91) & 0.72 (p=0.00) \\
+\textgreater 4000 g & 1.11 (p=0.17) & 0.70 (p=0.02) & -0.04 (p=0.92) & \multicolumn{2}{l}{0.71 (p=0.08)} & 0.11 (p=0.70) & 0.72 (p=0.00) \\ \midrule
+\multicolumn{1}{l}{\textbf{Gestational age}} & -0.09 (p=0.26) & -0.04 (p=0.14) & 0.02 (p=0.56) & \multicolumn{2}{l}{-0.01 (p=0.88)} & -0.01 (p=0.80) & -0.03 (p=0.24) \\ \midrule
+\multicolumn{8}{l}{\textbf{Maternal   education level (ref: Primary   school)}} \\
+Secondary   school & -0.48 (p=0.20) & 0.10 (p=0.49) & -0.20 (p=0.27) & \multicolumn{2}{l}{-0.34 (p=0.07)} & -0.22 (p=0.10) & -0.03(p=0.82) \\
+University   degree or higher & -0.25 (p=0.52) & 0.06 (p=0.71) & -0.28 (p=0.13) & \multicolumn{2}{l}{-0.36 (p=0.07)} & -0.08 (p=0.55) & -0.08 (p=0.49) \\ \midrule
+\multicolumn{8}{l}{\textbf{Maternal   pre-pregnancy BMI (ref: Normal)}} \\
+Underweight & 0.20 (p=0.68) & -0.30 (p=0.12) & -0.72 (p=0.00) & \multicolumn{2}{l}{-0.03 (p=0.90)} & -0.22 (p=0.20) & -0.11 (p=0.48) \\
+Overweight & -0.10 (p=0.68) & -0.08 (p=0.39) & 0.13 (p=0.30) & \multicolumn{2}{l}{0.12 (p=0.35)} & -0.02 (p=0.79) & -0.01 (p=0.88) \\
+Obese & 0.32 (p=0.35) & -0.02 (p=0.85) & -0.01 (p=0.97) & \multicolumn{2}{l}{0.10 (p=0.55)} & -0.10 (p=0.41) & -0.11 (p=0.32) \\ \midrule
+\multicolumn{8}{l}{\textbf{Maternal smoking status (ref: Never smoker)}} \\
+\multicolumn{1}{l}{Sustained smoker during pregnancy} & 0.14 (p=0.47) & -0.08 (p=0.27) & -0.15 (p=0.10) & \multicolumn{2}{l}{-0.21 (p=0.03)} & 0.03 (p=0.70) & 0.05 (p=0.46) \\ \midrule
+\multicolumn{8}{l}{\textbf{Parental   smoking in childhood (ref: Neither)}} \\
+One & -0.01 (p=0.97) & -0.02 (p=0.85) & 0.01 (p=0.95) & \multicolumn{2}{l}{0.02 (p=0.89)} & -0.10 (p=0.27) & -0.04 (p=0.62) \\
+Both & 0.03 (p=0.93) & 0.12 (p=0.44) & 0.06 (p=0.76) & \multicolumn{2}{l}{-0.04 (p=0.83)} & -0.18 (p=0.20) & 0.13 (p=0.32) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child KIDMED   score}} & 0.14 (p=0.04) & 0.04 (p=0.10) & -0.03 (p=0.37) & \multicolumn{2}{l}{0.05 (p=0.10)} & 0.01 (p=0.77) & 0.01 (p=0.49) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child MVPA}} & -0.01 (p=0.21) & 0.00 (p=0.03) & 0.00 (p=0.98) & \multicolumn{2}{l}{0.00 (p=0.78)} & 0.00 (p=0.96) & 0.00 (p=0.10) \\ \midrule
+\multicolumn{8}{l}{\textbf{Family   affluence score (ref: low)}} \\
+Middle & -0.06 (p=0.88) & 0.16 (p=0.31) & -0.07 (p=0.73) & \multicolumn{2}{l}{0.06 (p=0.76)} & -0.02 (p=0.91) & 0.17 (p=0.17) \\
+High & 0.16 (p=0.70) & 0.19 (p=0.22) & 0.21 (p=0.28) & \multicolumn{2}{l}{-0.07 (p=0.74)} & -0.05 (p=0.71) & 0.23 (p=0.07) \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Association estimates between latent component 3 score and the risk factors of ageing]{\small The estimates and p-values of the association between the latent component 3 score in each omics block and the risk factors of ageing. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_9}
+\centering
+\scriptsize
+\begin{tabular}{@{}rlllllll@{}}
+\toprule
+\multicolumn{1}{l}{\textbf{Risk   factor}} & \textbf{DNAm} & \textbf{GE} & \textbf{MetS} & \multicolumn{2}{l}{\textbf{MetU}} & \textbf{miRNA} & \textbf{Prot} \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   BMI z-score}} & -0.11 (p=0.33) & 0.01   (p=0.78) & -0.05   (p=0.14) & \multicolumn{2}{l}{-0.15 (p=1.5e-05)} & -0.05 (p=0.30) & 0.04   (p=0.27) \\ \midrule
+\multicolumn{5}{l}{\textbf{Birth   weight (ref: \textless 2500 g)}} & \multicolumn{3}{l}{} \\
+{[}2500 g,   3500 g) & 0.29   (p=0.73) & 0.05   (p=0.84) & -0.14   (p=0.61) & \multicolumn{2}{l}{0.22   (p=0.41)} & -0.21 (p=0.58) & 0.04   (p=0.89) \\
+{[}3500 g,   4000 g) & 0.09   (p=0.92) & 0.09   (p=0.72) & -0.06   (p=0.84) & \multicolumn{2}{l}{0.22   (p=0.43)} & -0.19 (p=0.64) & 0.06   (p=0.81) \\
+\textgreater   4000 g & 0.66   (p=0.51) & 0.01   (p=0.96) & -0.14   (p=0.66) & \multicolumn{2}{l}{0.41   (p=0.19)} & -0.08 (p=0.86) & -0.15 (p=0.60) \\ \midrule
+\multicolumn{1}{l}{\textbf{Gestational   age}} & 0.00   (p=0.97) & -0.02 (p=0.48) & -0.03   (p=0.33) & \multicolumn{2}{l}{-0.03 (p=0.38)} & 0.02   (p=0.60) & 0.02   (p=0.38) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   education level (ref: Primary school)}} & \multicolumn{3}{l}{} \\
+Secondary   school & -0.95 (p=0.04) & 0.00   (p=0.97) & -0.06   (p=0.65) & \multicolumn{2}{l}{-0.17 (p=0.23)} & -0.18 (p=0.39) & 0.14   (p=0.30) \\
+University   degree or higher & -1.07 (p=0.03) & -0.01 (p=0.97) & 0.16 (p=0.29) & \multicolumn{2}{l}{-0.11 (p=0.48)} & -0.36 (p=0.10) & 0.07   (p=0.62) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   pre-pregnancy BMI (ref: Normal)}} & \multicolumn{3}{l}{} \\
+Underweight & -0.82 (p=0.19) & 0.00   (p=1.00) & -0.16   (p=0.41) & \multicolumn{2}{l}{0.23   (p=0.24)} & -0.14 (p=0.61) & -0.06 (p=0.73) \\
+Overweight & 0.30   (p=0.35) & -0.19 (p=0.03) & -0.14   (p=0.15) & \multicolumn{2}{l}{0.19   (p=0.05)} & -0.19 (p=0.17) & -0.19 (p=0.04) \\
+Obese & -0.24 (p=0.57) & -0.25 (p=0.03) & -0.03   (p=0.83) & \multicolumn{2}{l}{-0.17 (p=0.19)} & -0.32 (p=0.10) & -0.15 (p=0.25) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   smoking status (ref: Never smoker)}} & \multicolumn{3}{l}{} \\
+\multirow{2}{*}{Sustained   smoker during pregnancy} & \multirow{2}{*}{-0.38 (p=0.12)} & \multirow{2}{*}{0.01 (p=0.89)} & \multirow{2}{*}{0.02 (p=0.77)} & \multicolumn{2}{l}{\multirow{2}{*}{-0.05   (p=0.51)}} & \multirow{2}{*}{0.25 (p=0.02)} & \multirow{2}{*}{-0.03 (p=0.69)} \\
+ &  &  &  & \multicolumn{2}{l}{} &  &  \\ \midrule
+\multicolumn{5}{l}{\textbf{Parental   smoking in childhood (ref: Neither)}} & \multicolumn{3}{l}{} \\
+One & -0.09 (p=0.78) & -0.06 (p=0.50) & -0.12   (p=0.22) & \multicolumn{2}{l}{-0.06 (p=0.54)} & -0.11 (p=0.42) & -0.06 (p=0.48) \\
+Both & 0.16   (p=0.76) & 0.01   (p=0.95) & 0.12 (p=0.44) & \multicolumn{2}{l}{-0.04 (p=0.79)} & -0.18 (p=0.44) & -0.08 (p=0.60) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   KIDMED score}} & 0.02   (p=0.85) & 0.01   (p=0.56) & 0.03 (p=0.23) & \multicolumn{2}{l}{0.02   (p=0.48)} & 0.05   (p=0.18) & 0.04   (p=0.08) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   MVPA}} & \textbf{0.00   (p=0.67)} & \textbf{0.00   (p=0.80)} & \textbf{0.00 (p=0.12)} & \multicolumn{2}{l}{\textbf{0.00   (p=0.73)}} & 0.00   (p=0.09) & 0.00   (p=1.00) \\ \midrule
+\multicolumn{5}{l}{\textbf{Family   affluence score (ref: low)}} & \multicolumn{3}{l}{} \\
+Middle & -0.18 (p=0.72) & -0.08 (p=0.58) & -0.18   (p=0.24) & \multicolumn{2}{l}{0.00   (p=1.00)} & 0.13   (p=0.56) & -0.08 (p=0.57) \\
+High & -0.10 (p=0.85) & -0.02 (p=0.89) & -0.05   (p=0.75) & \multicolumn{2}{l}{-0.08 (p=0.62)} & 0.17   (p=0.44) & -0.07 (p=0.64) \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Association estimates between latent component 4 score and the risk factors of ageing]{\small The estimates and p-values of the association between the latent component 4 score in each omics block and the risk factors of ageing. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_10}
+\centering
+\scriptsize
+\begin{tabular}{@{}rllllll@{}}
+\toprule
+\multicolumn{1}{l}{\textbf{Risk   fator}} & \textbf{DNAm} & \textbf{GE} & \textbf{MetS} & \textbf{MetU} & \textbf{miRNA} & \textbf{Prot} \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   BMI z-score}} & -0.06 (p=0.26) & 0.04   (p=0.31) & 0.18 (p=0.01) & 0.14 (p=0.00) & 0.07   (p=0.03) & 0.05   (p=0.15) \\ \midrule
+\multicolumn{5}{l}{\textbf{Birth   weight (ref: \textless 2500 g)}} & \multicolumn{2}{l}{} \\
+{[}2500 g,   3500 g) & -0.05 (p=0.90) & -0.25 (p=0.35) & -0.24 (p=0.64) & -0.29 (p=0.30) & 0.10   (p=0.70) & -0.06 (p=0.82) \\
+{[}3500 g,   4000 g) & 0.04   (p=0.92) & -0.18 (p=0.52) & -0.62 (p=0.25) & -0.24 (p=0.41) & 0.09   (p=0.73) & -0.30 (p=0.28) \\
+\textgreater   4000 g & -0.39 (p=0.37) & -0.52 (p=0.10) & -0.45 (p=0.45) & -0.48 (p=0.13) & 0.10   (p=0.74) & -0.19 (p=0.54) \\ \midrule
+\multicolumn{1}{l}{\textbf{Gestational   age}} & -0.03 (p=0.53) & -0.04 (p=0.19) & -0.01 (p=0.92) & -0.05 (p=0.11) & 0.01   (p=0.67) & 0.01   (p=0.68) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   education level (ref: Primary school)}} & \multicolumn{2}{l}{} \\
+Secondary   school & 0.07   (p=0.71) & 0.06   (p=0.70) & 0.27 (p=0.34) & 0.02 (p=0.92) & 0.17   (p=0.21) & 0.28   (p=0.05) \\
+University   degree or higher & 0.15   (p=0.49) & 0.02   (p=0.90) & 0.34 (p=0.25) & 0.08 (p=0.63) & 0.01   (p=0.97) & 0.34   (p=0.02) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   pre-pregnancy BMI (ref: Normal)}} & \multicolumn{2}{l}{} \\
+Underweight & 0.23   (p=0.40) & 0.34   (p=0.08) & 0.22 (p=0.56) & 0.40 (p=0.05) & 0.02   (p=0.91) & 0.03   (p=0.87) \\
+Overweight & -0.05 (p=0.73) & -0.15 (p=0.12) & -0.10 (p=0.59) & -0.08 (p=0.42) & 0.07   (p=0.45) & 0.04   (p=0.67) \\
+Obese & -0.10 (p=0.60) & 0.01   (p=0.94) & -0.25 (p=0.33) & -0.08 (p=0.59) & 0.17   (p=0.18) & 0.03   (p=0.84) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   smoking status (ref: Never smoker)}} & \multicolumn{2}{l}{} \\
+Sustained   smoker during pregnancy & -0.01 (p=0.91) & -0.06 (p=0.46) & -0.09   (p=0.54) & -0.06 (p=0.47) & -0.14 (p=0.05) & -0.08 (p=0.26) \\ \midrule
+\multicolumn{5}{l}{\textbf{Parental   smoking in childhood (ref: Neither)}} & \multicolumn{2}{l}{} \\
+One & -0.04 (p=0.75) & -0.07 (p=0.45) & 0.29 (p=0.12) & -0.16 (p=0.12) & 0.06   (p=0.52) & 0.02   (p=0.82) \\
+Both & 0.02   (p=0.94) & 0.06   (p=0.70) & -0.15 (p=0.62) & -0.24 (p=0.13) & 0.00   (p=0.99) & 0.19   (p=0.22) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   KIDMED score}} & 0.07   (p=0.05) & 0.06   (p=0.03) & 0.13 (p=0.01) & -0.02 (p=0.45) & 0.04   (p=0.08) & -0.03 (p=0.22) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   MVPA}} & 0.00   (p=0.45) & 0.00   (p=0.53) & 0.00 (p=0.51) & 0.00 (p=0.05) & 0.00   (p=0.23) & 0.00   (p=0.54) \\ \midrule
+\multicolumn{5}{l}{\textbf{Family   affluence score (ref: low)}} & \multicolumn{2}{l}{} \\
+Middle & -0.06 (p=0.79) & -0.20 (p=0.19) & 0.43 (p=0.15) & 0.10 (p=0.54) & -0.12 (p=0.42) & 0.08   (p=0.60) \\
+High & -0.04 (p=0.86) & -0.22 (p=0.16) & 0.30 (p=0.33) & 0.15 (p=0.37) & -0.20 (p=0.18) & 0.10   (p=0.51) \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Association estimates between latent component 5 score and the risk factors of ageing]{\small The estimates and p-values of the association between the latent component 5 score in each omics block and the risk factors of ageing. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_11}
+\centering
+\scriptsize
+\begin{tabular}{@{}rllllll@{}}
+\toprule
+\multicolumn{1}{l}{\textbf{Risk   factor}} & \textbf{DNAm} & \textbf{GE} & \textbf{MetS} & \textbf{MetU} & \textbf{miRNA} & \textbf{Prot} \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   BMI z-score}} & 0.01   (p=0.86) & 0.04   (p=0.25) & -0.11 (p=5.4e-05) & -0.03 (p=0.39) & -0.01 (p=0.81) & -0.05 (p=0.13) \\ \midrule
+\multicolumn{5}{l}{\textbf{Birth   weight (ref: \textless 2500 g)}} & \multicolumn{2}{l}{} \\
+{[}2500 g,   3500 g) & 0.11   (p=0.80) & 0.31   (p=0.20) & 0.22 (p=0.28) & 0.06 (p=0.80) & -0.17 (p=0.48) & 0.04   (p=0.85) \\
+{[}3500 g,   4000 g) & 0.00   (p=1.00) & 0.33   (p=0.18) & 0.32 (p=0.14) & -0.05 (p=0.85) & -0.15 (p=0.57) & 0.04   (p=0.87) \\
+\textgreater   4000 g & 0.02   (p=0.96) & 0.46   (p=0.09) & 0.11 (p=0.63) & 0.11 (p=0.69) & -0.22 (p=0.43) & 0.12   (p=0.67) \\ \midrule
+\multicolumn{1}{l}{\textbf{Gestational   age}} & 0.00   (p=0.95) & -0.05 (p=0.07) & -0.06 (p=0.01) & -0.02 (p=0.49) & 0.00   (p=0.94) & -0.04 (p=0.10) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   education level (ref: Primary school)}} & \multicolumn{2}{l}{} \\
+Secondary   school & -0.03 (p=0.90) & 0.10   (p=0.44) & -0.13 (p=0.25) & -0.03 (p=0.82) & -0.06 (p=0.63) & -0.06 (p=0.64) \\
+University   degree or higher & 0.18   (p=0.46) & 0.15   (p=0.26) & -0.22 (p=0.06) & 0.06 (p=0.69) & 0.05   (p=0.71) & 0.02   (p=0.87) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   pre-pregnancy BMI (ref: Normal)}} & \multicolumn{2}{l}{} \\
+Underweight & -0.59 (p=0.06) & 0.34   (p=0.05) & 0.07 (p=0.63) & -0.07 (p=0.71) & 0.06   (p=0.72) & 0.45   (p=0.01) \\
+Overweight & 0.39   (p=0.01) & -0.09 (p=0.29) & 0.09 (p=0.22) & 0.12 (p=0.19) & 0.14   (p=0.11) & 0.08   (p=0.34) \\
+Obese & -0.06 (p=0.79) & -0.15 (p=0.20) & 0.25 (p=0.02) & 0.04 (p=0.76) & 0.11   (p=0.37) & 0.10   (p=0.39) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   smoking status (ref: Never smoker)}} & \multicolumn{2}{l}{} \\
+Sustained   smoker during pregnancy & -0.01 (p=0.92) & -0.03 (p=0.61) & 0.04 (p=0.47) & -0.08 (p=0.27) & 0.05 (p=0.51) & -0.01 (p=0.90) \\ \midrule
+\multicolumn{5}{l}{\textbf{Parental   smoking in childhood (ref: Neither)}} & \multicolumn{2}{l}{} \\
+One & 0.18   (p=0.24) & -0.01 (p=0.91) & 0.06 (p=0.46) & 0.05 (p=0.54) & -0.11 (p=0.23) & -0.04 (p=0.66) \\
+Both & 0.21   (p=0.40) & 0.13   (p=0.34) & -0.15 (p=0.20) & -0.18 (p=0.20) & -0.24 (p=0.09) & -0.04 (p=0.80) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   KIDMED score}} & -0.10 (p=0.01) & -0.02 (p=0.40) & -0.02 (p=0.26) & -0.08 (p=0.00) & -0.03 (p=0.21) & 0.01   (p=0.76) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   MVPA}} & 0.00   (p=0.83) & 0.00   (p=0.77) & 0.00 (p=0.64) & 0.00 (p=0.29) & 0.00   (p=0.93) & 0.00   (p=0.51) \\ \midrule
+\multicolumn{5}{l}{\textbf{Family   affluence score (ref: low)}} & \multicolumn{2}{l}{} \\
+Middle & 0.27   (p=0.29) & 0.34   (p=0.01) & 0.02 (p=0.88) & 0.23 (p=0.11) & -0.02 (p=0.88) & 0.11   (p=0.41) \\
+High & 0.16   (p=0.54) & 0.13   (p=0.36) & 0.08 (p=0.49) & 0.12 (p=0.39) & -0.03 (p=0.84) & 0.09   (p=0.53) \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Association estimates between latent component 6 score and the risk factors of ageing]{\small The estimates and p-values of the association between the latent component 6 score in each omics block and the risk factors of ageing. DNAm: DNA methylation. GE: gene expression. MiRNA: micro RNA. MetS: serum metabolites. MetU: urine metabolites. Prot: plasma proteins. MSC: the maximum of the squared covariance. RMSC: the square root of the mean squared covariance.}
+\label{suppl_tab:chapter4_12}
+\centering
+\scriptsize
+\begin{tabular}{@{}rllllll@{}}
+\toprule
+\multicolumn{1}{l}{\textbf{Risk   factor}} & \textbf{DNAm} & \textbf{GE} & \textbf{MetS} & \textbf{MetU} & \textbf{miRNA} & \textbf{Prot} \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   BMI z-score}} & 0.01   (p=0.88) & 0.01   (p=0.71) & -0.14 (p=0.00) & -0.06 (p=0.08) & -0.04 (p=0.25) & -0.11 (p=0.00) \\ \midrule
+\multicolumn{5}{l}{\textbf{Birth   weight (ref: \textless 2500 g)}} & \multicolumn{2}{l}{} \\
+{[}2500 g,   3500 g) & -0.17 (p=0.59) & -0.21 (p=0.38) & 0.32 (p=0.23) & 0.08 (p=0.76) & -0.16 (p=0.52) & 0.28   (p=0.30) \\
+{[}3500 g,   4000 g) & -0.20 (p=0.55) & -0.12 (p=0.64) & 0.37 (p=0.18) & 0.04 (p=0.89) & -0.22 (p=0.40) & 0.28   (p=0.34) \\
+\textgreater   4000 g & -0.17 (p=0.65) & 0.03   (p=0.91) & 0.54 (p=0.07) & 0.41 (p=0.17) & -0.10 (p=0.73) & 0.30   (p=0.34) \\ \midrule
+\multicolumn{1}{l}{\textbf{Gestational   age}} & -0.04 (p=0.26) & -0.02 (p=0.50) & -0.01 (p=0.71) & -0.02 (p=0.51) & 0.02   (p=0.53) & -0.03 (p=0.39) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   education level (ref: Primary school)}} & \multicolumn{2}{l}{} \\
+Secondary   school & -0.09 (p=0.60) & -0.03 (p=0.83) & 0.01 (p=0.92) & -0.15 (p=0.29) & -0.24 (p=0.08) & 0.15   (p=0.30) \\
+University   degree or higher & -0.11 (p=0.52) & -0.08 (p=0.55) & -0.13 (p=0.38) & -0.19 (p=0.18) & -0.17 (p=0.23) & 0.14   (p=0.37) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   pre-pregnancy BMI (ref: Normal)}} & \multicolumn{2}{l}{} \\
+Underweight & 0.04   (p=0.86) & 0.02   (p=0.92) & 0.29 (p=0.12) & -0.04 (p=0.83) & -0.22 (p=0.21) & -0.07 (p=0.74) \\
+Overweight & 0.00   (p=0.99) & 0.08   (p=0.39) & 0.01 (p=0.93) & -0.10 (p=0.28) & -0.11 (p=0.22) & 0.03   (p=0.79) \\
+Obese & 0.07   (p=0.64) & 0.13   (p=0.29) & 0.00 (p=0.97) & -0.04 (p=0.72) & -0.15 (p=0.23) & -0.20 (p=0.15) \\ \midrule
+\multicolumn{5}{l}{\textbf{Maternal   smoking status (ref: Never smoker)}} & \multicolumn{2}{l}{} \\
+Sustained   smoker during pregnancy & -0.03 (p=0.69) & 0.05 (p=0.43) & 0.12 (p=0.10) & -0.02 (p=0.74) & 0.01 (p=0.85) & 0.12 (p=0.13) \\ \midrule
+\multicolumn{5}{l}{\textbf{Parental   smoking in childhood (ref: Neither)}} & \multicolumn{2}{l}{} \\
+One & -0.02 (p=0.85) & -0.03 (p=0.70) & 0.08 (p=0.41) & -0.10 (p=0.26) & 0.06   (p=0.52) & 0.01   (p=0.91) \\
+Both & -0.26 (p=0.16) & -0.32 (p=0.02) & -0.08 (p=0.60) & 0.10 (p=0.49) & 0.05   (p=0.71) & -0.15 (p=0.34) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   KIDMED score}} & 0.01   (p=0.67) & 0.03   (p=0.28) & -0.01 (p=0.62) & 0.02 (p=0.36) & -0.02 (p=0.50) & 0.02   (p=0.36) \\ \midrule
+\multicolumn{1}{l}{\textbf{Child   MVPA}} & 0.00   (p=0.97) & 0.00   (p=0.79) & 0.00 (p=0.36) & 0.00 (p=0.57) & 0.00   (p=0.24) & 0.00   (p=0.64) \\ \midrule
+\multicolumn{5}{l}{\textbf{Family   affluence score (ref: low)}} & \multicolumn{2}{l}{} \\
+Middle & 0.00   (p=1.00) & -0.08 (p=0.57) & 0.00 (p=0.98) & -0.03 (p=0.86) & 0.08   (p=0.56) & -0.22 (p=0.17) \\
+High & -0.08 (p=0.68) & -0.09 (p=0.54) & 0.02 (p=0.88) & -0.10 (p=0.51) & -0.08 (p=0.59) & -0.30 (p=0.06) \\ \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\caption[Three GWAS' used for pre-selection]{\small Summary of three genome-wide association studies, which the pre-selection of omics features in the current study was based on.  }
+\label{suppl_tab:chapter4_13}
+\centering
+\scriptsize
+\begin{tabular}{p{1.5cm} p{6cm} p{1.5cm} p{2.5cm} p{3cm}}
+\toprule
+Author, year & Sample size & Age range & Genome assembly & Independent   significant SNPs \\ \midrule
+Li, 2020 & 785,92 European & 6-91 yrs & GRCh37/hg19 & 52 \\ \midrule
+Codd, 2021 & 472,174 UK   Biobank participants \textsuperscript{i} & 40-69 yrs & GRCh37/hg19 & 197 \\ \midrule
+Taub, 2022 & 51,654 European, 18,091 Hispanic or Latin American and 29,260 African & 0-98 yrs & GRCh38/hg38 & 59 \\ \bottomrule
+\end{tabular}
+\begin{tabular}{p{1.2\textwidth}}
+    \textsuperscript{i} \scriptsize The exact number of participants in each ethnic group of UK Biobank was not reported. According to the descriptive statistics of UK Biobank (Sudlow et al., 2015) Data Field 21000, more than 90\% of the participants were white people.
+\end{tabular}
+\end{table}
+
+
+\begin{table}[ht]
+\caption[DNA methylation quantitative loci mapping results]{\small Summary of blood DNA methylation quantitative loci (mQTL) mapping results from the Genetics of DNA Methylation Consortium (GoDMC) database and the child-specific AIRES database. Number of CpGs identified in the significant mQTLs, where the starting SNPs listed in Supplementary Table S1 were involved. Significance thresholds were as defined in the original studies. Different types of models were used in GoDMC, and different softwares were used for the clumped (GCTA) and unclumped (PLINK) analyses in AIRES.}
+\label{suppl_tab:chapter4_14}
+\centering
+\scriptsize
+\begin{tabular}{lllllllll}
+\toprule
+ & \multicolumn{6}{c}{GoDMC} & \multicolumn{2}{c}{AIRES} \\
+ & \multicolumn{6}{c}{(\textit{cis}-mQTL: p $<1\times10^{-8}$; \textit{trans}-mQTL: p   $<1\times10^{-14}$)} & \multicolumn{2}{c}{(p $<1\times10^{-14}$)} \\ \midrule
+ & \multicolumn{2}{l}{Fixed effect model} & \multicolumn{2}{l}{Additive random effect model} & \multicolumn{2}{l}{Multiplicative random effect model} & Clumped & Unclumped \\ \cmidrule{2-7}
+ & Clumped & Unclumped & Clumped & Unclumped & Clumped & Unclumped & (GCTA) & (PLINK) \\ \cmidrule{2-9} 
+\textit{Cis}-mQTL & 41 & 3441 & 43 & 3603 & 43 & 3603 & 9 & 231 \\ \midrule
+\textit{Trans}-mQTL & 213 & 1763 & 217 & 2035 & 217 & 2035 & 2 & 27 \\ \midrule
+Total & 254 & 5155 & 260 & 5507 & 260 & 5507 & 11 & 258 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\begin{table}[ht]
+\caption[Gene expression quantitative loci mapping results]{\small Summary of gene expression quantitative loci (eQTL) mapping results from various databases and studies. The numbers of gene IDs from the significant eQTLs where the starting SNPs listed in Table~\ref{suppl_tab:chapter4_1} were involved, as well as the number of transcripts selected in HELIX data, are listed. Significance was defined as false discovery rate (FDR) lower than 0.05, calculated based on the reported nominal p-values, for all studies except the Framingham Heart Study where the FDR was provided. Different genome assemblies and mRNA transcript ID types were used in the original studies. }
+\label{suppl_tab:chapter4_15}
+\centering
+\scriptsize
+\begin{tabular}{@{}p{2.5cm} p{2cm} p{2cm} p{2cm} p{1.5cm} p{2cm} p{2cm} p{2cm}@{}}
+\toprule
+Database & Study & Genome assembly & Reported gene ID   type & Cis/Trans & Number of unique   Ensembl gene IDs & Number of   Affymetix HTA 2.0 probes\textsuperscript{i} & Number of gene   transcripts selected from the HELIX data \\ \midrule
+\multirow{2}{*}{\begin{tabular}{p{2.5cm}}The Genotype-Tissue Expression (GTEx) project
+\end{tabular}} & \multirow{2}{*}{\begin{tabular}{p{2cm}}eQTL v8 in Europeans \end{tabular}} & \multirow{2}{*}{GRCh38/hg38} & \multirow{2}{*}{Ensembl ID} & \textit{Cis} & 162 & 277 & 137 \\ \cmidrule(l){5-8} 
+ &  &  &  & \textit{Trans} & 0 & 0 & 0 \\ \midrule
+\multirow{2}{*}{\begin{tabular}{p{2.5cm}}eQTL catalogue\end{tabular}} & Buil, 2015 & GRCh38/hg38 & Ensembl ID & \textit{Cis} & 0 & 0 & 0 \\ \cmidrule(l){2-8} 
+ & Lepik, 2017 & GRCh38/hg38 & Ensembl ID & \textit{Cis} & 1 & 1 & 1 \\ \midrule
+\multirow{2}{*}{\begin{tabular}{p{2.5cm}}Framingham Heart   Study (FHS)\end{tabular}} & \multirow{2}{*}{Joehanes, 2017} & \multirow{2}{*}{GRCh37/hg19} & \multirow{2}{*}{Gene symbol\textsuperscript{ii}} & \textit{Cis} & NA & NA & 3 \\ \cmidrule(l){5-8} 
+ &  &  &  & \textit{Trans} &  NA &  NA & 25 \\ \bottomrule
+\end{tabular}
+\begin{tabular}{p{1.4\textwidth}}
+    \textsuperscript{i} \scriptsize The Affymetrix HTA 2.0 probes was obtained by gene ID conversion from the Ensembl gene IDs in Ensembl Biomart.\\
+    \textsuperscript{ii} \scriptsize The gene symbols in FHS were directly matched to the gene symbol annotation in the HELIX data.
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+% chapter 5 ----------
+
+\begin{table}[htp]
+\centering \scriptsize
+\caption[Description of exposure variables.]{\small Exposure descriptions, their short names used in figures and the transformation function.}
+\label{suppl_tab:chapter5_shortnames_transformation}
+\begin{tabular}{@{}l p{7cm} ll@{}}
+\toprule
+Domain & Exposure & Short name \\ \midrule
+\multirow{7}{*}{Natural space} & Distance to nearest green space (m) & greendist \\
+ & Size of nearest green space (m\textsuperscript{2}) & greensize \\
+ & Distance to nearest blue space (m) & bluedist \\
+ & Size of nearest blue space (m\textsuperscript{2}) & bluesize \\
+ & NDVI within a 100 m buffer & ndvi100 \\
+ & NDVI within a 300 m buffer & ndvi300 \\
+ & NDVI within a 500 m buffer & ndvi500 \\ \midrule
+\multirow{22}{*}{Rural-urbanity} & Density of public transport lines within a 100 m buffer (m/km\textsuperscript{2}) & accesslines100 \\
+ & Density of public transport lines within a 300 m buffer (m/km\textsuperscript{2}) & accesslines300 \\
+ & Density of public transport lines within a 500 m buffer (m/km\textsuperscript{2}) & accesslines500 \\
+ & Density of public transport stops within a 100 m buffer   (stops/km\textsuperscript{2}) & accesspoints100 \\
+ & Density of public transport stops within a 300 m buffer   (stops/km\textsuperscript{2}) & accesspoints300 \\
+ & Density of public transport stops within a 500 m buffer   (stops/km\textsuperscript{2}) & accesspoints500 \\
+ & Building density within a 100 m buffer (m\textsuperscript{2} built/km\textsuperscript{2}) & builtdens100 \\
+ & Building density within a 300 m buffer (m\textsuperscript{2} built/km\textsuperscript{2}) & builtdens300 \\
+ & Connectivity density within a 100 m buffer (intersections/km\textsuperscript{2}) & connind100 \\
+ & Connectivity density within a 300 m buffer (intersections/km\textsuperscript{2}) & connind300 \\
+ & Facility density within a 300 m buffer (facilities/km\textsuperscript{2}) & fdensity300 \\
+ & Facility richness index within a 300 m buffer & frichness300 \\
+ & Land use Shannon's evenness index within a 300 m buffer & landuseshan300 \\
+ & Population density within a 100 m * 100 m raster (inhabitants/km\textsuperscript{2}) & popdens \\
+ & Walkability mean index within a 300 m buffer & walkability.mean \\
+ & Walkability sum index within a 300 m buffer & walkability.sum \\
+ & 24-h noise (A-weighted dB) & lden \\
+ & Night noise (A-weighted dB) & ln \\
+ & Inverse distance to nearest road (m-1) & distinvnear1 \\
+ & Total traffic load on all roads within a 100m buffer (vehicles/day   * length of road segment (m)) & trafload \\
+ & Traffic load on nearest road within a 100 m buffer (vehicles /   day) & trafnear \\
+ & Traffic load on main roads within a 100 m buffer (vehicles / day   * length of road segment (m)) & trafmajorload \\ \midrule
+\multirow{6}{*}{Air pollution} & NO\textsubscript{2} (μg/m\textsuperscript{3}) & no2 \\
+ & NO\textsubscript{x} (μg/m\textsuperscript{3}) & no2 \\
+ & PM\textsubscript{10} (μg/m\textsuperscript{3}) & pm10 \\
+ & PM\textsubscript{2.5} (μg/m\textsuperscript{3}) & pm25 \\
+ & PM\textsubscript{2.5} absorbance (μg/m\textsuperscript{3}) & pm25abs \\
+ & PM coarse (μg/m\textsuperscript{3}) & pmcoarse \\ \midrule
+\multirow{7}{*}{Meteorology} & Relative humidity (\%) & hum \\
+ & Mean temperature (°C) & tm \\
+ & Maximum temperature (°C) & tmax \\
+ & Minimum temperature (°C) & tmin \\
+ & DNA damage UV dose (kJ/m\textsuperscript{2}) & uvddf \\
+ & Erythemal UV dose (kJ/m\textsuperscript{2}) & uvdef \\
+ & Vitamin D UV dose (kJ/m\textsuperscript{2}) & uvdvf \\ \bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+\begin{landscape}
+\centering \scriptsize
+\begin{longtable}{@{}p{4cm} p{2cm} llll p{1.5cm} p{1cm} p{1cm}@{}}
+\caption[Description of exposures for all combined time windows.]{\small Description of exposures for all combined time windows. 233 exposures are in their original measurement scale, and averaged for each of the specified long-term prenatal (whole pregnancy) and postnatal (infancy, early childhood, late childhood, childhood exposure combining exposure at school) exposure windows and short-term postnatal exposure windows (last day, last week, last month and last year). IQR: inter-quartile range. SD: standard deviation. ICC: intra-class correlation, obtained from (generalized) linear mixed effects models with cohorts as random intercept effects; each ICC was a mean of ICCs from a Gaussian model, a gamma model and a zero-inflated model.}
+\label{suppl_tab:chapter5_description_all_timewindow}\\
+\toprule
+\begin{tabular}{c}\textbf{Exposure}\end{tabular} & \multicolumn{1}{c}{\textbf{Time window}} & \multicolumn{1}{c}{\textbf{Median}} & \multicolumn{1}{c}{\textbf{IQR}} & \multicolumn{1}{c}{\textbf{Mean}} & \multicolumn{1}{c}{\textbf{SD}} & \multicolumn{1}{c}{\textbf{\% zero}} & \multicolumn{1}{c}{\textbf{\% missing}} & \textbf{ICC} \\* \midrule
+\endfirsthead
+%
+\endhead
+%
+\bottomrule
+\endfoot
+%
+\endlastfoot
+%
+\multicolumn{9}{l}{\textbf{Natural space}} \\* \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Distance to nearest green space (m)\end{tabular}} & Pregnancy & 146.83 & 238.15 & 207.14 & 193.04 & 0.0 & 8.9 &  0.10\\
+ & Infancy & 201.93 & 255.2 & 248.17 & 215.56 & 1.4 & 63.9 &  0\\
+ & Early childhood & 133.35 & 240.4 & 192.07 & 184.05 & 2.4 & 20.8 &  0.07\\
+ & Late childhood & 154.58 & 258.08 & 221.38 & 211.97 & 3.3 & 68.9 &  0.03\\
+ & Childhood & 133.27 & 198.23 & 185.43 & 167.13 & 0.5 & 7.8 &  0.09\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Size of nearest green space (\si{m^{2}})\end{tabular}} & Pregnancy & 37328.21 & 138862.88 & 2774098.13 & 16900252.58 & 0.0 & 8.9 & 0.08 \\
+ & Infancy & 34389.33 & 137264.77 & 8465977.41 & 32708024.71 & 0.0 & 63.9 & 0.12 \\
+ & Early childhood & 53254.37 & 196366.84 & 5449767.38 & 27292230.92 & 0.0 & 20.8 & 0.12 \\
+ & Late childhood & 50031.92 & 143056.83 & 11598341.77 & 40913259.94 & 0.0 & 68.9 & 0.20 \\
+ & Childhood & 66460.48 & 229548.53 & 5814410.18 & 27278354.2 & 0.0 & 7.8 &  0.16\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Distance to nearest blue space (m)\end{tabular}}& Pregnancy & 1052.55 & 1127.37 & 1389.82 & 1414.54 & 0.0 & 8.9 &  0.15\\
+ & Infancy & 905.89 & 778.85 & 1015.79 & 591.74 & 0.0 & 63.9 &  0.09\\
+ & Early childhood & 1056.85 & 1239.73 & 1431.06 & 1475.89 & 0.0 & 20.8 &  0.15\\
+ & Late childhood & 896.26 & 880.36 & 1016.87 & 628.57 & 0.0 & 68.9 &  0.14\\
+ & Childhood & 1068.84 & 1142.07 & 1434.08 & 1463.56 & 0.0 & 7.8 &  0.19\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Size of nearest blue space (\si{m^{2}})\end{tabular}} & Pregnancy & 25944.57 & 60525.06 & 3399970.86 & 12276691.72 & 0.0 & 8.9 &  0.31\\
+ & Infancy & 18010.23 & 17407.47 & 1814679.88 & 6568774.88 & 0.0 & 63.9 &  0.14\\
+ & Early childhood & 25944.57 & 58226.39 & 3822252.23 & 12849009.47 & 0.0 & 20.8 &  0.26\\
+ & Late childhood & 18080.44 & 17370.53 & 2238233.44 & 7476169.03 & 0.0 & 68.9 &  0.22\\
+ & Childhood & 27453.27 & 269587.27 & 3694417.28 & 12139470.63 & 0.0 & 7.8 &  0.31\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}NDVI within a 100 m buffer\end{tabular}}  & Pregnancy & 0.4 & 0.28 & 0.38 & 0.16 & 0.0 & 1.6 &  0.72\\
+ & Infancy & 0.32 & 0.36 & 0.36 & 0.18 & 0.0 & 63.9 &  0.85\\
+ & Early childhood & 0.4 & 0.3 & 0.39 & 0.17 & 0.0 & 12.7 &  0.71\\
+ & Late childhood & 0.3 & 0.4 & 0.37 & 0.2 & 0.0 & 68.7 &  0.88\\
+ & Childhood & 0.47 & 0.25 & 0.44 & 0.15 & 0.0 & 0.2 &  0.62\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}NDVI within a 300 m buffer\end{tabular}} & Pregnancy & 0.43 & 0.25 & 0.41 & 0.15 & 0.0 & 1.6 &  0.73\\
+ & Infancy & 0.38 & 0.32 & 0.39 & 0.17 & 0.0 & 63.9 &  0.86\\
+ & Early childhood & 0.43 & 0.29 & 0.41 & 0.16 & 0.0 & 12.7 &  0.71\\
+ & Late childhood & 0.35 & 0.37 & 0.39 & 0.19 & 0.0 & 68.7 &  0.87\\
+ & Childhood & 0.5 & 0.24 & 0.47 & 0.15 & 0.0 & 0.2 &  0.59\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}NDVI within a 500 m buffer\end{tabular}} & Pregnancy & 0.44 & 0.24 & 0.42 & 0.15 & 0.0 & 1.6 &  0.72\\
+ & Infancy & 0.4 & 0.3 & 0.4 & 0.16 & 0.0 & 63.9 &  0.85\\
+ & Early childhood & 0.44 & 0.28 & 0.42 & 0.16 & 0.0 & 12.7 &  0.71\\
+ & Late childhood & 0.37 & 0.35 & 0.4 & 0.18 & 0.0 & 68.7 & 0.86 \\
+ & Childhood & 0.5 & 0.22 & 0.47 & 0.15 & 0.0 & 0.2 & 0.55 \\* \midrule
+ 
+\multicolumn{9}{l}{\textbf{Urban-rurality}} \\* \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Density of public transport lines within a 100 m buffer (\si{m/km^2})\end{tabular}} & Pregnancy & 0 & 6018.99 & 4374.12 & 9700.78 & 60.6 & 45.6 &  0.22\\
+ & Infancy & 6332.35 & 12713.06 & 9482.17 & 11225.98 & 26.4 & 82.1 &  0.22\\
+ & Early childhood & 0 & 6324.34 & 5248.27 & 10919.99 & 57.1 & 58.1 &  0.18\\
+ & Late childhood & 6384.03 & 15017.57 & 11248.08 & 13655.34 & 23.7 & 83.3 &  0.18\\
+ & Childhood & 617.7 & 5710.24 & 4572.8 & 9253.76 & 48.1 & 46.0 &  0.25\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Density of public transport lines   within a 300 m buffer (\si{m/km^2})\end{tabular}}  & Pregnancy & 2662.38 & 5183.9 & 4214.74 & 5402.6 & 26.7 & 45.6 &  0.43\\
+ & Infancy & 6783.51 & 7161.83 & 8457.75 & 5663.02 & 0.5 & 82.1 &  0.43\\
+ & Early childhood & 2796.03 & 5563.4 & 4594.39 & 5919.92 & 24.9 & 57.9 &  0.35\\
+ & Late childhood & 7643.79 & 7589.33 & 8846.57 & 6166.53 & 0.5 & 83.3 &  0.35\\
+ & Childhood & 2484.47 & 4694.37 & 4136.85 & 5256.06 & 15.7 & 45.9 &  0.46\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Density of public transport lines   within a 500 m buffer (\si{m/km^2})\end{tabular}}  & Pregnancy & 2720.72 & 4395.3 & 3939.72 & 4088.09 & 15.3 & 45.6 &  0.54\\
+ & Infancy & 6711.25 & 5401.15 & 7565.55 & 3929.39 & 0.0 & 82.1 &  0.54\\
+ & Early childhood & 2690.45 & 5250.17 & 4189.67 & 4501.32 & 16.6 & 57.9 &  0.47\\
+ & Late childhood & 7177.7 & 5318.99 & 7896.46 & 4383.59 & 0.0 & 83.3 &  0.47\\
+ & Childhood & 2492.74 & 4504.93 & 3930.43 & 4237.88 & 9.6 & 45.5 &  0.54\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Density of public transport stops   within a 100 m buffer (\si{stops/km^2})\end{tabular}} & Pregnancy & 0 & 32.04 & 15.53 & 27.24 & 68.4 & 24.2 &  0.23\\
+ & Infancy & 32.04 & 32.04 & 26.95 & 25.2 & 36.4 & 77.8 &  0.06\\
+ & Early childhood & 0 & 32.04 & 16.2 & 28.23 & 68.0 & 37.6 &  0.20\\
+ & Late childhood & 32.04 & 32.04 & 28 & 28.79 & 40.1 & 80.9 &  0\\
+ & Childhood & 0 & 26.91 & 12.65 & 22.68 & 61.4 & 10.8 &  0.25\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Density of public transport stops   within a 300 m buffer (\si{stops/km^2})\end{tabular}} & Pregnancy & 10.68 & 17.8 & 13.24 & 12.38 & 21.6 & 12.5 &  0.61\\
+ & Infancy & 14.24 & 14.24 & 16.36 & 10.51 & 0.3 & 66.0 &  0.64\\
+ & Early childhood & 10.68 & 17.8 & 13.45 & 12.99 & 23.2 & 26.7 &  0.55\\
+ & Late childhood & 14.24 & 17.8 & 17.46 & 11.4 & 0.6 & 73.1 &  0.64\\
+ & Childhood & 14.24 & 18.37 & 18.09 & 11.74 & 0.0 & 10.8 &  0.64\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Density of public transport stops   within a 500 m buffer (\si{stops/km^2})\end{tabular}} & Pregnancy & 9.4 & 15.38 & 12.31 & 10.34 & 13.3 & 11.1 &  0.72\\
+ & Infancy & 12.81 & 12.81 & 14.24 & 7.92 & 0.0 & 64.5 &  0.79\\
+ & Early childhood & 8.97 & 17.94 & 12.11 & 10.59 & 16.5 & 24.8 & 0.70 \\
+ & Late childhood & 15.38 & 12.81 & 14.82 & 8.53 & 0.0 & 71.0 &  0.80\\
+ & Childhood & 8.36 & 16.66 & 11.61 & 10.06 & 0.0 & 10.8 & 0.76 \\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Building density within a 100 m buffer (\si{m^2 built/km^2}) \end{tabular}} & Pregnancy & 188894.4 & 180970.15 & 235927.38 & 149293.4 & 0.0 & 11.0 &  0.41\\
+ & Infancy & 273540 & 257305.12 & 301325.8 & 169385.32 & 0.0 & 65.0 &  0.47\\
+ & Early childhood & 175823.8 & 169457.12 & 227519.39 & 152442.24 & 0.0 & 24.5 &  0.41\\
+ & Late childhood & 246554.8 & 283288.85 & 296112.08 & 182103.31 & 0.0 & 71.3 &  0.55\\
+ & Childhood & 166311.3 & 128811.73 & 208642.02 & 135080.25 & 0.0 & 9.0 &  0.47\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Building density within a 300 m   buffer (\si{m^2 built/km^2})\end{tabular}} & Pregnancy & 167167.6 & 154122.5 & 201175.2 & 130118.18 & 0.0 & 8.9 &  0.47\\
+ & Infancy & 243757.7 & 200475.83 & 260386.72 & 148185.77 & 0.0 & 64.1 &  0.55\\
+ & Early childhood & 154712.8 & 160800.48 & 193917.27 & 136971.42 & 0.0 & 22.3 &  0.48\\
+ & Late childhood & 234784.1 & 235261.67 & 257163.6 & 165813.43 & 0.0 & 70.1 &  0.62\\
+ & Childhood & 149183.3 & 135289.29 & 181659.97 & 128562.36 & 0.0 & 7.7 &  0.54\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Connectivity density within a 100 m buffer (\si{intersections/km^2})\end{tabular}} & Pregnancy & 192.22 & 192.22 & 218.08 & 158.19 & 0.0 & 17.7 &  0.20\\
+ & Infancy & 224.26 & 160.18 & 237.47 & 144.06 & 0.0 & 66.1 &  0.02\\
+ & Early childhood & 192.22 & 192.22 & 211.05 & 144.54 & 0.0 & 28.7 &  0.17\\
+ & Late childhood & 192.22 & 160.18 & 223.78 & 140.12 & 0.0 & 72.4 &  0\\
+ & Childhood & 160.18 & 160.5 & 185.7 & 125.03 & 0.0 & 14.6 &  0.23\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Connectivity density within a 300   m buffer (\si{intersections/km^2})\end{tabular}} & Pregnancy & 160.18 & 163.74 & 175.06 & 120.47 & 0.0 & 8.2 &  0.37\\
+ & Infancy & 210.02 & 103.23 & 224.85 & 107.83 & 0.0 & 64.8 &  0.09\\
+ & Early childhood & 160.18 & 132.6 & 173.54 & 108.16 & 0.0 & 22.5 &  0.32\\
+ & Late childhood & 192.22 & 96.11 & 201.73 & 87.05 & 0.0 & 70.7 &  0\\
+ & Childhood & 141.32 & 142.7 & 153.49 & 100.15 & 0.0 & 8.4 &  0.38\\ \midrule
+ 
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Facility density within a 300 m buffer (\si{facilities/km^2})\end{tabular}} & Pregnancy & 21.22 & 49.51 & 41.11 & 56.08 & 0.0 & 4.6 &  0.07\\
+ & Infancy & 28.29 & 53.05 & 44.32 & 52.31 & 2.3 & 73.7 &  0.04\\
+ & Early childhood & 17.68 & 42.44 & 35.16 & 49.26 & 17.4 & 22.8 &  0.07\\
+ & Late childhood & 24.76 & 53.05 & 46.01 & 62.29 & 6.3 & 78.1 &  0.07\\
+ & Childhood & 15.99 & 38.55 & 31.56 & 41.9 & 0.2 & 0.0 &  0.15\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Facility richness index within a   300 m buffer\end{tabular}} & Pregnancy & 0.07 & 0.12 & 0.09 & 0.08 & 12.0 & 4.6 &  0.11\\
+ & Infancy & 0.09 & 0.1 & 0.09 & 0.07 & 2.3 & 73.7 &  0.02\\
+ & Early childhood & 0.07 & 0.11 & 0.08 & 0.07 & 17.4 & 22.8 &  0.10\\
+ & Late childhood & 0.07 & 0.11 & 0.09 & 0.07 & 6.3 & 78.1 &  0.14\\
+ & Childhood & 0.06 & 0.1 & 0.07 & 0.06 & 5.0 & 0.0 &  0.18\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Land use Shannon's evenness index   within a 300 m buffer\end{tabular}} & Pregnancy & 0.42 & 0.17 & 0.42 & 0.13 & 0.2 & 8.9 &  0.09\\
+ & Infancy & 0.35 & 0.19 & 0.35 & 0.14 & 0.5 & 63.9 &  0.45\\
+ & Early childhood & 0.4 & 0.18 & 0.39 & 0.13 & 0.4 & 30.4 &  0.29\\
+ & Late childhood & 0.36 & 0.21 & 0.36 & 0.14 & 0.3 & 68.9 &  0.45\\
+ & Childhood & 0.41 & 0.17 & 0.4 & 0.12 & 0.0 & 7.7 &  0.33\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Population density within a 100 m$\times$100 m raster (\si{inhabitants/km^2})\end{tabular}} & Pregnancy & 5704 & 6620.18 & 7865.71 & 8564.92 & 0.1 & 1.7 &  0.40\\
+ & Infancy & 7298.41 & 15367.09 & 12185.1 & 11289.16 & 0.0 & 63.9 &  0.30\\
+ & Early childhood & 4644 & 7025 & 6964.19 & 8152.9 & 0.1 & 12.7 & 0.30 \\
+ & Late childhood & 5739.55 & 15351.53 & 11424.6 & 11473.72 & 0.0 & 68.7 &  0.29 \\
+ & Childhood & 4728.85 & 5495.43 & 6739.77 & 7579.88 & 0.0 & 0.0 &  0.38\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Walkability mean index within a 300 m buffer\end{tabular}} & Pregnancy & 0.28 & 0.1 & 0.27 & 0.07 & 0.0 & 15.3 &  0.25\\
+ & Infancy & 0.32 & 0.1 & 0.32 & 0.07 & 0.0 & 74.6 &  0.35\\
+ & Early childhood & 0.3 & 0.12 & 0.32 & 0.08 & 0.0 & 46.8 &  0.18\\
+ & Late childhood & 0.32 & 0.1 & 0.33 & 0.08 & 0.0 & 80.1 &  0.58\\
+ & Childhood & 0.32 & 0.13 & 0.33 & 0.09 & 0.0 & 12.7 &  0.38\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Walkability sum index within a 300 m buffer\end{tabular}} & Pregnancy & 1.1 & 0.4 & 1.09 & 0.29 & 0.0 & 15.3 &  0.25\\
+ & Infancy & 1.3 & 0.4 & 1.27 & 0.29 & 0.0 & 74.6 &  0.35\\
+ & Early childhood & 1.2 & 0.5 & 1.27 & 0.32 & 0.0 & 46.8 &  0.18\\
+ & Late childhood & 1.3 & 0.4 & 1.34 & 0.33 & 0.0 & 80.1 & 0.58 \\
+ & Childhood & 1.27 & 0.52 & 1.33 & 0.36 & 0.0 & 12.7 &  0.38\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}24-h noise (A-weighted dB)\end{tabular}} & Pregnancy & 57.8 & 13.3 & 56.83 & 9.44 & 0.7 & 31.0 &  0.33\\
+ & Infancy & 55 & 11.4 & 55.28 & 12.77 & 3.6 & 64.0 &  0.04\\
+ & Early childhood & 59.5 & 13.48 & 57.95 & 7.99 & 0.0 & 42.0 &  0.56\\
+ & Late childhood & 56 & 13 & 58.02 & 7.27 & 0.0 & 70.1 &  0.58\\
+ & Childhood & 56.16 & 12.62 & 56.51 & 7.63 & 0.0 & 31.2 &  0.61\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Night noise (A-weighted dB)\end{tabular}} & Pregnancy & 50 & 3.78 & 50.75 & 8.06 & 1.4 & 62.3 &  0\\
+ & Infancy & 50 & 2.68 & 49.54 & 10.86 & 3.6 & 64.0 & 0.01 \\
+ & Early childhood & 50 & 2.5 & 51.18 & 5.41 & 0.0 & 63.9 &  0.14\\
+ & Late childhood & 50 & 4 & 51.61 & 5.44 & 0.0 & 70.1 &  0.06\\
+ & Childhood & 50 & 2.61 & 50.93 & 4.99 & 0.0 & 62.1 &  0.44\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Inverse distance to nearest road (\si{m^{-1}})\end{tabular}} & Pregnancy & 0.05 & 0.09 & 0.18 & 0.79 & 0.0 & 1.5 &  0.08\\
+ & Infancy & 0.03 & 0.05 & 0.05 & 0.11 & 0.0 & 63.9 &  0\\
+ & Early childhood & 0.03 & 0.06 & 0.13 & 0.69 & 0.0 & 13.9 &  0.06\\
+ & Late childhood & 0.02 & 0.05 & 0.09 & 0.76 & 0.0 & 68.7 &  0\\
+ & Childhood & 0.02 & 0.04 & 0.14 & 2.41 & 0.0 & 1.4 &  0.0003\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Total traffic load on all roads   within a 100m buffer (vehicles/day$\times$m)\end{tabular}} & Pregnancy & 311798.2 & 2179279.74 & 1695609.29 & 3270023.86 & 29.8 & 21.9 &  0.12\\
+ & Infancy & 0 & 2946164.04 & 2669307.56 & 5070112.93 & 50.9 & 81.8 &  0.12\\
+ & Early childhood & 244821.5 & 1998575.59 & 1633000.26 & 3277674.95 & 30.7 & 32.2 & 0.11 \\
+ & Late childhood & 0 & 3009629.36 & 2710236.87 & 5199339.19 & 53.8 & 81.8 &  0.11\\
+ & Childhood & 448110.7 & 1795559.49 & 1496936.21 & 2743598.29 & 19.4 & 3.1 &  0.11\\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Traffic load on nearest road within a 100m buffer (vehicles/day)\end{tabular}}  & Pregnancy & 1065.25 & 3300 & 4267.45 & 7562.98 & 3.2 & 1.5 &  0.12\\
+ & Infancy & 6487 & 11163.63 & 11210.03 & 16845.52 & 0.0 & 63.9 &  0.44\\
+ & Early childhood & 1510 & 9047 & 7039.56 & 12522.93 & 2.0 & 13.9 &  0.32\\
+ & Late childhood & 7406 & 12520.58 & 12508.36 & 17666.69 & 0.0 & 68.8 &  0.39\\
+ & Childhood & 4174.3 & 10461.67 & 8325.7 & 11630.2 & 1.5 & 1.4 & 0.34 \\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Traffic load on main roads within a 100m buffer (vehicles / day$\times$m)\end{tabular}} & Pregnancy & 0 & 1105822.19 & 2028655.34 & 6529055.41 & 67.7 & 1.6 &  0.14\\
+ & Infancy & 0 & 2900715.55 & 2611973.64 & 4967081.91 & 51.4 & 81.8 &  0.14\\
+ & Early childhood & 0 & 1653060.99 & 1508405.5 & 3579235.73 & 66.1 & 59.1 &  0.08\\
+ & Late childhood & 0 & 2992930.08 & 2641501.41 & 5089457.65 & 54.2 & 81.8 &  0.08\\
+ & Childhood & 0 & 1651417.52 & 1315971.83 & 2925480.37 & 53.0 & 48.0 & 0.14 \\* \midrule
+
+
+\multicolumn{9}{l}{\textbf{Air pollution}} \\* \midrule
+%\begin{tabular}{p{4cm}}background NO\textsubscript{2} (\si{\micro\gram/m^3})\end{tabular} & Pregnancy & 18.68 & 8.71 & 20.38 & 6.93 & 0.0 & 24.5 &  0.78\\ \midrule
+\multirow{4}{*}{\begin{tabular}{p{4cm}}NO\textsubscript{x} (\si{\micro\gram/m^3})\end{tabular}} & Pregnancy & 33.11 & 25.46 & 41.78 & 29.41 & 0.0 & 14.5 &  0.68\\
+ & Infancy & 47.21 & 31.48 & 50.53 & 24.61 & 0.0 & 30.0 &  0.60\\
+ & Early childhood & 51.86 & 21.69 & 52.12 & 22.26 & 0.0 & 47.8 & 0.49 \\
+ & Late childhood & 51.12 & 19.74 & 53.75 & 20.76 & 0.0 & 69.1 &  0.09\\ \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}NO\textsubscript{2} (\si{\micro\gram/m^3})\end{tabular}} & Pregnancy & 19.07 & 11.5 & 22.57 & 12.57 & 0.0 & 7.6 & 0.73 \\
+ & Infancy & 22.51 & 17.1 & 24.77 & 11.75 & 0.0 & 0.6 &  0.73\\
+ & Early childhood & 24.09 & 21.06 & 24.65 & 12.91 & 0.0 & 18.2 &  0.68\\
+ & Late childhood & 33.2 & 14.09 & 34.08 & 11.16 & 0.0 & 69.1 &  0.18\\
+ & Last day & 19.6 & 20.51 & 23.08 & 16.25 & 0.0 & 1.9 &  0.48\\
+ & Last week & 20.39 & 18.35 & 22.78 & 13.6 & 0.0 & 0.5 &  0.60\\
+ & Last year & 22.07 & 18.91 & 22.23 & 11.23 & 0.0 & 0.3 & 0.76 \\ \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}PM\textsubscript{10} (\si{\micro\gram/m^3})\end{tabular}} & Pregnancy & 23.81 & 11.27 & 23.89 & 7.52 & 0.0 & 8.4 &  0.86\\
+ & Infancy & 29.29 & 15.95 & 28.3 & 9.58 & 0.0 & 13.1 &  0.93\\
+ & Early childhood & 29.67 & 17.83 & 28.36 & 9.7 & 0.0 & 30.7 &  0.87\\
+ & Late childhood & 28.01 & 19.16 & 23.83 & 9.51 & 0.0 & 69.1 &  0.94\\
+ & Last day & 23.8 & 17.9 & 27.06 & 16.81 & 0.0 & 14.3 &  0.34\\
+ & Last week & 24.81 & 16.46 & 27.26 & 14.73 & 0.0 & 12.9 & 0.46 \\
+ & Last year & 28.18 & 11.02 & 26.31 & 8.77 & 0.0 & 12.7 &  0.91\\ \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}PM\textsubscript{2.5} (\si{\micro\gram/m^3})\end{tabular}} & Pregnancy & 14.63 & 3.83 & 14.9 & 2.78 & 0.0 & 1.9 &  0.55\\
+ & Infancy & 15.31 & 6.18 & 15.69 & 4.22 & 0.0 & 0.6 &  0.86\\
+ & Early childhood & 14.87 & 4.33 & 14.31 & 3.65 & 0.0 & 18.2 &  0.85\\
+ & Late childhood & 13.55 & 7.69 & 11.51 & 4.09 & 0.0 & 69.1 & 0.92 \\
+ & Last day & 13 & 8.55 & 14 & 7.28 & 0.0 & 1.9 &  0.23\\
+ & Last week & 13.61 & 6.81 & 14.08 & 5.81 & 0.0 & 0.5 &  0.37 \\
+ & Last year & 14.01 & 2.91 & 13.75 & 3.43 & 0.0 & 0.3 &  0.84 \\ \midrule
+\multirow{6}{*}{\begin{tabular}{p{4cm}}PM\textsubscript{2.5} absorbance (\si{\micro\gram/m^3})\end{tabular}} & Infancy & 1.5 & 0.69 & 1.63 & 0.59 & 0.0 & 30.0 &  0.73\\
+ & Early childhood & 1.43 & 0.57 & 1.57 & 0.53 & 0.0 & 47.8 & 0.50 \\
+ & Late childhood & 1.46 & 0.87 & 1.56 & 0.61 & 0.0 & 69.1 & 0.66 \\
+ & Last day & 1.14 & 1.05 & 1.4 & 0.93 & 0.0 & 31.2 &  0.21\\
+ & Last week & 1.22 & 0.87 & 1.39 & 0.67 & 0.0 & 29.9 & 0.37 \\
+ & Last year & 1.25 & 0.46 & 1.29 & 0.41 & 0.0 & 29.8 &  0.58 \\ \midrule
+\multirow{3}{*}{\begin{tabular}{p{4cm}}PM coarse (\si{\micro\gram/m^3})\end{tabular}} & Infancy & 8.13 & 12.13 & 12.9 & 7.8 & 0.0 & 13.1 & 0.94 \\
+ & Early childhood & 12.27 & 13.6 & 14.15 & 7.65 & 0.0 & 30.7 &  0.88\\
+ & Late childhood & 14.49 & 12.67 & 11.89 & 6.21 & 0.0 & 69.1 &  0.92 \\* \midrule
+
+ 
+\multicolumn{9}{l}{\textbf{Meteorology}} \\* \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}Relative humidity (\%)\end{tabular}} & Pregnancy & 76.3 & 16.58 & 75.79 & 10.16 & 0.0 & 7.5 &  0.89\\
+ & Infancy & 69.86 & 15.31 & 70.56 & 9.51 & 0.0 & 65.5 &  0.57 \\
+ & Early childhood & 72.06 & 8.87 & 71.91 & 9.43 & 0.0 & 17.2 &  0.68\\
+ & Late childhood & 73.85 & 11.44 & 73.7 & 8.32 & 0.0 & 69.1 &  0.55\\
+ & Last day & 76 & 21.61 & 75.34 & 14.66 & 0.0 & 14.5 &  0.46\\
+ & Last week & 75.68 & 19.22 & 75.75 & 12.17 & 0.0 & 9.6 &  0.58\\
+ & Last month & 74.41 & 15.41 & 75.21 & 10.78 & 0.0 & 8.1 &  0.64\\ \midrule
+\begin{tabular}{p{4cm}}Pressure (bar) \end{tabular} & Pregnancy & 999.91 & 22.37 & 994.22 & 14.2 & 0.0 & 24.1 &  \\ \midrule
+\multirow{5}{*}{\begin{tabular}{p{4cm}}Land surface temperature (\si{\degree C})\end{tabular}} & Pregnancy & 20.89 & 5.07 & 21.24 & 2.67 & 0.0 & 36.4 &  0.92\\
+ & Infancy & 21.48 & 0.95 & 21.46 & 0.84 & 0.0 & 81.8 &  0.92 \\
+ & Early childhood & 21.21 & 5.16 & 21.54 & 2.68 & 0.0 & 44.6 &  0.89\\
+ & Late childhood & 21.31 & 1.03 & 21.28 & 1.11 & 0.0 & 81.8 & 0.89 \\
+ & Childhood & 24.66 & 5.57 & 24.05 & 3.52 & 0.0 & 17.4 &  0.93 \\ \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}Mean temperature (\si{\degree C})\end{tabular}} & Pregnancy & 10.37 & 6.51 & 11.52 & 4.68 & 0.0 & 7.5 &  0.55\\
+ & Infancy & 11.35 & 10.04 & 10.83 & 7.69 & 0.0 & 65.5 &  0.60\\
+ & Early childhood & 11.28 & 9.46 & 11.07 & 7.11 & 0.0 & 17.2 &  0.42\\
+ & Late childhood & 10.43 & 8.44 & 9.19 & 7.62 & 0.0 & 69.1 &  0.56\\
+ & Last day & 11.23 & 9.71 & 11.1 & 7.5 & 0.1 & 10.6 & 0.42 \\
+ & Last week & 11.58 & 8.95 & 11.17 & 7.18 & 0.0 & 9.6 &  0.45\\
+ & Last month & 11.92 & 8.89 & 11.45 & 6.75 & 0.0 & 8.1 &  0.41 \\ \midrule
+\multirow{6}{*}{\begin{tabular}{p{4cm}}Maximum temperature (\si{\degree C})\end{tabular}} & Infancy & 12.78 & 9.99 & 12.73 & 7.22 & 0.0 & 65.5 &  0.41\\
+ & Early childhood & 14.12 & 11.12 & 14.06 & 7.81 & 0.0 & 25.0 &  0.45 \\
+ & Late childhood & 11.48 & 8.99 & 10.85 & 7.09 & 0.0 & 69.1 &  0.36 \\
+ & Last day & 12.85 & 9.92 & 12.48 & 7.28 & 0.3 & 44.0 &  0.29\\
+ & Last week & 12.68 & 9.11 & 12.55 & 6.94 & 0.0 & 43.5 &  0.29 \\
+ & Last month & 13.01 & 9.7 & 13.03 & 6.43 & 0.0 & 42.0 &  0.26 \\ \midrule
+\multirow{6}{*}{\begin{tabular}{p{4cm}}Minimum temperature (\si{\degree C})\end{tabular}} & Infancy & 9.38 & 12.98 & 9.22 & 8.29 & 0.0 & 65.5 &  0.70\\
+ & Early childhood & 8.14 & 10.98 & 8.52 & 7.17 & 0.0 & 25.0 & 0.50 \\
+ & Late childhood & 8.83 & 9.04 & 7.88 & 8.23 & 0.0 & 69.1 & 0.67 \\
+ & Last day & 8.3 & 8.47 & 7.41 & 6.54 & 0.0 & 44.0 &  0.36\\
+ & Last week & 7.97 & 7.64 & 7.48 & 6.07 & 0.0 & 43.5 &  0.39\\
+ & Last month & 8.26 & 6.99 & 7.71 & 5.67 & 0.0 & 42.0 &  0.38 \\ \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}DNA damage UV dose (\si{kJ/m^2})\end{tabular}} & Pregnancy & 0.84 & 0.6 & 0.94 & 0.45 & 0.0 & 1.7 & 0.80 \\
+ & Infancy & 0.66 & 1.21 & 0.87 & 0.78 & 0.0 & 65.6 & 0.21 \\
+ & Early childhood & 0.64 & 1.09 & 0.91 & 0.79 & 0.0 & 18.3 &  0.18\\
+ & Late childhood & 0.69 & 1.1 & 0.84 & 0.74 & 0.0 & 69.1 & 0.40 \\
+ & Last day & 0.5 & 1.13 & 0.79 & 0.81 & 0.4 & 2.0 & 0.31 \\
+ & Last week & 0.53 & 1.12 & 0.79 & 0.79 & 0.0 & 0.3 & 0.31 \\
+ & Last month & 0.54 & 1.08 & 0.77 & 0.76 & 0.0 & 0.3 &  0.29 \\ \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}Erythemal UV dose (\si{kJ/m^2})\end{tabular}} & Pregnancy & 2.07 & 1.08 & 2.16 & 0.79 & 0.0 & 1.7 &  0.75\\
+ & Infancy & 1.81 & 2.6 & 2.07 & 1.53 & 0.0 & 65.6 &  0.17\\
+ & Early childhood & 1.81 & 2.37 & 2.16 & 1.5 & 0.0 & 18.3 & 0.17 \\
+ & Late childhood & 1.91 & 2.43 & 2.02 & 1.48 & 0.0 & 69.1 &  0.41\\
+ & Last day & 1.59 & 2.57 & 1.92 & 1.57 & 0.0 & 2.0 &  0.28\\
+ & Last week & 1.59 & 2.54 & 1.91 & 1.54 & 0.0 & 0.3 &  0.27\\
+ & Last month & 1.55 & 2.42 & 1.88 & 1.5 & 0.0 & 0.3 &  0.25 \\ \midrule
+\multirow{7}{*}{\begin{tabular}{p{4cm}}Vitamin D UV dose (\si{kJ/m^2})\end{tabular}} & Pregnancy & 1.49 & 0.99 & 1.64 & 0.74 & 0.0 & 1.7 &  0.78\\
+ & Infancy & 1.22 & 2.13 & 1.53 & 1.32 & 0.0 & 65.6 & 0.20 \\
+ & Early childhood & 1.2 & 1.91 & 1.6 & 1.33 & 0.0 & 18.3 &  0.18\\
+ & Late childhood & 1.26 & 1.95 & 1.48 & 1.27 & 0.0 & 69.1 &  0.41\\
+ & Last day & 0.95 & 2.01 & 1.4 & 1.37 & 0.6 & 2.0 &  0.30\\
+ & Last week & 1.01 & 1.94 & 1.37 & 1.29 & 0.0 & 0.3 &  0.29\\
+ & Last month & 1 & 2 & 1.39 & 1.32 & 0.0 & 0.3 &  0.30\\* \bottomrule
+\end{longtable}
+\end{landscape}
+
+
+
+
+\begin{landscape}
+\centering \scriptsize
+\begin{longtable}[c]{@{}c p{4.5cm} llllllll@{}} 
+\caption[Description of transformed exposures of reduced combined time windows.]{\small Description of the transformed urban exposures of the reduced combined time windows. 132 exposures remained after filtering and transformation. Offset refers to the constant added before the natural log transformation. IQR: inter-quartile range. SD: standard deviation. }
+\label{suppl_tab:chapter5_description_transformed}\\
+\toprule
+\multicolumn{3}{c}{\textbf{Exposure}} & \multicolumn{2}{c}{\textbf{Transformation}} & \multicolumn{5}{c}{\textbf{Distribution}} \\* \midrule
+\endfirsthead
+%
+\endhead
+%
+\bottomrule
+\endfoot
+%
+\endlastfoot
+%
+\textbf{Domain} & \textbf{Description} & \multicolumn{1}{c}{\textbf{Time window}} & \multicolumn{1}{c}{\textbf{function}} & \multicolumn{1}{c}{\textbf{offset}} & \multicolumn{1}{c}{\textbf{Median}} & \multicolumn{1}{c}{\textbf{IQR}} & \multicolumn{1}{c}{\textbf{Mean}} & \multicolumn{1}{c}{\textbf{SD}} & \multicolumn{1}{c}{\textbf{\% zero}} \\* \midrule
+\multirow{21}{*}{Natural space} & \multirow{3}{*}{Distance to nearest green space (m)} & Pregnancy & natural log & 0.53 & 4.99 & 1.57 & 4.76 & 1.34 & 0.0 \\
+ &  & Infancy & natural log & 0.97 & 5.31 & 1.41 & 4.98 & 1.34 & 0.0 \\
+ &  & Childhood & natural log & 0.5 & 4.9 & 1.42 & 4.77 & 1.09 & 0.0 \\
+ & \multirow{3}{*}{Size of nearest green space (m\textsuperscript{2})} & Pregnancy & natural log & 8.93 & 10.59 & 2.23 & 11.12 & 1.94 & 0.0 \\
+ &  & Infancy & natural log & 9 & 10.52 & 2.13 & 11.36 & 2.42 & 0.0 \\
+ &  & Childhood & natural log & 8.93 & 11.14 & 2.23 & 11.71 & 2.18 & 0.0 \\
+ & \multirow{3}{*}{Distance to nearest blue space (m)} & Pregnancy & natural log & 8.94 & 10.26 & 1.65 & 11.03 & 2.28 & 0.0 \\
+ &  & Infancy & natural log & 8.94 & 9.93 & 0.81 & 10.61 & 2.06 & 0.0 \\
+ &  & Childhood & natural log & 8.94 & 10.31 & 2.84 & 11.29 & 2.38 & 0.0 \\
+ & \multirow{3}{*}{Size of nearest blue space (m\textsuperscript{2})} & Pregnancy & natural log & 3.95 & 6.98 & 1.03 & 6.94 & 0.8 & 0.0 \\
+ &  & Infancy & natural log & 4.14 & 6.83 & 0.84 & 6.76 & 0.66 & 0.0 \\
+ &  & Childhood & natural log & 4.21 & 7 & 1 & 6.99 & 0.75 & 0.0 \\
+ & \multirow{3}{*}{NDVI within a 100 m buffer} & Pregnancy &  &  & 0.4 & 0.28 & 0.38 & 0.16 & 0.0 \\
+ &  & Infancy &  &  & 0.32 & 0.36 & 0.36 & 0.18 & 0.0 \\
+ &  & Childhood &  &  & 0.47 & 0.25 & 0.44 & 0.15 & 0.0 \\
+ & \multirow{3}{*}{NDVI within a 300 m buffer} & Pregnancy &  &  & 0.43 & 0.25 & 0.41 & 0.15 & 0.0 \\
+ &  & Infancy &  &  & 0.38 & 0.32 & 0.39 & 0.17 & 0.0 \\
+ &  & Childhood &  &  & 0.5 & 0.24 & 0.47 & 0.15 & 0.0 \\
+ & \multirow{3}{*}{NDVI within a 500 m buffer} & Pregnancy &  &  & 0.44 & 0.24 & 0.42 & 0.15 & 0.0 \\
+ &  & Infancy &  &  & 0.4 & 0.3 & 0.4 & 0.16 & 0.0 \\
+ &  & Childhood &  &  & 0.5 & 0.22 & 0.47 & 0.15 & 0.0 \\* \midrule
+ 
+\multirow{57}{*}{Rural-urbanity} & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Density of public transport lines within a 100 m buffer (m/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 0 & 77.58 & 37.85 & 54.28 & 60.6 \\
+ &  & Childhood & square root &  & 24.85 & 75.57 & 42.34 & 52.77 & 48.1 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Density of public transport lines   within a 300 m buffer (m/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 51.6 & 72 & 51.11 & 40.07 & 26.7 \\
+ &  & Childhood & square root &  & 49.84 & 49.57 & 52.02 & 37.85 & 15.7 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Density of public transport lines   within a 500 m buffer (m/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 52.16 & 40.06 & 53.19 & 33.34 & 15.3 \\ 
+ &  &   &   &  &   &  &  &   &   \\
+ &  & Childhood & square root &  & 49.93 & 42.05 & 53.3 & 33.04 & 9.6 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Density of public transport stops   within a 100 m buffer (stops/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 0 & 5.66 & 2.15 & 3.3 & 68.4 \\
+ &  & Childhood & square root &  & 0 & 5.19 & 2.03 & 2.92 & 61.4 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Density of public transport stops   within a 300 m buffer (stops/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 3.27 & 2.73 & 3.04 & 2.01 & 21.6 \\
+ &  & Infancy & square root &  & 3.77 & 1.95 & 3.83 & 1.29 & 0.3 \\
+ &  & Childhood & square root &  & 3.77 & 2.33 & 4.04 & 1.33 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Density of public transport stops   within a 500 m buffer (stops/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 3.07 & 2.42 & 3.06 & 1.72 & 13.3 \\
+ &  & Infancy & square root &  & 3.58 & 1.76 & 3.62 & 1.08 & 0.0 \\
+ &  & Childhood & square root &  & 2.89 & 2.71 & 2.96 & 1.69 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Building density within a 100 m   buffer (m\textsuperscript{2} built/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 434.62 & 196.89 & 461.06 & 152.88 & 0.0 \\
+ &  & Infancy & square root &  & 523.01 & 244.23 & 524.26 & 162.91 & 0.0 \\
+ &  & Childhood & square root &  & 407.81 & 150.45 & 435.01 & 139.36 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Building density within a 300 m   buffer (m\textsuperscript{2} built/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 408.86 & 179.92 & 423.39 & 148.12 & 0.0 \\
+ &  & Infancy & square root &  & 493.72 & 207.33 & 486.45 & 154.3 & 0.0 \\
+ &  & Childhood & square root &  & 386.24 & 169.02 & 400.24 & 146.58 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Connectivity density within a 100   m buffer (intersections/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 13.86 & 7.18 & 13.87 & 5.07 & 0.0 \\
+ &  & Infancy & square root &  & 14.98 & 5.66 & 14.78 & 4.35 & 0.0 \\
+ &  & Childhood & square root &  & 12.66 & 6.24 & 12.9 & 4.39 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Connectivity density within a 300   m buffer (intersections/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 12.66 & 6.62 & 12.38 & 4.66 & 0.0 \\
+ &  & Infancy & square root &  & 14.49 & 3.57 & 14.62 & 3.33 & 0.0 \\
+ &  & Childhood & square root &  & 11.89 & 6.15 & 11.66 & 4.19 & 0.0 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Facility density within a 300 m   buffer (facilities/km\textsuperscript{2})\end{tabular}} & Pregnancy & cubic root &  & 2.77 & 1.92 & 2.79 & 1.52 & 0.0 \\
+ &  & Childhood & cubic root &  & 2.52 & 1.89 & 2.59 & 1.32 & 0.2 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Facility richness index within a   300 m buffer\end{tabular}} & Pregnancy & cubic root &  & 0.41 & 0.26 & 0.39 & 0.18 & 12.0 \\
+ &  & Childhood & cubic root &  & 0.38 & 0.23 & 0.37 & 0.15 & 5.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Land use Shannon's evenness index  within a 300 m buffer\end{tabular}} & Pregnancy & square root &  & 0.65 & 0.13 & 0.64 & 0.11 & 0.2 \\
+ &  & Infancy & square root &  & 0.59 & 0.17 & 0.58 & 0.13 & 0.5 \\
+ &  & Childhood & square root &  & 0.64 & 0.13 & 0.62 & 0.11 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Population density within a 100 m$\times$100 m raster (inhabitants/km\textsuperscript{2})\end{tabular}} & Pregnancy & square root &  & 75.52 & 43.57 & 76.86 & 44.27 & 0.1 \\
+ &  & Infancy & square root &  & 85.43 & 78.38 & 99.16 & 48.57 & 0.0 \\
+ &  & Childhood & square root &  & 68.77 & 43.42 & 71.58 & 40.22 & 0.0 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Wakability mean index within a 300 m buffer\end{tabular}} & Pregnancy &  &  & 0.28 & 0.1 & 0.27 & 0.07 & 0.0 \\
+ &  & Childhood &  &  & 0.32 & 0.13 & 0.33 & 0.09 & 0.0 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Wakability sum index within a 300 m buffer\end{tabular}} & Pregnancy &  &  & 1.1 & 0.4 & 1.09 & 0.29 & 0.0 \\
+ &  & Childhood &  &  & 1.27 & 0.52 & 1.33 & 0.36 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}24-h noise (A-weighted dB)\end{tabular}} & Pregnancy &  &  & 57.8 & 13.3 & 56.83 & 9.44 & 0.7 \\
+ &  & Infancy &  &  & 55 & 11.4 & 55.28 & 12.77 & 3.6 \\
+ &  & Childhood &  &  & 56.16 & 12.62 & 56.51 & 7.63 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Night noise (A-weighted dB)\end{tabular}} & Pregnancy &  &  & 50 & 3.78 & 50.75 & 8.06 & 1.4 \\
+ &  & Infancy &  &  & 50 & 2.68 & 49.54 & 10.86 & 3.6 \\
+ &  & Childhood &  &  & 50 & 2.61 & 50.93 & 4.99 & 0.0 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Inverse distance to nearest road (m\textsuperscript{-1})\end{tabular}} & Pregnancy & natural log & 0.09 & -2.97 & 1.73 & -3.12 & 1.65 & 0.0 \\
+ &  & Infancy & natural log & 0.23 & -3.52 & 1.77 & -3.7 & 1.17 & 0.0 \\
+ &  & Childhood & natural log & 0.11 & -3.94 & 1.85 & -3.88 & 1.41 & 0.0 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Total traffic load on all roads   within a 100m buffer (vehicles/day$\times$m))\end{tabular}} & Pregnancy & cubic root &  & 67.81 & 129.65 & 77.81 & 67.57 & 29.8 \\
+ &  & Childhood & cubic root &  & 76.52 & 88.09 & 80.38 & 60.26 & 19.4 \\
+ & \multirow{3}{*}{\begin{tabular}{p{4.5cm}}Traffic load on nearest road within a 100 m buffer (vehicles / day)\end{tabular}} & Pregnancy & cubic root &  & 10.21 & 7.67 & 12.49 & 7.2 & 3.2 \\
+ &  & Infancy & cubic root &  & 18.65 & 14.81 & 18.05 & 9.4 & 0.0 \\
+ &  & Childhood & cubic root &  & 16.1 & 12.67 & 16.73 & 8.24 & 1.5 \\
+ & \multirow{2}{*}{\begin{tabular}{p{4.5cm}}Traffic load on main roads within a 100m buffer (vehicles / day$\times$m)\end{tabular}} & Pregnancy & cubic root &  & 0 & 103.41 & 49.08 & 82.17 & 67.7 \\
+ &  & Childhood & cubic root &  & 0 & 118.2 & 57.82 & 69.64 & 53.0 \\* \midrule
+\multirow{22}{*}{Air pollution} & \multirow{2}{*}{NOx (μg/m\textsuperscript{3})} & Pregnancy &  &  & 33.11 & 25.46 & 41.78 & 29.41 & 0.0 \\
+ &  & Infancy &  &  & 47.21 & 31.48 & 50.53 & 24.61 & 0.0 \\
+ & \multirow{5}{*}{NO\textsubscript{2} (μg/m\textsuperscript{3})} & Pregnancy &  &  & 19.07 & 11.5 & 22.57 & 12.57 & 0.0 \\
+ &  & Infancy &  &  & 22.51 & 17.1 & 24.77 & 11.75 & 0.0 \\
+ &  & Last day &  &  & 19.6 & 20.51 & 23.08 & 16.25 & 0.0 \\
+ &  & Last week &  &  & 20.39 & 18.35 & 22.78 & 13.6 & 0.0 \\
+ &  & Last year &  &  & 22.07 & 18.91 & 22.23 & 11.23 & 0.0 \\
+ & \multirow{5}{*}{PM\textsubscript{10} (μg/m\textsuperscript{3})} & Pregnancy &  &  & 23.81 & 11.27 & 23.89 & 7.52 & 0.0 \\
+ &  & Infancy &  &  & 29.29 & 15.95 & 28.3 & 9.58 & 0.0 \\
+ &  & Last day &  &  & 23.8 & 17.9 & 27.06 & 16.81 & 0.0 \\
+ &  & Last week &  &  & 24.81 & 16.46 & 27.26 & 14.73 & 0.0 \\
+ &  & Last year &  &  & 28.18 & 11.02 & 26.31 & 8.77 & 0.0 \\
+ & \multirow{5}{*}{PM\textsubscript{2.5} (μg/m\textsuperscript{3})} & Pregnancy &  &  & 14.63 & 3.83 & 14.9 & 2.78 & 0.0 \\
+ &  & Infancy &  &  & 15.31 & 6.18 & 15.69 & 4.22 & 0.0 \\
+ &  & Last day &  &  & 13 & 8.55 & 14 & 7.28 & 0.0 \\
+ &  & Last week &  &  & 13.61 & 6.81 & 14.08 & 5.81 & 0.0 \\
+ &  & Last year &  &  & 14.01 & 2.91 & 13.75 & 3.43 & 0.0 \\
+ & \multirow{4}{*}{PM\textsubscript{2.5} absorbance (μg/m\textsuperscript{3})} & Infancy &  &  & 1.5 & 0.69 & 1.63 & 0.59 & 0.0 \\
+ &  & Last day &  &  & 1.14 & 1.05 & 1.4 & 0.93 & 0.0 \\
+ &  & Last week &  &  & 1.22 & 0.87 & 1.39 & 0.67 & 0.0 \\
+ &  & Last year &  &  & 1.25 & 0.46 & 1.29 & 0.41 & 0.0 \\
+ & PM coarse (μg/m\textsuperscript{3}) & Infancy &  &  & 8.13 & 12.13 & 12.9 & 7.8 & 0.0 \\* \midrule
+\multirow{33}{*}{Meteorology} & \multirow{5}{*}{Relative humidity (\%)} & Pregnancy &  &  & 76.3 & 16.58 & 75.79 & 10.16 & 0.0 \\
+ &  & Infancy &  &  & 69.86 & 15.31 & 70.56 & 9.51 & 0.0 \\
+ &  & Last day &  &  & 76 & 21.61 & 75.34 & 14.66 & 0.0 \\
+ &  & Last week &  &  & 75.68 & 19.22 & 75.75 & 12.17 & 0.0 \\
+ &  & Last month &  &  & 74.41 & 15.41 & 75.21 & 10.78 & 0.0 \\
+ & \multirow{5}{*}{Mean temperature (°C)} & Pregnancy &  &  & 10.37 & 6.51 & 11.52 & 4.68 & 0.0 \\
+ &  & Infancy &  &  & 11.35 & 10.04 & 10.83 & 7.69 & 0.0 \\
+ &  & Last day &  &  & 11.23 & 9.71 & 11.1 & 7.5 & 0.1 \\
+ &  & Last week &  &  & 11.58 & 8.95 & 11.17 & 7.18 & 0.0 \\
+ &  & Last month &  &  & 11.92 & 8.89 & 11.45 & 6.75 & 0.0 \\
+ & \multirow{4}{*}{Maximum temperature (°C)} & Infancy &  &  & 12.78 & 9.99 & 12.73 & 7.22 & 0.0 \\
+ &  & Last day &  &  & 12.85 & 9.92 & 12.48 & 7.28 & 0.3 \\
+ &  & Last week &  &  & 12.68 & 9.11 & 12.55 & 6.94 & 0.0 \\
+ &  & Last month &  &  & 13.01 & 9.7 & 13.03 & 6.43 & 0.0 \\
+ & \multirow{4}{*}{Minimum temperature (°C)} & Infancy &  &  & 9.38 & 12.98 & 9.22 & 8.29 & 0.0 \\
+ &  & Last day &  &  & 8.3 & 8.47 & 7.41 & 6.54 & 0.0 \\
+ &  & Last week &  &  & 7.97 & 7.64 & 7.48 & 6.07 & 0.0 \\
+ &  & Last month &  &  & 8.26 & 6.99 & 7.71 & 5.67 & 0.0 \\
+ & \multirow{5}{*}{DNA damage UV dose (kJ/m\textsuperscript{2})} & Pregnancy &  &  & 0.84 & 0.6 & 0.94 & 0.45 & 0.0 \\
+ &  & Infancy &  &  & 0.66 & 1.21 & 0.87 & 0.78 & 0.0 \\
+ &  & Last day &  &  & 0.5 & 1.13 & 0.79 & 0.81 & 0.4 \\
+ &  & Last week &  &  & 0.53 & 1.12 & 0.79 & 0.79 & 0.0 \\
+ &  & Last month &  &  & 0.54 & 1.08 & 0.77 & 0.76 & 0.0 \\
+ & \multirow{5}{*}{Erythemal UV dose (kJ/m\textsuperscript{2})} & Pregnancy &  &  & 2.07 & 1.08 & 2.16 & 0.79 & 0.0 \\
+ &  & Infancy &  &  & 1.81 & 2.6 & 2.07 & 1.53 & 0.0 \\
+ &  & Last day &  &  & 1.59 & 2.57 & 1.92 & 1.57 & 0.0 \\
+ &  & Last week &  &  & 1.59 & 2.54 & 1.91 & 1.54 & 0.0 \\
+ &  & Last month &  &  & 1.55 & 2.42 & 1.88 & 1.5 & 0.0 \\
+ & \multirow{5}{*}{Vitamin D UV dose (kJ/m\textsuperscript{2})} & Pregnancy &  &  & 1.49 & 0.99 & 1.64 & 0.74 & 0.0 \\
+ &  & Infancy &  &  & 1.22 & 2.13 & 1.53 & 1.32 & 0.0 \\
+ &  & Last day &  &  & 0.95 & 2.01 & 1.4 & 1.37 & 0.6 \\
+ &  & Last week &  &  & 1.01 & 1.94 & 1.37 & 1.29 & 0.0 \\
+ &  & Last month &  &  & 1 & 2 & 1.39 & 1.32 & 0.0 \\* \bottomrule
+\end{longtable}
+\end{landscape}
+
+
+
+
+
+\begin{landscape}
+\begin{table}[ht]
+\centering \tiny
+\caption[GLINTERNET results.]{\small Results of the group lasso-based interaction selection. Exposures listed are those whose bootstrapped estimates were not equal to zero. Prop. Bootstrap stands for the proportion of non-zero estimates in all 5000 bootstrapped datasets, which varied across all imputed datasets and therefore the ranges are shown. Estimates were pooled over all bootstrapped datasets within each imputed datasets. The Prop. Imputation stands for the proportion of non-zero pooled estimates in all imputed datasets. Final estimates [confidence intervals] were obtained by further pooling all pooled estimates over all imputed datasets.}
+\label{suppl_tab:chapter5_glinternet}
+\begin{tabular}{@{}p{5 cm} llllll@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Main  effects}} & \multicolumn{3}{c}{\textbf{Interaction   effects}} \\ \midrule
+
+ & \textbf{Prop. bootstrap} & \textbf{Prop. imputation} & \textbf{Pooled estimate} & \textbf{Prop. bootstrap} & \textbf{Prop. imputation} & \textbf{Pooled estimate} \\* \cmidrule(l){2-7} 
+Density of   public transportation stops within a 500 m buffer (childhood) & 0.71 - 0.97 & 0.992 & -2.7e-05 (-6.4e-03,   8.6e-03) & \multicolumn{1}{c}{\multirow{2}{*}{0.36 - 0.72}} & \multicolumn{1}{c}{\multirow{2}{*}{0.952}} & \multicolumn{1}{c}{\multirow{2}{*}{-2.54e-04 (-1.7e-03, 0)}} \\
+Inverse   distance to nearest road (childhood) & 0.77 - 0.94 & 0.952 & 6.0e-04 (-5.3e-03,   8.1e-03) & \multicolumn{1}{c}{} & \multicolumn{1}{c}{} & \multicolumn{1}{c}{} \\* \cmidrule(l){5-7} 
+Connectivity   density within a 100 m buffer (pregnancy) & 0.28 - 0.93 & 0.712 & 6.7e-05 (-1.1e-03,   1.6e-03) &  &  &  \\
+Connectivity   density within a 100 m buffer (infancy) & 0.43 - 0.99 & 0.904 & -3.3e-04 (-2.3e-03,   1.5e-03) &  &  &  \\
+Land use   Shannon's evenness index within a 300 m buffer (childhood) & 0.73 - 0.97 & 0.856 & 5.6e-03 (-7.0e-02,   0.13) &  &  &  \\
+%Background NO2   (pregnancy) & 0.38 - 0.74 & 0.632 & 5.6e-05 (-5.7e-04,   1.5e-03) &  &  &  \\
+Population   density within a 100 m * 100 m raster (infancy) & 0.61 - 0.91 & 0.96 & 2.3e-05 (-3.0e-04,   3.2e-04) &  &  &  \\ 
+Population   density within a 100 m * 100 m raster (childhood) & 0.32 - 0.61 & 0.624 & 4.1e-05 (-1.0e-05,   4.3e-04) &  &  &  \\* \bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+
+
+
+\begin{landscape}
+\begin{table}[htp]
+\caption[Mediation analysis results]{\small Effect estimates (95\% bootstrap CIs) from the post-hoc causal mediation analysis for an IQR increase in exposure or a one-unit increase in the WQS index.}
+\label{suppl_tab:chapter5_mediation}
+\centering
+\scriptsize
+\begin{tabular}{@{}p{3.75cm}llll@{}}
+\toprule
+\textbf{Exposure} & \textbf{Average direct effect} & \textbf{Mediator} & \textbf{Average controlled mediated effect} & \textbf{Total effect} \\ \midrule
+\multirow{2}{*}{\begin{tabular}{p{3.75cm}}Childhood land use Shannon's evenness index\end{tabular}} & 0.0088   [0.0068, 0.017] & child BMI \textsuperscript{i} & 6.4e-5   [-0.0029, 0.0028] & 0.0091 [0.00070, 0.017] \\
+ & 0.0088 [0.0051, 0.017] & child MVPA \textsuperscript{ii} & -3.1e-5 [ -0.0012, 0.0011] & 0.0091 [0.00083, 0.017] \\ \midrule
+
+\multirow{2}{*}{\begin{tabular}{p{3.75cm}} Pregnancy connectivity density within a 100 m buffer \end{tabular}} & -0.010 [-0.017, -0.0031] & child BMI \textsuperscript{iii} (T1 \textsuperscript{iv}) & -0.00042 [-0.0012, 0.00022] & -0.011 [-0.017, -0.0035] \\
+
+ & -0.010 [-0.017, -0.0033] & child MVPA & 5.36e-5[-0.00026, 0.00044] & -0.010 [-0.017, -0.0032] \\ \midrule
+
+\multirow{2}{*}{\begin{tabular}{p{3.75cm}}Positive WQS \textsuperscript{vi} index\end{tabular}} & 0.0060 [0.0023, 0.0096] & child BMI & 5.0e-5 [-0.00043, 0.00026] & 0.0059 [0.0022, 0.0095] \\
+ & 0.0061 [0.0024, 0.0097] & child MVPA & 6.4e-5 [-0.00032, 9.8e-5] & 0.0060 [0.0023, 0.0096] \\ \midrule
+
+\multirow{2}{*}{\begin{tabular}{p{3.75cm}}Negative WQS index\end{tabular}} & -0.0091 [-0.014, -0.0044] & child BMI & 9.5e-6 [-0.00044, 0.00050] & -0.0091 [-0.014, -0.0044] \\
+ & -0.0092 [-0.014, -0.0045] & child MVPA & 6.8e-5 [-0.00014, 0.00036] & -0.0091 [-0.014, -0.0044] \\ \bottomrule
+ 
+ 
+\end{tabular}
+
+\begin{tabular}{p{1.45 \textwidth}} \footnotesize
+    \textsuperscript{i} BMI: body mass index \\
+    \textsuperscript{ii} MVPA: moderate and vigorous physical activity \\
+    \textsuperscript{iii} PA: physical activity \\
+    \textsuperscript{iv} T1: pregnancy trimester 1 \\
+    \textsuperscript{v} T3: pregnancy trimester 3 \\
+    \textsuperscript{vi} WQS: weighted quantile sum
+\end{tabular}
+\end{table}
+\end{landscape}
